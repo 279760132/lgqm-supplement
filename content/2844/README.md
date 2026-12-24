@@ -19,3 +19,7 @@
 - [知乎专栏 · 3](https://zhuanlan.zhihu.com/c_1084099068820672512)
 - [临高启明论坛 · 4](https://lgqmonline.top/thread-1114-1-1.html)
 - [临高启明论坛 · 5](https://lgqmonline.top/thread-2355-1-1.html)
+
+## 重开版分章
+
+重开版的第一部分《林邑旧事》有三十章，之后另起《半岛风云》。[另一存本的第八章](https://github.com/shwdbd/lgqm_story/blob/2df8c88c37830ec5c9fea6211e8dfc9360cfc442/%E5%90%8C%E4%BA%BA%E4%BD%9C%E5%93%81/%E6%9E%97%E9%82%91%E6%97%A7%E4%BA%8B/%E7%AC%AC8%E7%AB%A0%20%E5%91%A8%E5%9B%B4%E7%9A%84%E4%B8%80%E5%A4%A9.md#L1)只见标题。可对照[历史页](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%98%B6%E6%A2%AF%E8%AE%A1%E5%88%92.txt#L459-L532)阅读第八章《周围的一天》。不要与完结旧版四十八章串接。

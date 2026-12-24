@@ -14,3 +14,9 @@ abc950309 / 崔竞宁　·　2558　·　[历史卷目录](../../HISTORY.md)　�
 
 - [北朝存档 · 1](https://beichao.halu.lu/beichao/751530/)
 - [临高启明论坛 · 2](https://lgqmonline.top/thread-1065-1-1.html)
+
+## 分章存本
+
+[仓库第一章](https://github.com/samuelncui/cryogenics-in-lingao/blob/c664365bb3b8ffea08b87ee941d60a44f9aec510/chapter-01.md)可与旧稿对照。另有原仓库第二章题头和四段短稿，不能据此认定全篇已完。
+
+- [第二章短稿](https://github.com/samuelncui/cryogenics-in-lingao/blob/c664365bb3b8ffea08b87ee941d60a44f9aec510/chapter-02.md#L1-L6)　[完整文件](https://github.com/samuelncui/cryogenics-in-lingao/blob/c664365bb3b8ffea08b87ee941d60a44f9aec510/chapter-02.md)

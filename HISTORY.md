@@ -4,7 +4,7 @@
 
 卷 2028 至 2936 共 909 卷，合计 937 条原库文件索引。一个原文件可能是一篇短篇、整部连载、支线或异文。点书名查卷目，再点卷内篇名打开固定版本。
 
-[原帖校补与进度核对](sources/collation.md)、[续补对照](sources/segments.md)和[续章定位](sources/followup.md)合计另列 9 条原帖行段，不计入上述原库文件数。
+[原帖校补与进度核对](sources/collation.md)、[续补对照](sources/segments.md)和[续章定位](sources/followup.md)合计另列 9 条原帖行段，另有[7 条分章和异本索引](sources/editions.md)。两类均不计入上述原库文件数。
 
 ## 2028–2127
 
@@ -210,7 +210,7 @@
 | 2220 | [剑桥澳宋史（临高）](content/2220/README.md) | freeman | 1 |
 | 2221 | [北方之行](content/2221/README.md) | knifers | 1 |
 | 2222 | [北方特遣队在行动](content/2222/README.md) | ykmars | 1 |
-| 2223 | [北洋风云2](content/2223/README.md) | 署名待核 | 1 |
+| 2223 | [北洋风云2](content/2223/README.md) | 养小鸡的黄元老（论坛署名） | 1 |
 | 2224 | [北海道攻略](content/2224/README.md) | Scat | 1 |
 | 2225 | [北进](content/2225/README.md) | 平成球圣 | 2 |
 | 2226 | [十里髡场传奇](content/2226/README.md) | 西部元素 / wgsxm | 1 |
