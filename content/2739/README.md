@@ -14,3 +14,7 @@ Scat　·　2739　·　[历史卷目录](../../HISTORY.md)　·　[全书目录
 
 - [北朝存档 · 1](https://beichao.halu.lu/beichao/614921/)
 - [临高启明论坛 · 2](https://lgqmonline.top/thread-212-1-1.html)
+
+## 其他版本和原帖
+
+[北朝第十五节](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/614921.md#L1688-L1712)。第十四节末两段与[原帖前文](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/614921.md#L1656-L1658)相合。作者 Scat 在同帖续发第十五节，含节题和十二段正文。

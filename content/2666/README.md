@@ -16,3 +16,7 @@ thinkbread / zn zhou　·　2666　·　[历史卷目录](../../HISTORY.md)　·
 - [知乎专栏 · 2](https://zhuanlan.zhihu.com/p/34802808)
 - [临高启明论坛 · 3](https://lgqmonline.top/thread-1053-1-1.html)
 - [临高启明论坛 · 4](https://lgqmonline.top/thread-14338-1-1.html)
+
+## 其他版本和原帖
+
+[第四十三、四十四章](https://lgqmonline.top/thread-14338-1-1.html)同页，依次为《道长失踪》《相遇》。[第四十五章《北上奇遇》](https://lgqmonline.top/thread-14338-3-1.html)见作者 thinkbread 续帖第 3 页。仅列原帖位置。
