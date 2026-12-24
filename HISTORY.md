@@ -2,7 +2,7 @@
 
 [全书目录](README.md)　·　[版本说明](VERSIONS.md)　·　[各站题录](sources/README.md)
 
-卷 2028 至 2902 共 875 卷，新增 896 条原库文件索引。一个原文件可能是一篇短篇、整部连载、支线或异文。点书名查卷目，再点卷内篇名打开固定版本。
+卷 2028 至 2935 共 908 卷，合计 935 条原库文件索引。一个原文件可能是一篇短篇、整部连载、支线或异文。点书名查卷目，再点卷内篇名打开固定版本。
 
 ## 2028–2127
 
@@ -711,7 +711,7 @@
 | 2698 | [符喜有人要么，没人要给我好了](content/2698/README.md) | 原子光谱 | 1 |
 | 2699 | [符地磨的初阵](content/2699/README.md) | knower | 1 |
 | 2700 | [符老七，工号 9527](content/2700/README.md) | isdily | 1 |
-| 2701 | [第一远征队登陆记](content/2701/README.md) | 冲动派大师兄 | 1 |
+| 2701 | [第一远征队登陆记](content/2701/README.md) | 冲动派大师兄（另见转载异文） | 2 |
 | 2702 | [第二十一卷 尾声 第七点五节 旅游与写作](content/2702/README.md) | h754321 | 1 |
 | 2703 | [第二次博铺保卫战](content/2703/README.md) | 丿寂寞丶行人 | 1 |
 | 2704 | [第二次女仆革命启示录](content/2704/README.md) | huang20831 | 1 |
@@ -923,3 +923,41 @@
 | 2900 | [黜官归乡](content/2900/README.md) | 夏君多彩 | 1 |
 | 2901 | [龙你老母，广州的龙脉传说](content/2901/README.md) | 肥仔曙 | 1 |
 | 2902 | [龙小七（龙晓琦）日记](content/2902/README.md) | 某食肉动物2 | 1 |
+
+## 2903–2935
+
+| 卷号 | 作品 | 署名或账号 | 原库文件 |
+| --- | --- | --- | ---: |
+| 2903 | [澳宋共产党史](content/2903/README.md) | 梦一场 | 5 |
+| 2904 | [故乡的云](content/2904/README.md) | plhsj | 1 |
+| 2905 | [广州城等十篇（万寿宫考略附篇）](content/2905/README.md) | 肥仔曙 | 1 |
+| 2906 | [澳宋外传——关于飞艇的故事的梗概](content/2906/README.md) | 杨静波 | 1 |
+| 2907 | [澳宋的昨天、今天和明天动画宣传片](content/2907/README.md) | 疯狂的R星 | 1 |
+| 2908 | [来个变态一些的同人设定](content/2908/README.md) | 肥仔曙 / beefbeef / Targaryen / Avo17000 | 1 |
+| 2909 | [黎人歌](content/2909/README.md) | 盗泉子 / 落洛的萧（续） | 1 |
+| 2910 | [前澳宋史](content/2910/README.md) | 杂交白菜 / 羽昼渡鸦 | 2 |
+| 2911 | [不定期来自澳宋的小道消息](content/2911/README.md) | ziming zhang | 1 |
+| 2912 | [一点小想法·某个结局](content/2912/README.md) | ziming zhang | 1 |
+| 2913 | [明帝逊位诏附记二则](content/2913/README.md) | 伊格得拉修 | 1 |
+| 2914 | [教育、心理学](content/2914/README.md) | legendtrace | 1 |
+| 2915 | [吴石芒和临高教会](content/2915/README.md) | mophy519 | 1 |
+| 2916 | [关于田独开发及奴隶贸易的又一重量级著作《血与骨》的摘录](content/2916/README.md) | 盗泉子（附属资料） | 1 |
+| 2917 | [再晚就跑了！](content/2917/README.md) | always红领巾 | 1 |
+| 2918 | [澳宋帝国的兴亡 / 宋帝国事典](content/2918/README.md) | Clock-Sonata | 1 |
+| 2919 | [荡髡志设定·情节碎片](content/2919/README.md) | smallfairyv2 | 1 |
+| 2920 | [元老院本纪](content/2920/README.md) | 达济（附属资料） | 1 |
+| 2921 | [髡人源起考](content/2921/README.md) | 农庄的鬼畜 / xiaoxindehua（一则） | 1 |
+| 2922 | [李富贵在穿越二十大上的秘密报告：当年弓虽女干萨琳娜的居然是...](content/2922/README.md) | 轻音体柔戴嫣萝（附属资料） | 1 |
+| 2923 | [临高的蛋疼 各种社团](content/2923/README.md) | 海盗 / 肥仔曙（回帖）（附属资料） | 1 |
+| 2924 | [元老继承人在反贪风暴后坠艇，其父是澳宋国务卿](content/2924/README.md) | 赵学浩（附属资料） | 1 |
+| 2925 | [盗泉真人释道笔录及杂谈](content/2925/README.md) | lzlaakkqq（附属资料） | 1 |
+| 2926 | [《张岱游临高》的建议·附信](content/2926/README.md) | 琼府县办刘主任 | 1 |
+| 2927 | [帝国长女团仪式（原帖片段）](content/2927/README.md) | 红茶提督 | 1 |
+| 2928 | [刘元老在内部“巫蛊案”总结及善后会议上的发言](content/2928/README.md) | 琼府县办刘主任 | 1 |
+| 2929 | [前畋史](content/2929/README.md) | 黄汉民 | 1 |
+| 2930 | [夯土房屋提案·引子](content/2930/README.md) | zjq9931 | 1 |
+| 2931 | [澳宋与纸甲·附篇](content/2931/README.md) | 林登万球 | 1 |
+| 2932 | [澳洲棋](content/2932/README.md) | 巧虎 | 1 |
+| 2933 | [疟疾粉应该成为对黎区民族工作发挥重要作用的中成药](content/2933/README.md) | 盗泉子 | 1 |
+| 2934 | [服制的小插曲 / 白多禄的困惑](content/2934/README.md) | 盗泉子 | 1 |
+| 2935 | [关于分辨真假元老的若干标准](content/2935/README.md) | ziming zhang | 1 |
