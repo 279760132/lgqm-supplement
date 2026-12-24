@@ -64,3 +64,12 @@
 | 02 | [P02-关于蓝色和绿色染料（北朝作者笔记）](0002.01.md) | 本站存稿 |
 | 02 | [P02-出访船型与领队的设定](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%AC%A7%E6%B4%B2%E8%A1%8C%E7%BA%AA.txt#L702-L720) | 图书馆历史版 |
 | 03 | [P03-英国造船年表与船队设定](0003.02.md) | 本站存稿 |
+
+## 旧稿与校补
+
+按图书馆历史原页的行段标出差异，部分文字与主读本重合。标明沿用的条目已由该卷的整页索引覆盖。
+
+| 编号 | 原页行段 | 分类 | 索引 | 校补说明 |
+| --- | --- | --- | --- | --- |
+| 旧01 | [第三章 · 琼问起白金汉公爵一家](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%AC%A7%E6%B4%B2%E8%A1%8C%E7%BA%AA.txt#L428-L436) | 合订本异文 | 新增定位 | 婚约对象及保护人的说法与现行第三章不同。保留五段问答供对照。 |
+| 旧02 | [第五章 · 索尼娅的家世](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%AC%A7%E6%B4%B2%E8%A1%8C%E7%BA%AA.txt#L1011-L1011) | 合订本异文 | 新增定位 | 旧稿对索尼娅父亲的爵位、姓氏及其变迁另有交代。 |

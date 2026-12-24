@@ -59,3 +59,11 @@
 | 原序或制作序号 | 篇名 | 版本 |
 | ---: | --- | --- |
 | — | [读书人的新生命（历史合订本）](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%AF%BB%E4%B9%A6%E4%BA%BA%E7%9A%84%E6%96%B0%E7%94%9F%E5%91%BD.txt) | 图书馆历史版 |
+
+## 旧稿与校补
+
+按图书馆历史原页的行段标出差异，部分文字与主读本重合。标明沿用的条目已由该卷的整页索引覆盖。
+
+| 编号 | 原页行段 | 分类 | 索引 | 校补说明 |
+| --- | --- | --- | --- | --- |
+| 旧01 | [开篇说明](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%AF%BB%E4%B9%A6%E4%BA%BA%E7%9A%84%E6%96%B0%E7%94%9F%E5%91%BD.txt#L36-L40) | 作者附记 | [沿用卷 2015](../2015/README.md) | 历史合订本已在补遗库登记。单列首三段，供阅读正文前参看。 |

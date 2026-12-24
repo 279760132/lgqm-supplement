@@ -15,3 +15,7 @@
 - [北朝存档 · 1](https://beichao.halu.lu/beichao/667321/)
 - [百度贴吧 · 2](https://tieba.baidu.com/p/4800051752)
 - [临高启明论坛 · 3](https://lgqmonline.top/thread-669-1-1.html)
+
+## 论坛改题
+
+[《道长出山记》](https://lgqmonline.top/thread-3899-1-1.html)的原帖题名明确标出旧名《邪术同人急就章》。论坛账号为崔汉唐，历史页保留原署名及五十节正文。两版未逐字比对。题录号 S0624 可通过[对照表](../../sources/related.csv)查询。

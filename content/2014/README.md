@@ -185,3 +185,13 @@ ayooyoo 发起、多人合著　·　[全书目录](../../README.md)
 | 原序或制作序号 | 篇名 | 版本 |
 | ---: | --- | --- |
 | — | [髡事指录（历史合订本）](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%AB%A1%E4%BA%8B%E6%8C%87%E5%BD%95.txt) | 图书馆历史版 |
+
+## 旧稿与校补
+
+按图书馆历史原页的行段标出差异，部分文字与主读本重合。标明沿用的条目已由该卷的整页索引覆盖。
+
+| 编号 | 原页行段 | 分类 | 索引 | 校补说明 |
+| --- | --- | --- | --- | --- |
+| 旧01 | [髡人·合订本异文](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%AB%A1%E4%BA%8B%E6%8C%87%E5%BD%95.txt#L77-L89) | 合订本异文 | [沿用卷 2014](../2014/README.md) | 2014 卷第 3 篇。合订本多一段宋室后裔与澳宋名号的说法，篇末另叙内府收集器物和京师破城后的情形。保留全则。 |
+| 旧02 | [首长·合订本异文](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%AB%A1%E4%BA%8B%E6%8C%87%E5%BD%95.txt#L95-L101) | 合订本异文 | [沿用卷 2014](../2014/README.md) | 2014 卷第 5 篇。合订本用叙述者自述推想称谓来历，篇末又补写髡人皆自称首长的解释。分章本改作南伯云注。保留全则。 |
+| 旧03 | [契卡·合订本异文](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%AB%A1%E4%BA%8B%E6%8C%87%E5%BD%95.txt#L284-L287) | 合订本异文 | [沿用卷 2014](../2014/README.md) | 2014 卷第 33 篇。合订本第二段另记叙述者在临高听到的契卡名称与旧制渊源。保留全则。 |

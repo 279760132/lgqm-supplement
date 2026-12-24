@@ -45,3 +45,18 @@
 | 原序或制作序号 | 篇名 | 版本 |
 | ---: | --- | --- |
 | 1 | [P01 · 蓬莱番外-布是故乡柔-卷前资料](0001.01.md) | 本站存稿 |
+
+## 旧稿与校补
+
+按图书馆历史原页的行段标出差异，部分文字与主读本重合。标明沿用的条目已由该卷的整页索引覆盖。
+
+| 编号 | 原页行段 | 分类 | 索引 | 校补说明 |
+| --- | --- | --- | --- | --- |
+| 旧01 | [丝坊与棉厂](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%93%AC%E8%8E%B1%EF%BC%88%E7%BE%8E%E6%B4%B2%EF%BC%89%E7%BA%AA%E4%BA%8B.txt#L5421-L5485) | 合订本异文 | [沿用卷 2013](../2013/README.md) | 《布是故乡柔》旧版第一章。正文第一篇及补充材料与旧版的成段对白和动作有明显差异。 |
+| 旧02 | [前往临高](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%93%AC%E8%8E%B1%EF%BC%88%E7%BE%8E%E6%B4%B2%EF%BC%89%E7%BA%AA%E4%BA%8B.txt#L5487-L5563) | 合订本异文 | [沿用卷 2013](../2013/README.md) | 《布是故乡柔》旧版第二章。相应段落的对话在第 2 篇有大段改写。 |
+| 旧03 | [大户与大户](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%93%AC%E8%8E%B1%EF%BC%88%E7%BE%8E%E6%B4%B2%EF%BC%89%E7%BA%AA%E4%BA%8B.txt#L5685-L5775) | 合订本异文 | [沿用卷 2013](../2013/README.md) | 《布是故乡柔》旧版第四章。有关临高工业与生产的讨论另有写法，保留现编删去的段落。 |
+| 旧04 | [参观工厂](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%93%AC%E8%8E%B1%EF%BC%88%E7%BE%8E%E6%B4%B2%EF%BC%89%E7%BA%AA%E4%BA%8B.txt#L5777-L5859) | 合订本异文 | [沿用卷 2013](../2013/README.md) | 《布是故乡柔》旧版第五章。现编题作《产业园区》，开头及后文多段有异。图注略。 |
+| 旧05 | [奸商与“奸商”](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%93%AC%E8%8E%B1%EF%BC%88%E7%BE%8E%E6%B4%B2%EF%BC%89%E7%BA%AA%E4%BA%8B.txt#L6096-L6167) | 独立旧稿 | [沿用卷 2013](../2013/README.md) | 《布是故乡柔》旧版第八章，内容与现编第八章《市场与原料》不同。 |
+| 旧06 | [说服](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%93%AC%E8%8E%B1%EF%BC%88%E7%BE%8E%E6%B4%B2%EF%BC%89%E7%BA%AA%E4%BA%8B.txt#L6271-L6383) | 合订本异文 | [沿用卷 2013](../2013/README.md) | 《布是故乡柔》旧版第十章。相应段落关于工厂和陈家的内容与第 10 篇有成段差异。 |
+| 旧07 | [纺与棉](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%93%AC%E8%8E%B1%EF%BC%88%E7%BE%8E%E6%B4%B2%EF%BC%89%E7%BA%AA%E4%BA%8B.txt#L6597-L6705) | 合订本异文 | [沿用卷 2013](../2013/README.md) | 《布是故乡柔》旧版第十三章。旧稿涉及企划与纺织的一大段对话及叙事在第 13 篇被替换，旧文约千字。图注略。 |
+| 旧08 | [新港西路144号](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%93%AC%E8%8E%B1%EF%BC%88%E7%BE%8E%E6%B4%B2%EF%BC%89%E7%BA%AA%E4%BA%8B.txt#L6707-L6819) | 合订本异文 | [沿用卷 2013](../2013/README.md) | 《布是故乡柔》旧版第十四章。开头问答与第 14 篇不同。属单句异文，略去尾部附图。 |

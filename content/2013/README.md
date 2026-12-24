@@ -139,3 +139,21 @@
 | 原序或制作序号 | 篇名 | 版本 |
 | ---: | --- | --- |
 | — | [蓬莱（美洲）纪事（历史合订本）](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%93%AC%E8%8E%B1%EF%BC%88%E7%BE%8E%E6%B4%B2%EF%BC%89%E7%BA%AA%E4%BA%8B.txt) | 图书馆历史版 |
+
+## 旧稿与校补
+
+按图书馆历史原页的行段标出差异，部分文字与主读本重合。标明沿用的条目已由该卷的整页索引覆盖。
+
+| 编号 | 原页行段 | 分类 | 索引 | 校补说明 |
+| --- | --- | --- | --- | --- |
+| 旧01 | [准备](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%93%AC%E8%8E%B1%EF%BC%88%E7%BE%8E%E6%B4%B2%EF%BC%89%E7%BA%AA%E4%BA%8B.txt#L194-L300) | 合订本异文 | [沿用卷 2013](../2013/README.md) | 《蓬莱公司》旧版第二章。与第 30 篇《准备》及附录中的《春雷前的细雨》均有重合，旧版另有成段对白和叙述。 |
+| 旧02 | [风波](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%93%AC%E8%8E%B1%EF%BC%88%E7%BE%8E%E6%B4%B2%EF%BC%89%E7%BA%AA%E4%BA%8B.txt#L493-L705) | 独立旧稿 | [沿用卷 2013](../2013/README.md) | 《蓬莱公司》旧版第五章。现编第五章为《船舶》。此处略去转引《郑氏风云》的尾注。 |
+| 旧03 | [走向深蓝](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%93%AC%E8%8E%B1%EF%BC%88%E7%BE%8E%E6%B4%B2%EF%BC%89%E7%BA%AA%E4%BA%8B.txt#L897-L965) | 合订本异文 | [沿用卷 2013](../2013/README.md) | 《万里蓬莱》旧版第三章。比第 36 篇多出三处句段，分别涉及人物反应、出海说明及船长对白。 |
+| 旧04 | [雏鹰与海](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%93%AC%E8%8E%B1%EF%BC%88%E7%BE%8E%E6%B4%B2%EF%BC%89%E7%BA%AA%E4%BA%8B.txt#L967-L1041) | 合订本异文 | [沿用卷 2013](../2013/README.md) | 《万里蓬莱》旧版第四章。相应段落有成段异文，见第 37 篇对照。 |
+| 旧05 | [第八十难](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%93%AC%E8%8E%B1%EF%BC%88%E7%BE%8E%E6%B4%B2%EF%BC%89%E7%BA%AA%E4%BA%8B.txt#L1340-L1472) | 合订本异文 | [沿用卷 2013](../2013/README.md) | 《万里蓬莱》旧版第八章。与第 41 篇相比，相应段落保留一段船上对话及叙述。 |
+| 旧06 | [黑鹰](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%93%AC%E8%8E%B1%EF%BC%88%E7%BE%8E%E6%B4%B2%EF%BC%89%E7%BA%AA%E4%BA%8B.txt#L1648-L1780) | 合订本异文 | [沿用卷 2013](../2013/README.md) | 《万里蓬莱》旧版第十章。旧稿中的整段在第 43 篇缺失，相应段落另有多处对白变化。 |
+| 旧07 | [会议（1）](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%93%AC%E8%8E%B1%EF%BC%88%E7%BE%8E%E6%B4%B2%EF%BC%89%E7%BA%AA%E4%BA%8B.txt#L2804-L2864) | 合订本异文 | [沿用卷 2013](../2013/README.md) | 《万里蓬莱》旧版会议上篇。第 54 篇结尾与旧版不同，旧稿留有与提议相关的额外叙述。 |
+| 旧08 | [福佬美洲历险记 · 序](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%93%AC%E8%8E%B1%EF%BC%88%E7%BE%8E%E6%B4%B2%EF%BC%89%E7%BA%AA%E4%BA%8B.txt#L3192-L3206) | 独立旧稿 | [沿用卷 2013](../2013/README.md) | 历史合订本《福佬美洲历险记》卷首对话。与现编第 58 篇《序》不同。 |
+| 旧09 | [土地券内有大门道，白德明红区划农田](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%93%AC%E8%8E%B1%EF%BC%88%E7%BE%8E%E6%B4%B2%EF%BC%89%E7%BA%AA%E4%BA%8B.txt#L3848-L3941) | 合订本异文 | [沿用卷 2013](../2013/README.md) | 《福佬美洲历险记》旧版第七章。相应段落多出一句有关材料与工业的说明，在第 65 篇未见。属单句异文，图注略。 |
+| 旧10 | [麻雀城小小五脏全，陋室处又遇巧妙缘](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%93%AC%E8%8E%B1%EF%BC%88%E7%BE%8E%E6%B4%B2%EF%BC%89%E7%BA%AA%E4%BA%8B.txt#L3943-L4037) | 合订本异文 | [沿用卷 2013](../2013/README.md) | 《福佬美洲历险记》旧版第八章。旧稿有关商业和午饭的叙述与第 66 篇有集中改写。图注略。 |
+| 旧11 | [西班牙绞刑除证据，蓬莱劫疑云迷重重](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%93%AC%E8%8E%B1%EF%BC%88%E7%BE%8E%E6%B4%B2%EF%BC%89%E7%BA%AA%E4%BA%8B.txt#L4854-L4918) | 合订本异文 | [沿用卷 2013](../2013/README.md) | 《福佬美洲历险记》旧版第十六章。比第 74 篇多出若干对白和调查细节。 |
