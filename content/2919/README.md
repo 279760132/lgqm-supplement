@@ -14,3 +14,7 @@ smallfairyv2　·　2919　·　[历史卷目录](../../HISTORY.md)　·　[全�
 ## 原帖与同题入口
 
 - [lgqmonline.top · 1](https://lgqmonline.top/thread-610-1-1.html)
+
+## 校补位置
+
+[前六题 · L74-L121](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%8D%A1%E9%AB%A1%E5%BF%97%E8%AE%BE%E5%AE%9A.txt#L74-L121)。原页“情节碎片”共有十题，这里可查《靖难之迷》至《第十三区》六题。

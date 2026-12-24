@@ -15,3 +15,7 @@ diaalphisto　·　2623　·　[历史卷目录](../../HISTORY.md)　·　[全�
 - [北朝存档 · 1](https://beichao.halu.lu/beichao/43036/)
 - [百度贴吧 · 2](https://tieba.baidu.com/p/1664105146)
 - [临高启明论坛 · 3](https://lgqmonline.top/thread-175-1-1.html)
+
+## 校补位置
+
+[吞并白沙末句 · L1328](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/43036.md#L1328)。据作者帖所列六篇中的《吞并白沙》，接在第 1326 行以后。

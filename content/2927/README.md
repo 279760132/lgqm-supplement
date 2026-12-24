@@ -15,3 +15,7 @@
 
 - [beichao.halu.lu · 1](https://beichao.halu.lu/beichao/39953/)
 - [lgqmonline.top · 2](https://lgqmonline.top/thread-379-1-1.html)
+
+## 校补位置
+
+[镜头开场 · L35](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%85%BC%E5%A1%AB%E5%B8%9D%E5%9B%BD%E9%95%BF%E5%A5%B3%E5%9B%A2%E6%AD%8C%E4%B8%80%E9%A6%96.txt#L35)。镜头转向的开场叙述在第 35 行，后接仪式片段。

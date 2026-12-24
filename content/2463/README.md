@@ -23,3 +23,4 @@
 ## 北朝原帖校补
 
 - [作者 21 次叙事更新对照](../../sources/collation.md#新文化运动逐楼定位)。原页面缺少部分题号，相关正文可以在旧稿中定位，后续仍待查。
+- 作者在 2018 年 4 月 5 日于[第 13 次更新之后](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/745551.md#L1536-L1588)表示完篇，4 月 16 日又[从第 14 次更新接续](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/745551.md#L1792-L1798)。按日期区分两段连载。

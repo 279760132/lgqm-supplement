@@ -15,3 +15,7 @@
 - [北朝存档 · 1](https://beichao.halu.lu/beichao/675445/)
 - [百度贴吧 · 2](https://tieba.baidu.com/p/4871846217)
 - [临高启明论坛 · 3](https://lgqmonline.top/thread-720-1-1.html)
+
+## 校补位置
+
+[竭诚拥戴与恩典 · L410-L476](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/675445.md#L410-L476)。第 408 行署名木头猴。此篇独立于原页课文，单独署名。
