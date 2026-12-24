@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [临高时报的土著写手](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%B4%E9%AB%98%E6%97%B6%E6%8A%A5%E7%9A%84%E5%9C%9F%E8%91%97%E5%86%99%E6%89%8B.txt) | 深海鱼类 | 历史底稿 | 未注明 |
+| 1 | [临高时报的土著写手](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%B4%E9%AB%98%E6%97%B6%E6%8A%A5%E7%9A%84%E5%9C%9F%E8%91%97%E5%86%99%E6%89%8B.txt) | 深海鱼类 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%B4%E9%AB%98%E6%97%B6%E6%8A%A5%E7%9A%84%E5%9C%9F%E8%91%97%E5%86%99%E6%89%8B.txt#L15) |
 
 ## 相关入口
 

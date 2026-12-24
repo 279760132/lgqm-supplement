@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [魏斯·兰度的临高之行](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%AD%8F%E6%96%AF%C2%B7%E5%85%B0%E5%BA%A6%E7%9A%84%E4%B8%B4%E9%AB%98%E4%B9%8B%E8%A1%8C.txt) | 兰度 | 历史底稿 | 未注明 |
+| 1 | [魏斯·兰度的临高之行](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%AD%8F%E6%96%AF%C2%B7%E5%85%B0%E5%BA%A6%E7%9A%84%E4%B8%B4%E9%AB%98%E4%B9%8B%E8%A1%8C.txt) | 兰度 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%AD%8F%E6%96%AF%C2%B7%E5%85%B0%E5%BA%A6%E7%9A%84%E4%B8%B4%E9%AB%98%E4%B9%8B%E8%A1%8C.txt#L26) |
 
 ## 相关入口
 

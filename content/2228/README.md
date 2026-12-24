@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [卓一凡与练霓裳](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%8D%93%E4%B8%80%E5%87%A1%E4%B8%8E%E7%BB%83%E9%9C%93%E8%A3%B3.txt) | 笑看风云淡 | 历史底稿 | 未注明 |
+| 1 | [卓一凡与练霓裳](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%8D%93%E4%B8%80%E5%87%A1%E4%B8%8E%E7%BB%83%E9%9C%93%E8%A3%B3.txt) | 笑看风云淡 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%8D%93%E4%B8%80%E5%87%A1%E4%B8%8E%E7%BB%83%E9%9C%93%E8%A3%B3.txt#L15) |
 
 ## 相关入口
 

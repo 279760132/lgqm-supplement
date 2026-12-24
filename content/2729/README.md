@@ -6,7 +6,7 @@ scatfish　·　2729　·　[历史卷目录](../../HISTORY.md)　·　[全书�
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [继续发动机前的众生同人](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%BB%A7%E7%BB%AD%E5%8F%91%E5%8A%A8%E6%9C%BA%E5%89%8D%E7%9A%84%E4%BC%97%E7%94%9F%E5%90%8C%E4%BA%BA.txt) | scatfish | 历史底稿 | 未注明 |
+| 1 | [继续发动机前的众生同人](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%BB%A7%E7%BB%AD%E5%8F%91%E5%8A%A8%E6%9C%BA%E5%89%8D%E7%9A%84%E4%BC%97%E7%94%9F%E5%90%8C%E4%BA%BA.txt) | scatfish | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%BB%A7%E7%BB%AD%E5%8F%91%E5%8A%A8%E6%9C%BA%E5%89%8D%E7%9A%84%E4%BC%97%E7%94%9F%E5%90%8C%E4%BA%BA.txt#L15) |
 
 ## 相关入口
 

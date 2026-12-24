@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [帝国余晖](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%B8%9D%E5%9B%BD%E4%BD%99%E6%99%96.txt) | 未署名 | 历史底稿 | 未注明 |
+| 1 | [帝国余晖](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%B8%9D%E5%9B%BD%E4%BD%99%E6%99%96.txt) | 未署名 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%B8%9D%E5%9B%BD%E4%BD%99%E6%99%96.txt#L15) |
 
 ## 相关入口
 

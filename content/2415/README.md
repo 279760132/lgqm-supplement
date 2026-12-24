@@ -6,7 +6,7 @@ angel7th　·　2415　·　[历史卷目录](../../HISTORY.md)　·　[全书�
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [我们的世界](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%88%91%E4%BB%AC%E7%9A%84%E4%B8%96%E7%95%8C.txt) | angel7th | 历史底稿 | 未注明 |
+| 1 | [我们的世界](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%88%91%E4%BB%AC%E7%9A%84%E4%B8%96%E7%95%8C.txt) | angel7th | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%88%91%E4%BB%AC%E7%9A%84%E4%B8%96%E7%95%8C.txt#L14) |
 
 ## 相关入口
 

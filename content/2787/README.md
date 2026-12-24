@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [要不要带血的速度](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%A6%81%E4%B8%8D%E8%A6%81%E5%B8%A6%E8%A1%80%E7%9A%84%E9%80%9F%E5%BA%A6.txt) | 海盗 | 历史底稿 | 未注明 |
+| 1 | [要不要带血的速度](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%A6%81%E4%B8%8D%E8%A6%81%E5%B8%A6%E8%A1%80%E7%9A%84%E9%80%9F%E5%BA%A6.txt) | 海盗 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%A6%81%E4%B8%8D%E8%A6%81%E5%B8%A6%E8%A1%80%E7%9A%84%E9%80%9F%E5%BA%A6.txt#L15) |
 
 ## 相关入口
 

@@ -6,7 +6,7 @@ mariner　·　2891　·　[历史卷目录](../../HISTORY.md)　·　[全书目
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [黄禀坤回家之后](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%BB%84%E7%A6%80%E5%9D%A4%E5%9B%9E%E5%AE%B6%E4%B9%8B%E5%90%8E.txt) | mariner | 历史底稿 | 未注明 |
+| 1 | [黄禀坤回家之后](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%BB%84%E7%A6%80%E5%9D%A4%E5%9B%9E%E5%AE%B6%E4%B9%8B%E5%90%8E.txt) | mariner | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%BB%84%E7%A6%80%E5%9D%A4%E5%9B%9E%E5%AE%B6%E4%B9%8B%E5%90%8E.txt#L15) |
 
 ## 相关入口
 

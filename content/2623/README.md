@@ -6,7 +6,7 @@ diaalphisto　·　2623　·　[历史卷目录](../../HISTORY.md)　·　[全�
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [琼山故事汇](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%90%BC%E5%B1%B1%E6%95%85%E4%BA%8B%E6%B1%87.txt) | diaalphisto | 历史底稿 | 未注明 |
+| 1 | [琼山故事汇](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%90%BC%E5%B1%B1%E6%95%85%E4%BA%8B%E6%B1%87.txt) | diaalphisto | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%90%BC%E5%B1%B1%E6%95%85%E4%BA%8B%E6%B1%87.txt#L27) |
 
 ## 相关入口
 

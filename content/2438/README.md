@@ -6,7 +6,7 @@ Itany　·　2438　·　[历史卷目录](../../HISTORY.md)　·　[全书目�
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [拯救巡抚孙元化](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%8B%AF%E6%95%91%E5%B7%A1%E6%8A%9A%E5%AD%99%E5%85%83%E5%8C%96.txt) | Itany | 历史底稿 | 未注明 |
+| 1 | [拯救巡抚孙元化](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%8B%AF%E6%95%91%E5%B7%A1%E6%8A%9A%E5%AD%99%E5%85%83%E5%8C%96.txt) | Itany | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%8B%AF%E6%95%91%E5%B7%A1%E6%8A%9A%E5%AD%99%E5%85%83%E5%8C%96.txt#L19) |
 
 ## 相关入口
 

@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [且尽杯中酒](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%94%E5%B0%BD%E6%9D%AF%E4%B8%AD%E9%85%92.txt) | 盗泉子 | 历史底稿 | 未注明 |
+| 1 | [且尽杯中酒](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%94%E5%B0%BD%E6%9D%AF%E4%B8%AD%E9%85%92.txt) | 盗泉子 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%94%E5%B0%BD%E6%9D%AF%E4%B8%AD%E9%85%92.txt#L14) |
 
 ## 相关入口
 

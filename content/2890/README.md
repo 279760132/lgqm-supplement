@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [黄安德的饭局](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%BB%84%E5%AE%89%E5%BE%B7%E7%9A%84%E9%A5%AD%E5%B1%80.txt) | 不懂装懂 | 历史底稿 | 未注明 |
+| 1 | [黄安德的饭局](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%BB%84%E5%AE%89%E5%BE%B7%E7%9A%84%E9%A5%AD%E5%B1%80.txt) | 不懂装懂 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%BB%84%E5%AE%89%E5%BE%B7%E7%9A%84%E9%A5%AD%E5%B1%80.txt#L15) |
 
 ## 相关入口
 

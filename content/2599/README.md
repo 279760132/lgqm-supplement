@@ -14,3 +14,10 @@ duyiqun0203　·　2599　·　[历史卷目录](../../HISTORY.md)　·　[全�
 
 - [北朝存档 · 1](https://beichao.halu.lu/beichao/762399/)
 - [临高启明论坛 · 2](https://lgqmonline.top/thread-1160-1-1.html)
+
+## 北朝原帖校补
+
+- [来货经过 · 原帖 762399 第 872–880 行](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/762399.md#L872-L880)　从首行编辑标记之后开始，至第 880 行末。
+- [建园理由 · 原帖 762399 第 2150 行](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/762399.md#L2150)　第 1 至 1,555 个字符，保留链接文字。后文已见旧稿。
+- [闭园回顾 · 原帖 762399 第 2626 行](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/762399.md#L2626)　整行。
+- [作者末注 · 原帖 762399 第 2636 行](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/762399.md#L2636)　整行。

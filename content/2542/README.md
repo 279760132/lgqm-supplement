@@ -15,3 +15,7 @@
 - [北朝存档 · 1](https://beichao.halu.lu/beichao/672008/)
 - [百度贴吧 · 2](https://tieba.baidu.com/p/4810990862)
 - [临高启明论坛 · 3](https://lgqmonline.top/thread-667-1-1.html)
+
+## 北朝原帖校补
+
+- [曾卷首案收尾](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/672008.md#L1610-L1640)只对应首案，不能据此判断整个系列完结。

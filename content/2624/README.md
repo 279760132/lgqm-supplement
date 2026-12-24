@@ -6,7 +6,7 @@ cdisou　·　2624　·　[历史卷目录](../../HISTORY.md)　·　[全书目�
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [生物实验室](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%94%9F%E7%89%A9%E5%AE%9E%E9%AA%8C%E5%AE%A4.txt) | cdisou | 历史底稿 | 未注明 |
+| 1 | [生物实验室](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%94%9F%E7%89%A9%E5%AE%9E%E9%AA%8C%E5%AE%A4.txt) | cdisou | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%94%9F%E7%89%A9%E5%AE%9E%E9%AA%8C%E5%AE%A4.txt#L15) |
 
 ## 相关入口
 

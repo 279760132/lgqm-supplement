@@ -19,3 +19,7 @@
 - [百度贴吧 · 2](https://tieba.baidu.com/p/5623982733)
 - [临高启明论坛 · 3](https://lgqmonline.top/thread-1163-1-1.html)
 - [临高启明论坛 · 4](https://lgqmonline.top/thread-1064-1-1.html)
+
+## 北朝原帖校补
+
+- [作者 21 次叙事更新对照](../../sources/collation.md#新文化运动逐楼定位)。原页面缺少部分题号，相关正文可以在旧稿中定位，后续仍待查。

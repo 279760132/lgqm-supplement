@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [吾有奇计，可退髡贼](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%90%BE%E6%9C%89%E5%A5%87%E8%AE%A1%EF%BC%8C%E5%8F%AF%E9%80%80%E9%AB%A1%E8%B4%BC.txt) | 鹰从天降 | 历史底稿 | 未注明 |
+| 1 | [吾有奇计，可退髡贼](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%90%BE%E6%9C%89%E5%A5%87%E8%AE%A1%EF%BC%8C%E5%8F%AF%E9%80%80%E9%AB%A1%E8%B4%BC.txt) | 鹰从天降 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%90%BE%E6%9C%89%E5%A5%87%E8%AE%A1%EF%BC%8C%E5%8F%AF%E9%80%80%E9%AB%A1%E8%B4%BC.txt#L16) |
 
 ## 相关入口
 

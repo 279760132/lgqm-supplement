@@ -6,7 +6,7 @@ xuzhilin　·　2358　·　[历史卷目录](../../HISTORY.md)　·　[全书�
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [帝国科学院的前身](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%B8%9D%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E7%9A%84%E5%89%8D%E8%BA%AB.txt) | xuzhilin | 历史底稿 | 未注明 |
+| 1 | [帝国科学院的前身](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%B8%9D%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E7%9A%84%E5%89%8D%E8%BA%AB.txt) | xuzhilin | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%B8%9D%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E7%9A%84%E5%89%8D%E8%BA%AB.txt#L14) |
 
 ## 相关入口
 

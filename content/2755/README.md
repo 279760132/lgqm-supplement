@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [芳草地的非日常](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%8A%B3%E8%8D%89%E5%9C%B0%E7%9A%84%E9%9D%9E%E6%97%A5%E5%B8%B8.txt) | 原子光谱 | 历史底稿 | 未注明 |
+| 1 | [芳草地的非日常](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%8A%B3%E8%8D%89%E5%9C%B0%E7%9A%84%E9%9D%9E%E6%97%A5%E5%B8%B8.txt) | 原子光谱 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%8A%B3%E8%8D%89%E5%9C%B0%E7%9A%84%E9%9D%9E%E6%97%A5%E5%B8%B8.txt#L15) |
 
 ## 相关入口
 

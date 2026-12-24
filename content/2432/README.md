@@ -6,7 +6,7 @@ ft1603586　·　2432　·　[历史卷目录](../../HISTORY.md)　·　[全书�
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [扬帆太平洋](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%89%AC%E5%B8%86%E5%A4%AA%E5%B9%B3%E6%B4%8B.txt) | ft1603586 | 历史底稿 | 未注明 |
+| 1 | [扬帆太平洋](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%89%AC%E5%B8%86%E5%A4%AA%E5%B9%B3%E6%B4%8B.txt) | ft1603586 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%89%AC%E5%B8%86%E5%A4%AA%E5%B9%B3%E6%B4%8B.txt#L15) |
 
 ## 相关入口
 

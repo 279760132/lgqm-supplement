@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [临高文史资料摘抄2篇](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%B4%E9%AB%98%E6%96%87%E5%8F%B2%E8%B5%84%E6%96%99%E6%91%98%E6%8A%842%E7%AF%87.txt) | 汉家天子使 | 历史底稿 | 未注明 |
+| 1 | [临高文史资料摘抄2篇](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%B4%E9%AB%98%E6%96%87%E5%8F%B2%E8%B5%84%E6%96%99%E6%91%98%E6%8A%842%E7%AF%87.txt) | 汉家天子使 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%B4%E9%AB%98%E6%96%87%E5%8F%B2%E8%B5%84%E6%96%99%E6%91%98%E6%8A%842%E7%AF%87.txt#L15) |
 
 ## 相关入口
 

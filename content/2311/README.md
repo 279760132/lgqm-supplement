@@ -15,3 +15,8 @@
 - [北朝存档 · 1](https://beichao.halu.lu/beichao/543288/)
 - [临高启明论坛 · 2](https://lgqmonline.top/thread-140-1-1.html)
 - [百度贴吧 · 3](https://tieba.baidu.com/p/4214416550)
+
+## 北朝原帖校补
+
+- [李华梅支线补段 · 原帖 543288 第 3230 行](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/543288.md#L3230)　第 6,224 个字符至行尾，共 489 个字符。支线仍待续。
+- [吴投主线收尾](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/543288.md#L8474-L8482)和[两条线的说明](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/543288.md#L8544-L8556)应与[支线待续](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/543288.md#L8824-L8838)分开看。

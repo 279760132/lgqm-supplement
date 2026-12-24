@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [文献中的澳宋帝国](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%96%87%E7%8C%AE%E4%B8%AD%E7%9A%84%E6%BE%B3%E5%AE%8B%E5%B8%9D%E5%9B%BD.txt) | 荣誉的条顿骑士 | 历史底稿 | 未注明 |
+| 1 | [文献中的澳宋帝国](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%96%87%E7%8C%AE%E4%B8%AD%E7%9A%84%E6%BE%B3%E5%AE%8B%E5%B8%9D%E5%9B%BD.txt) | 荣誉的条顿骑士 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%96%87%E7%8C%AE%E4%B8%AD%E7%9A%84%E6%BE%B3%E5%AE%8B%E5%B8%9D%E5%9B%BD.txt#L15) |
 
 ## 相关入口
 

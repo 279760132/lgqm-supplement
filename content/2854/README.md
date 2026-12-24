@@ -6,7 +6,7 @@ tr19821201　·　2854　·　[历史卷目录](../../HISTORY.md)　·　[全书
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [霓虹灯下的真理部](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%9C%93%E8%99%B9%E7%81%AF%E4%B8%8B%E7%9A%84%E7%9C%9F%E7%90%86%E9%83%A8.txt) | tr19821201 | 历史底稿 | 未注明 |
+| 1 | [霓虹灯下的真理部](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%9C%93%E8%99%B9%E7%81%AF%E4%B8%8B%E7%9A%84%E7%9C%9F%E7%90%86%E9%83%A8.txt) | tr19821201 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%9C%93%E8%99%B9%E7%81%AF%E4%B8%8B%E7%9A%84%E7%9C%9F%E7%90%86%E9%83%A8.txt#L15) |
 
 ## 相关入口
 

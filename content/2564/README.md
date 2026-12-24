@@ -6,7 +6,7 @@ plhsj　·　2564　·　[历史卷目录](../../HISTORY.md)　·　[全书目�
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [潇湘夜语一则——破髡妙策](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%BD%87%E6%B9%98%E5%A4%9C%E8%AF%AD%E4%B8%80%E5%88%99%E2%80%94%E2%80%94%E7%A0%B4%E9%AB%A1%E5%A6%99%E7%AD%96.txt) | plhsj | 历史底稿 | 未注明 |
+| 1 | [潇湘夜语一则——破髡妙策](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%BD%87%E6%B9%98%E5%A4%9C%E8%AF%AD%E4%B8%80%E5%88%99%E2%80%94%E2%80%94%E7%A0%B4%E9%AB%A1%E5%A6%99%E7%AD%96.txt) | plhsj | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%BD%87%E6%B9%98%E5%A4%9C%E8%AF%AD%E4%B8%80%E5%88%99%E2%80%94%E2%80%94%E7%A0%B4%E9%AB%A1%E5%A6%99%E7%AD%96.txt#L18) |
 
 ## 相关入口
 

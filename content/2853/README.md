@@ -6,7 +6,7 @@ UnitedPirates　·　2853　·　[历史卷目录](../../HISTORY.md)　·　[全
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [震撼世界的一天](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%9C%87%E6%92%BC%E4%B8%96%E7%95%8C%E7%9A%84%E4%B8%80%E5%A4%A9.txt) | UnitedPirates | 历史底稿 | 未注明 |
+| 1 | [震撼世界的一天](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%9C%87%E6%92%BC%E4%B8%96%E7%95%8C%E7%9A%84%E4%B8%80%E5%A4%A9.txt) | UnitedPirates | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%9C%87%E6%92%BC%E4%B8%96%E7%95%8C%E7%9A%84%E4%B8%80%E5%A4%A9.txt#L15) |
 
 ## 相关入口
 

@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [云升观的课、张道士的书](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%BA%91%E5%8D%87%E8%A7%82%E7%9A%84%E8%AF%BE%E3%80%81%E5%BC%A0%E9%81%93%E5%A3%AB%E7%9A%84%E4%B9%A6.txt) | 盗泉子 | 历史底稿 | 未注明 |
+| 1 | [云升观的课、张道士的书](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%BA%91%E5%8D%87%E8%A7%82%E7%9A%84%E8%AF%BE%E3%80%81%E5%BC%A0%E9%81%93%E5%A3%AB%E7%9A%84%E4%B9%A6.txt) | 盗泉子 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%BA%91%E5%8D%87%E8%A7%82%E7%9A%84%E8%AF%BE%E3%80%81%E5%BC%A0%E9%81%93%E5%A3%AB%E7%9A%84%E4%B9%A6.txt#L14) |
 
 ## 相关入口
 

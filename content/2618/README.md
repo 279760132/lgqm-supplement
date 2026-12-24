@@ -6,7 +6,7 @@ look234　·　2618　·　[历史卷目录](../../HISTORY.md)　·　[全书目
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [王者之霸](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%8E%8B%E8%80%85%E4%B9%8B%E9%9C%B8.txt) | look234 | 历史底稿 | 未注明 |
+| 1 | [王者之霸](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%8E%8B%E8%80%85%E4%B9%8B%E9%9C%B8.txt) | look234 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%8E%8B%E8%80%85%E4%B9%8B%E9%9C%B8.txt#L15) |
 
 ## 相关入口
 

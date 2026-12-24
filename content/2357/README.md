@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [帝国哥萨克](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%B8%9D%E5%9B%BD%E5%93%A5%E8%90%A8%E5%85%8B.txt) | 海盗 | 历史底稿 | 未注明 |
+| 1 | [帝国哥萨克](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%B8%9D%E5%9B%BD%E5%93%A5%E8%90%A8%E5%85%8B.txt) | 海盗 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%B8%9D%E5%9B%BD%E5%93%A5%E8%90%A8%E5%85%8B.txt#L15) |
 
 ## 相关入口
 

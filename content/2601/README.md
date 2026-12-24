@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [灵魂商人们在行动](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%81%B5%E9%AD%82%E5%95%86%E4%BA%BA%E4%BB%AC%E5%9C%A8%E8%A1%8C%E5%8A%A8.txt) | 盗泉子 | 历史底稿 | 未注明 |
+| 1 | [灵魂商人们在行动](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%81%B5%E9%AD%82%E5%95%86%E4%BA%BA%E4%BB%AC%E5%9C%A8%E8%A1%8C%E5%8A%A8.txt) | 盗泉子 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%81%B5%E9%AD%82%E5%95%86%E4%BA%BA%E4%BB%AC%E5%9C%A8%E8%A1%8C%E5%8A%A8.txt#L19) |
 
 ## 相关入口
 

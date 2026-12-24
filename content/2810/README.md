@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [连州治安战](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%BF%9E%E5%B7%9E%E6%B2%BB%E5%AE%89%E6%88%98.txt) | 中国24K的大哥 | 历史底稿 | 未注明 |
+| 1 | [连州治安战](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%BF%9E%E5%B7%9E%E6%B2%BB%E5%AE%89%E6%88%98.txt) | 中国24K的大哥 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%BF%9E%E5%B7%9E%E6%B2%BB%E5%AE%89%E6%88%98.txt#L30) |
 
 ## 相关入口
 

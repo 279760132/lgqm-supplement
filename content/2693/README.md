@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [突然而来的脑洞，片断](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%AA%81%E7%84%B6%E8%80%8C%E6%9D%A5%E7%9A%84%E8%84%91%E6%B4%9E%EF%BC%8C%E7%89%87%E6%96%AD.txt) | 东门吹雨 | 历史底稿 | 未注明 |
+| 1 | [突然而来的脑洞，片断](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%AA%81%E7%84%B6%E8%80%8C%E6%9D%A5%E7%9A%84%E8%84%91%E6%B4%9E%EF%BC%8C%E7%89%87%E6%96%AD.txt) | 东门吹雨 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%AA%81%E7%84%B6%E8%80%8C%E6%9D%A5%E7%9A%84%E8%84%91%E6%B4%9E%EF%BC%8C%E7%89%87%E6%96%AD.txt#L15) |
 
 ## 相关入口
 

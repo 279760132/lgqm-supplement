@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [马袅工业区伏击战](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%A9%AC%E8%A2%85%E5%B7%A5%E4%B8%9A%E5%8C%BA%E4%BC%8F%E5%87%BB%E6%88%98.txt) | 高级西点 | 历史底稿 | 未注明 |
+| 1 | [马袅工业区伏击战](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%A9%AC%E8%A2%85%E5%B7%A5%E4%B8%9A%E5%8C%BA%E4%BC%8F%E5%87%BB%E6%88%98.txt) | 高级西点 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%A9%AC%E8%A2%85%E5%B7%A5%E4%B8%9A%E5%8C%BA%E4%BC%8F%E5%87%BB%E6%88%98.txt#L14) |
 
 ## 相关入口
 

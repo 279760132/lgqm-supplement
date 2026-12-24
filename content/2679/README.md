@@ -6,7 +6,7 @@ Whisper禹锡　·　2679　·　[历史卷目录](../../HISTORY.md)　·　[全
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [神迹行动前传](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%A5%9E%E8%BF%B9%E8%A1%8C%E5%8A%A8%E5%89%8D%E4%BC%A0.txt) | Whisper禹锡 | 历史底稿 | 未注明 |
+| 1 | [神迹行动前传](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%A5%9E%E8%BF%B9%E8%A1%8C%E5%8A%A8%E5%89%8D%E4%BC%A0.txt) | Whisper禹锡 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%A5%9E%E8%BF%B9%E8%A1%8C%E5%8A%A8%E5%89%8D%E4%BC%A0.txt#L19) |
 
 ## 相关入口
 

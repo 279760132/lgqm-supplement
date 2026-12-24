@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [中元大祭众生相](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%AD%E5%85%83%E5%A4%A7%E7%A5%AD%E4%BC%97%E7%94%9F%E7%9B%B8.txt) | 盗泉子 | 历史底稿 | 未注明 |
+| 1 | [中元大祭众生相](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%AD%E5%85%83%E5%A4%A7%E7%A5%AD%E4%BC%97%E7%94%9F%E7%9B%B8.txt) | 盗泉子 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%AD%E5%85%83%E5%A4%A7%E7%A5%AD%E4%BC%97%E7%94%9F%E7%9B%B8.txt#L14) |
 
 ## 相关入口
 

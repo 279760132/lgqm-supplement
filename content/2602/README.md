@@ -6,7 +6,7 @@ lmx1982　·　2602　·　[历史卷目录](../../HISTORY.md)　·　[全书目
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [炮击旅顺](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%82%AE%E5%87%BB%E6%97%85%E9%A1%BA.txt) | lmx1982 | 历史底稿 | 未注明 |
+| 1 | [炮击旅顺](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%82%AE%E5%87%BB%E6%97%85%E9%A1%BA.txt) | lmx1982 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%82%AE%E5%87%BB%E6%97%85%E9%A1%BA.txt#L16) |
 
 ## 相关入口
 

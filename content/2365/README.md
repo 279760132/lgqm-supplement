@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [广东粮食收购](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%B9%BF%E4%B8%9C%E7%B2%AE%E9%A3%9F%E6%94%B6%E8%B4%AD.txt) | 平成球圣 | 历史底稿 | 未注明 |
+| 1 | [广东粮食收购](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%B9%BF%E4%B8%9C%E7%B2%AE%E9%A3%9F%E6%94%B6%E8%B4%AD.txt) | 平成球圣 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%B9%BF%E4%B8%9C%E7%B2%AE%E9%A3%9F%E6%94%B6%E8%B4%AD.txt#L20) |
 
 ## 相关入口
 

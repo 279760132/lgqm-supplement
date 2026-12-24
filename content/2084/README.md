@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [两朝髡事录1——闽海丹忠](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%A4%E6%9C%9D%E9%AB%A1%E4%BA%8B%E5%BD%951%E2%80%94%E2%80%94%E9%97%BD%E6%B5%B7%E4%B8%B9%E5%BF%A0.txt) | 生化体 | 历史底稿 | 未注明 |
+| 1 | [两朝髡事录1——闽海丹忠](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%A4%E6%9C%9D%E9%AB%A1%E4%BA%8B%E5%BD%951%E2%80%94%E2%80%94%E9%97%BD%E6%B5%B7%E4%B8%B9%E5%BF%A0.txt) | 生化体 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%A4%E6%9C%9D%E9%AB%A1%E4%BA%8B%E5%BD%951%E2%80%94%E2%80%94%E9%97%BD%E6%B5%B7%E4%B8%B9%E5%BF%A0.txt#L16) |
 
 ## 相关入口
 

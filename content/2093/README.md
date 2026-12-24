@@ -6,7 +6,7 @@ yyyyy78428　·　2093　·　[历史卷目录](../../HISTORY.md)　·　[全书
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [临高五十年](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%B4%E9%AB%98%E4%BA%94%E5%8D%81%E5%B9%B4.txt) | yyyyy78428 | 历史底稿 | 未注明 |
+| 1 | [临高五十年](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%B4%E9%AB%98%E4%BA%94%E5%8D%81%E5%B9%B4.txt) | yyyyy78428 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%B4%E9%AB%98%E4%BA%94%E5%8D%81%E5%B9%B4.txt#L15) |
 
 ## 相关入口
 

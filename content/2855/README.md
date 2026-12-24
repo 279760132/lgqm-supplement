@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [露阴鸡](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%9C%B2%E9%98%B4%E9%B8%A1.txt) | 圣天使高达380 | 历史底稿 | 未注明 |
+| 1 | [露阴鸡](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%9C%B2%E9%98%B4%E9%B8%A1.txt) | 圣天使高达380 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%9C%B2%E9%98%B4%E9%B8%A1.txt#L14) |
 
 ## 相关入口
 

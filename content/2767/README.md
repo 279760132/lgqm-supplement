@@ -6,7 +6,7 @@ rottenweed　·　2767　·　[历史卷目录](../../HISTORY.md)　·　[全书
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [菲律宾海风暴](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E6%B5%B7%E9%A3%8E%E6%9A%B4.txt) | rottenweed | 历史底稿 | 未注明 |
+| 1 | [菲律宾海风暴](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E6%B5%B7%E9%A3%8E%E6%9A%B4.txt) | rottenweed | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E6%B5%B7%E9%A3%8E%E6%9A%B4.txt#L15) |
 
 ## 相关入口
 

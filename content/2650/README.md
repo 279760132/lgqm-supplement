@@ -6,7 +6,7 @@ dby250　·　2650　·　[历史卷目录](../../HISTORY.md)　·　[全书目�
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [皇上出宫](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%9A%87%E4%B8%8A%E5%87%BA%E5%AE%AB.txt) | dby250 | 历史底稿 | 未注明 |
+| 1 | [皇上出宫](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%9A%87%E4%B8%8A%E5%87%BA%E5%AE%AB.txt) | dby250 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%9A%87%E4%B8%8A%E5%87%BA%E5%AE%AB.txt#L15) |
 
 ## 相关入口
 

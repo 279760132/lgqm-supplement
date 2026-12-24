@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [刺破青天锷未残](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%88%BA%E7%A0%B4%E9%9D%92%E5%A4%A9%E9%94%B7%E6%9C%AA%E6%AE%8B.txt) | 熊皮帽子近卫军 | 历史底稿 | 未注明 |
+| 1 | [刺破青天锷未残](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%88%BA%E7%A0%B4%E9%9D%92%E5%A4%A9%E9%94%B7%E6%9C%AA%E6%AE%8B.txt) | 熊皮帽子近卫军 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%88%BA%E7%A0%B4%E9%9D%92%E5%A4%A9%E9%94%B7%E6%9C%AA%E6%AE%8B.txt#L34) |
 
 原页含不同版本，依各版题头分别阅读。
 

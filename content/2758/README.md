@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [苏菀的野望](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%8B%8F%E8%8F%80%E7%9A%84%E9%87%8E%E6%9C%9B.txt) | 紫樱花灬沫兮 | 历史底稿 | 未注明 |
+| 1 | [苏菀的野望](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%8B%8F%E8%8F%80%E7%9A%84%E9%87%8E%E6%9C%9B.txt) | 紫樱花灬沫兮 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%8B%8F%E8%8F%80%E7%9A%84%E9%87%8E%E6%9C%9B.txt#L15) |
 
 ## 相关入口
 

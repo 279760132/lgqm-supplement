@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [1630年左右的广州](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/1630%E5%B9%B4%E5%B7%A6%E5%8F%B3%E7%9A%84%E5%B9%BF%E5%B7%9E.txt) | 肥仔 | 文末小说 | 未注明 |
+| 1 | [1630年左右的广州](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/1630%E5%B9%B4%E5%B7%A6%E5%8F%B3%E7%9A%84%E5%B9%BF%E5%B7%9E.txt) | 肥仔 | 文末小说 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/1630%E5%B9%B4%E5%B7%A6%E5%8F%B3%E7%9A%84%E5%B9%BF%E5%B7%9E.txt#L19) |
 
 小说在原页后部，前半为资料。
 

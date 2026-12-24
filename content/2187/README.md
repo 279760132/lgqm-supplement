@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [关于元老院500废的来历解释](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%85%B3%E4%BA%8E%E5%85%83%E8%80%81%E9%99%A2500%E5%BA%9F%E7%9A%84%E6%9D%A5%E5%8E%86%E8%A7%A3%E9%87%8A.txt) | 南宫浩 | 历史底稿 | 未注明 |
+| 1 | [关于元老院500废的来历解释](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%85%B3%E4%BA%8E%E5%85%83%E8%80%81%E9%99%A2500%E5%BA%9F%E7%9A%84%E6%9D%A5%E5%8E%86%E8%A7%A3%E9%87%8A.txt) | 南宫浩 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%85%B3%E4%BA%8E%E5%85%83%E8%80%81%E9%99%A2500%E5%BA%9F%E7%9A%84%E6%9D%A5%E5%8E%86%E8%A7%A3%E9%87%8A.txt#L15) |
 
 ## 相关入口
 

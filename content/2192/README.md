@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [再度增添的力量](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%86%8D%E5%BA%A6%E5%A2%9E%E6%B7%BB%E7%9A%84%E5%8A%9B%E9%87%8F.txt) | 南宫无敌 | 历史底稿 | 未注明 |
+| 1 | [再度增添的力量](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%86%8D%E5%BA%A6%E5%A2%9E%E6%B7%BB%E7%9A%84%E5%8A%9B%E9%87%8F.txt) | 南宫无敌 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%86%8D%E5%BA%A6%E5%A2%9E%E6%B7%BB%E7%9A%84%E5%8A%9B%E9%87%8F.txt#L35) |
 
 ## 相关入口
 

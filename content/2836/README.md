@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [铜人阵之茶馆一幕](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%93%9C%E4%BA%BA%E9%98%B5%E4%B9%8B%E8%8C%B6%E9%A6%86%E4%B8%80%E5%B9%95.txt) | 狂热祭司 | 历史底稿 | 未注明 |
+| 1 | [铜人阵之茶馆一幕](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%93%9C%E4%BA%BA%E9%98%B5%E4%B9%8B%E8%8C%B6%E9%A6%86%E4%B8%80%E5%B9%95.txt) | 狂热祭司 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%93%9C%E4%BA%BA%E9%98%B5%E4%B9%8B%E8%8C%B6%E9%A6%86%E4%B8%80%E5%B9%95.txt#L25) |
 
 ## 相关入口
 

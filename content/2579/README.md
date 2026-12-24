@@ -6,7 +6,7 @@ bart / 举个栗子　·　2579　·　[历史卷目录](../../HISTORY.md)　·�
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [澳宋帝国大案要案纪实](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%BE%B3%E5%AE%8B%E5%B8%9D%E5%9B%BD%E5%A4%A7%E6%A1%88%E8%A6%81%E6%A1%88%E7%BA%AA%E5%AE%9E.txt) | bart / 举个栗子 | 历史底稿 | 未注明 |
+| 1 | [澳宋帝国大案要案纪实](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%BE%B3%E5%AE%8B%E5%B8%9D%E5%9B%BD%E5%A4%A7%E6%A1%88%E8%A6%81%E6%A1%88%E7%BA%AA%E5%AE%9E.txt) | bart / 举个栗子 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%BE%B3%E5%AE%8B%E5%B8%9D%E5%9B%BD%E5%A4%A7%E6%A1%88%E8%A6%81%E6%A1%88%E7%BA%AA%E5%AE%9E.txt#L55) |
 
 ## 相关入口
 

@@ -6,7 +6,7 @@ knower　·　2699　·　[历史卷目录](../../HISTORY.md)　·　[全书目�
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [符地磨的初阵](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%AC%A6%E5%9C%B0%E7%A3%A8%E7%9A%84%E5%88%9D%E9%98%B5.txt) | knower | 历史底稿 | 未注明 |
+| 1 | [符地磨的初阵](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%AC%A6%E5%9C%B0%E7%A3%A8%E7%9A%84%E5%88%9D%E9%98%B5.txt) | knower | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%AC%A6%E5%9C%B0%E7%A3%A8%E7%9A%84%E5%88%9D%E9%98%B5.txt#L17) |
 
 ## 相关入口
 

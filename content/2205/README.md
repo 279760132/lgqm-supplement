@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [刘主任升官记](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%88%98%E4%B8%BB%E4%BB%BB%E5%8D%87%E5%AE%98%E8%AE%B0.txt) | 琼府县办刘主任 | 历史底稿 | 未注明 |
+| 1 | [刘主任升官记](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%88%98%E4%B8%BB%E4%BB%BB%E5%8D%87%E5%AE%98%E8%AE%B0.txt) | 琼府县办刘主任 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%88%98%E4%B8%BB%E4%BB%BB%E5%8D%87%E5%AE%98%E8%AE%B0.txt#L19) |
 
 ## 相关入口
 

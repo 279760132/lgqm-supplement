@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [王七索的自救同人](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%8E%8B%E4%B8%83%E7%B4%A2%E7%9A%84%E8%87%AA%E6%95%91%E5%90%8C%E4%BA%BA.txt) | 7swords | 历史底稿 | 未注明 |
+| 1 | [王七索的自救同人](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%8E%8B%E4%B8%83%E7%B4%A2%E7%9A%84%E8%87%AA%E6%95%91%E5%90%8C%E4%BA%BA.txt) | 7swords | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%8E%8B%E4%B8%83%E7%B4%A2%E7%9A%84%E8%87%AA%E6%95%91%E5%90%8C%E4%BA%BA.txt#L27) |
 
 ## 相关入口
 

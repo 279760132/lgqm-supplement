@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [文物猎人](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%96%87%E7%89%A9%E7%8C%8E%E4%BA%BA.txt) | 赫连铁伐xyc / 谢雨晨 | 历史底稿 | 未注明 |
+| 1 | [文物猎人](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%96%87%E7%89%A9%E7%8C%8E%E4%BA%BA.txt) | 赫连铁伐xyc / 谢雨晨 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%96%87%E7%89%A9%E7%8C%8E%E4%BA%BA.txt#L47) |
 
 ## 相关入口
 

@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [海天号里的天堂](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%B5%B7%E5%A4%A9%E5%8F%B7%E9%87%8C%E7%9A%84%E5%A4%A9%E5%A0%82.txt) | 鹰从天降 | 历史底稿 | 未注明 |
+| 1 | [海天号里的天堂](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%B5%B7%E5%A4%A9%E5%8F%B7%E9%87%8C%E7%9A%84%E5%A4%A9%E5%A0%82.txt) | 鹰从天降 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%B5%B7%E5%A4%A9%E5%8F%B7%E9%87%8C%E7%9A%84%E5%A4%A9%E5%A0%82.txt#L19) |
 
 ## 相关入口
 

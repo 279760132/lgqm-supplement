@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [广州大世界2](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%B9%BF%E5%B7%9E%E5%A4%A7%E4%B8%96%E7%95%8C2.txt) | 斯通尼屠夫 | 历史底稿 | 未注明 |
+| 1 | [广州大世界2](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%B9%BF%E5%B7%9E%E5%A4%A7%E4%B8%96%E7%95%8C2.txt) | 斯通尼屠夫 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%B9%BF%E5%B7%9E%E5%A4%A7%E4%B8%96%E7%95%8C2.txt#L15) |
 
 ## 相关入口
 

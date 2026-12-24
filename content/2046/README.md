@@ -6,7 +6,7 @@ bushi　·　2046　·　[历史卷目录](../../HISTORY.md)　·　[全书目�
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [『临高同人』坑](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E3%80%8E%E4%B8%B4%E9%AB%98%E5%90%8C%E4%BA%BA%E3%80%8F%E5%9D%91.txt) | bushi | 历史底稿 | 未注明 |
+| 1 | [『临高同人』坑](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E3%80%8E%E4%B8%B4%E9%AB%98%E5%90%8C%E4%BA%BA%E3%80%8F%E5%9D%91.txt) | bushi | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E3%80%8E%E4%B8%B4%E9%AB%98%E5%90%8C%E4%BA%BA%E3%80%8F%E5%9D%91.txt#L15) |
 
 ## 相关入口
 

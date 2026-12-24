@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [西加勒比公司](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%A5%BF%E5%8A%A0%E5%8B%92%E6%AF%94%E5%85%AC%E5%8F%B8.txt) | 巴拉莱卡大尉 / 巴拉莱卡 | 历史底稿 | 未注明 |
+| 1 | [西加勒比公司](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%A5%BF%E5%8A%A0%E5%8B%92%E6%AF%94%E5%85%AC%E5%8F%B8.txt) | 巴拉莱卡大尉 / 巴拉莱卡 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%A5%BF%E5%8A%A0%E5%8B%92%E6%AF%94%E5%85%AC%E5%8F%B8.txt#L49) |
 
 ## 相关入口
 

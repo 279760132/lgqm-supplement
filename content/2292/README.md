@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [大兵团作战，军纪要严](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%A4%A7%E5%85%B5%E5%9B%A2%E4%BD%9C%E6%88%98%EF%BC%8C%E5%86%9B%E7%BA%AA%E8%A6%81%E4%B8%A5.txt) | 东莞义士 | 历史底稿 | 未注明 |
+| 1 | [大兵团作战，军纪要严](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%A4%A7%E5%85%B5%E5%9B%A2%E4%BD%9C%E6%88%98%EF%BC%8C%E5%86%9B%E7%BA%AA%E8%A6%81%E4%B8%A5.txt) | 东莞义士 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%A4%A7%E5%85%B5%E5%9B%A2%E4%BD%9C%E6%88%98%EF%BC%8C%E5%86%9B%E7%BA%AA%E8%A6%81%E4%B8%A5.txt#L14) |
 
 ## 相关入口
 

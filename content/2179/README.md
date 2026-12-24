@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [元老院福彩中心创办记](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%85%83%E8%80%81%E9%99%A2%E7%A6%8F%E5%BD%A9%E4%B8%AD%E5%BF%83%E5%88%9B%E5%8A%9E%E8%AE%B0.txt) | 我是大黑伞 | 历史底稿 | 未注明 |
+| 1 | [元老院福彩中心创办记](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%85%83%E8%80%81%E9%99%A2%E7%A6%8F%E5%BD%A9%E4%B8%AD%E5%BF%83%E5%88%9B%E5%8A%9E%E8%AE%B0.txt) | 我是大黑伞 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%85%83%E8%80%81%E9%99%A2%E7%A6%8F%E5%BD%A9%E4%B8%AD%E5%BF%83%E5%88%9B%E5%8A%9E%E8%AE%B0.txt#L15) |
 
 ## 相关入口
 

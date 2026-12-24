@@ -6,7 +6,7 @@ zkdjmax　·　2800　·　[历史卷目录](../../HISTORY.md)　·　[全书目
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [赛德克·巴莱-星拳旗](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%B5%9B%E5%BE%B7%E5%85%8B%C2%B7%E5%B7%B4%E8%8E%B1-%E6%98%9F%E6%8B%B3%E6%97%97.txt) | zkdjmax | 历史底稿 | 未注明 |
+| 1 | [赛德克·巴莱-星拳旗](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%B5%9B%E5%BE%B7%E5%85%8B%C2%B7%E5%B7%B4%E8%8E%B1-%E6%98%9F%E6%8B%B3%E6%97%97.txt) | zkdjmax | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%B5%9B%E5%BE%B7%E5%85%8B%C2%B7%E5%B7%B4%E8%8E%B1-%E6%98%9F%E6%8B%B3%E6%97%97.txt#L27) |
 
 ## 相关入口
 

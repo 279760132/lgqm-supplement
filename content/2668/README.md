@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [研讨日](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%A0%94%E8%AE%A8%E6%97%A5.txt) | 太府寺卿蓝 | 历史底稿 | 未注明 |
+| 1 | [研讨日](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%A0%94%E8%AE%A8%E6%97%A5.txt) | 太府寺卿蓝 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%A0%94%E8%AE%A8%E6%97%A5.txt#L15) |
 
 ## 相关入口
 

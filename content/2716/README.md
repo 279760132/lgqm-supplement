@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [粤北攻略](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%B2%A4%E5%8C%97%E6%94%BB%E7%95%A5.txt) | 天马星座之一灯  六必治 | 历史底稿 | 未注明 |
+| 1 | [粤北攻略](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%B2%A4%E5%8C%97%E6%94%BB%E7%95%A5.txt) | 天马星座之一灯  六必治 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%B2%A4%E5%8C%97%E6%94%BB%E7%95%A5.txt#L23) |
 
 ## 相关入口
 

@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [符喜有人要么，没人要给我好了](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%AC%A6%E5%96%9C%E6%9C%89%E4%BA%BA%E8%A6%81%E4%B9%88%EF%BC%8C%E6%B2%A1%E4%BA%BA%E8%A6%81%E7%BB%99%E6%88%91%E5%A5%BD%E4%BA%86.txt) | 原子光谱 | 历史底稿 | 未注明 |
+| 1 | [符喜有人要么，没人要给我好了](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%AC%A6%E5%96%9C%E6%9C%89%E4%BA%BA%E8%A6%81%E4%B9%88%EF%BC%8C%E6%B2%A1%E4%BA%BA%E8%A6%81%E7%BB%99%E6%88%91%E5%A5%BD%E4%BA%86.txt) | 原子光谱 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%AC%A6%E5%96%9C%E6%9C%89%E4%BA%BA%E8%A6%81%E4%B9%88%EF%BC%8C%E6%B2%A1%E4%BA%BA%E8%A6%81%E7%BB%99%E6%88%91%E5%A5%BD%E4%BA%86.txt#L15) |
 
 ## 相关入口
 

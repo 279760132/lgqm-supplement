@@ -6,7 +6,7 @@ sxtyjj1　·　2412　·　[历史卷目录](../../HISTORY.md)　·　[全书目
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [意外酱油众](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%84%8F%E5%A4%96%E9%85%B1%E6%B2%B9%E4%BC%97.txt) | sxtyjj1 | 历史底稿 | 未注明 |
+| 1 | [意外酱油众](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%84%8F%E5%A4%96%E9%85%B1%E6%B2%B9%E4%BC%97.txt) | sxtyjj1 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%84%8F%E5%A4%96%E9%85%B1%E6%B2%B9%E4%BC%97.txt#L25) |
 
 ## 相关入口
 

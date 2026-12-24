@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [时袅仁的日常](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%97%B6%E8%A2%85%E4%BB%81%E7%9A%84%E6%97%A5%E5%B8%B8.txt) | 军部走狗斯诺登 | 历史底稿 | 未注明 |
+| 1 | [时袅仁的日常](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%97%B6%E8%A2%85%E4%BB%81%E7%9A%84%E6%97%A5%E5%B8%B8.txt) | 军部走狗斯诺登 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%97%B6%E8%A2%85%E4%BB%81%E7%9A%84%E6%97%A5%E5%B8%B8.txt#L15) |
 
 ## 相关入口
 

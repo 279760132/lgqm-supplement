@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [海口．筑梦人](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%B5%B7%E5%8F%A3%EF%BC%8E%E7%AD%91%E6%A2%A6%E4%BA%BA.txt) | 汉家天子使 | 历史底稿 | 未注明 |
+| 1 | [海口．筑梦人](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%B5%B7%E5%8F%A3%EF%BC%8E%E7%AD%91%E6%A2%A6%E4%BA%BA.txt) | 汉家天子使 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%B5%B7%E5%8F%A3%EF%BC%8E%E7%AD%91%E6%A2%A6%E4%BA%BA.txt#L19) |
 
 ## 相关入口
 

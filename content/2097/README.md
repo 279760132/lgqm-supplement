@@ -6,7 +6,7 @@ Targaryen　·　2097　·　[历史卷目录](../../HISTORY.md)　·　[全书�
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [临高古典文艺团体的肇始](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%B4%E9%AB%98%E5%8F%A4%E5%85%B8%E6%96%87%E8%89%BA%E5%9B%A2%E4%BD%93%E7%9A%84%E8%82%87%E5%A7%8B.txt) | Targaryen | 历史底稿 | 未注明 |
+| 1 | [临高古典文艺团体的肇始](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%B4%E9%AB%98%E5%8F%A4%E5%85%B8%E6%96%87%E8%89%BA%E5%9B%A2%E4%BD%93%E7%9A%84%E8%82%87%E5%A7%8B.txt) | Targaryen | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%B4%E9%AB%98%E5%8F%A4%E5%85%B8%E6%96%87%E8%89%BA%E5%9B%A2%E4%BD%93%E7%9A%84%E8%82%87%E5%A7%8B.txt#L15) |
 
 ## 相关入口
 

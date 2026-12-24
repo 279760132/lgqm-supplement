@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [年轻人](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%B9%B4%E8%BD%BB%E4%BA%BA.txt) | 龙城李菁 | 历史底稿 | 未注明 |
+| 1 | [年轻人](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%B9%B4%E8%BD%BB%E4%BA%BA.txt) | 龙城李菁 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%B9%B4%E8%BD%BB%E4%BA%BA.txt#L15) |
 
 ## 相关入口
 

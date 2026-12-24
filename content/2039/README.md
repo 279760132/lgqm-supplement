@@ -6,7 +6,7 @@ yanhansong002　·　2039　·　[历史卷目录](../../HISTORY.md)　·　[全
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [“复明会”的逆袭](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E2%80%9C%E5%A4%8D%E6%98%8E%E4%BC%9A%E2%80%9D%E7%9A%84%E9%80%86%E8%A2%AD.txt) | yanhansong002 | 历史底稿 | 未注明 |
+| 1 | [“复明会”的逆袭](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E2%80%9C%E5%A4%8D%E6%98%8E%E4%BC%9A%E2%80%9D%E7%9A%84%E9%80%86%E8%A2%AD.txt) | yanhansong002 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E2%80%9C%E5%A4%8D%E6%98%8E%E4%BC%9A%E2%80%9D%E7%9A%84%E9%80%86%E8%A2%AD.txt#L15) |
 
 ## 相关入口
 

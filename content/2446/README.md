@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [文主席和卫兵--第三届元老院全体大会的插曲](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%96%87%E4%B8%BB%E5%B8%AD%E5%92%8C%E5%8D%AB%E5%85%B5--%E7%AC%AC%E4%B8%89%E5%B1%8A%E5%85%83%E8%80%81%E9%99%A2%E5%85%A8%E4%BD%93%E5%A4%A7%E4%BC%9A%E7%9A%84%E6%8F%92%E6%9B%B2.txt) | 7swords | 历史底稿 | 未注明 |
+| 1 | [文主席和卫兵--第三届元老院全体大会的插曲](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%96%87%E4%B8%BB%E5%B8%AD%E5%92%8C%E5%8D%AB%E5%85%B5--%E7%AC%AC%E4%B8%89%E5%B1%8A%E5%85%83%E8%80%81%E9%99%A2%E5%85%A8%E4%BD%93%E5%A4%A7%E4%BC%9A%E7%9A%84%E6%8F%92%E6%9B%B2.txt) | 7swords | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%96%87%E4%B8%BB%E5%B8%AD%E5%92%8C%E5%8D%AB%E5%85%B5--%E7%AC%AC%E4%B8%89%E5%B1%8A%E5%85%83%E8%80%81%E9%99%A2%E5%85%A8%E4%BD%93%E5%A4%A7%E4%BC%9A%E7%9A%84%E6%8F%92%E6%9B%B2.txt#L14) |
 
 ## 相关入口
 

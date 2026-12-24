@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [小姨子妓院抓姐夫](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%B0%8F%E5%A7%A8%E5%AD%90%E5%A6%93%E9%99%A2%E6%8A%93%E5%A7%90%E5%A4%AB.txt) | 荣誉的条顿骑士 | 历史底稿 | 未注明 |
+| 1 | [小姨子妓院抓姐夫](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%B0%8F%E5%A7%A8%E5%AD%90%E5%A6%93%E9%99%A2%E6%8A%93%E5%A7%90%E5%A4%AB.txt) | 荣誉的条顿骑士 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%B0%8F%E5%A7%A8%E5%AD%90%E5%A6%93%E9%99%A2%E6%8A%93%E5%A7%90%E5%A4%AB.txt#L15) |
 
 ## 相关入口
 

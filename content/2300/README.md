@@ -6,7 +6,7 @@ holypotatomkii　·　2300　·　[历史卷目录](../../HISTORY.md)　·　[�
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [大明崇祯年见闻录](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%A4%A7%E6%98%8E%E5%B4%87%E7%A5%AF%E5%B9%B4%E8%A7%81%E9%97%BB%E5%BD%95.txt) | holypotatomkii | 历史底稿 | 未注明 |
+| 1 | [大明崇祯年见闻录](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%A4%A7%E6%98%8E%E5%B4%87%E7%A5%AF%E5%B9%B4%E8%A7%81%E9%97%BB%E5%BD%95.txt) | holypotatomkii | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%A4%A7%E6%98%8E%E5%B4%87%E7%A5%AF%E5%B9%B4%E8%A7%81%E9%97%BB%E5%BD%95.txt#L17) |
 
 ## 相关入口
 

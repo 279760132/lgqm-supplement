@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [银色骷髅头——骠骑兵的荣耀](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%93%B6%E8%89%B2%E9%AA%B7%E9%AB%85%E5%A4%B4%E2%80%94%E2%80%94%E9%AA%A0%E9%AA%91%E5%85%B5%E7%9A%84%E8%8D%A3%E8%80%80.txt) | 先遣小组226号 | 历史底稿 | 未注明 |
+| 1 | [银色骷髅头——骠骑兵的荣耀](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%93%B6%E8%89%B2%E9%AA%B7%E9%AB%85%E5%A4%B4%E2%80%94%E2%80%94%E9%AA%A0%E9%AA%91%E5%85%B5%E7%9A%84%E8%8D%A3%E8%80%80.txt) | 先遣小组226号 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%93%B6%E8%89%B2%E9%AA%B7%E9%AB%85%E5%A4%B4%E2%80%94%E2%80%94%E9%AA%A0%E9%AA%91%E5%85%B5%E7%9A%84%E8%8D%A3%E8%80%80.txt#L16) |
 
 ## 相关入口
 

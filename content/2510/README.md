@@ -6,7 +6,7 @@ coldhot3　·　2510　·　[历史卷目录](../../HISTORY.md)　·　[全书�
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [李炎的故事](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%9D%8E%E7%82%8E%E7%9A%84%E6%95%85%E4%BA%8B.txt) | coldhot3 | 历史底稿 | 未注明 |
+| 1 | [李炎的故事](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%9D%8E%E7%82%8E%E7%9A%84%E6%95%85%E4%BA%8B.txt) | coldhot3 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%9D%8E%E7%82%8E%E7%9A%84%E6%95%85%E4%BA%8B.txt#L15) |
 
 ## 相关入口
 

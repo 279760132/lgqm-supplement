@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [黄鹤事件：前2节](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%BB%84%E9%B9%A4%E4%BA%8B%E4%BB%B6%EF%BC%9A%E5%89%8D2%E8%8A%82.txt) | 相当坑的 | 历史底稿 | 未注明 |
+| 1 | [黄鹤事件：前2节](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%BB%84%E9%B9%A4%E4%BA%8B%E4%BB%B6%EF%BC%9A%E5%89%8D2%E8%8A%82.txt) | 相当坑的 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%BB%84%E9%B9%A4%E4%BA%8B%E4%BB%B6%EF%BC%9A%E5%89%8D2%E8%8A%82.txt#L15) |
 
 ## 相关入口
 

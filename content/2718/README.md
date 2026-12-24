@@ -6,7 +6,7 @@ dby250　·　2718　·　[历史卷目录](../../HISTORY.md)　·　[全书目�
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [精神卫生事业的开端](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%B2%BE%E7%A5%9E%E5%8D%AB%E7%94%9F%E4%BA%8B%E4%B8%9A%E7%9A%84%E5%BC%80%E7%AB%AF.txt) | dby250 | 历史底稿 | 未注明 |
+| 1 | [精神卫生事业的开端](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%B2%BE%E7%A5%9E%E5%8D%AB%E7%94%9F%E4%BA%8B%E4%B8%9A%E7%9A%84%E5%BC%80%E7%AB%AF.txt) | dby250 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%B2%BE%E7%A5%9E%E5%8D%AB%E7%94%9F%E4%BA%8B%E4%B8%9A%E7%9A%84%E5%BC%80%E7%AB%AF.txt#L15) |
 
 ## 相关入口
 

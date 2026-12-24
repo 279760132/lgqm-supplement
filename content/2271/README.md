@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [啤酒馆政变-皇汉党叛乱记](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%95%A4%E9%85%92%E9%A6%86%E6%94%BF%E5%8F%98-%E7%9A%87%E6%B1%89%E5%85%9A%E5%8F%9B%E4%B9%B1%E8%AE%B0.txt) | 高级西点 | 历史底稿 | 未注明 |
+| 1 | [啤酒馆政变-皇汉党叛乱记](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%95%A4%E9%85%92%E9%A6%86%E6%94%BF%E5%8F%98-%E7%9A%87%E6%B1%89%E5%85%9A%E5%8F%9B%E4%B9%B1%E8%AE%B0.txt) | 高级西点 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%95%A4%E9%85%92%E9%A6%86%E6%94%BF%E5%8F%98-%E7%9A%87%E6%B1%89%E5%85%9A%E5%8F%9B%E4%B9%B1%E8%AE%B0.txt#L15) |
 
 ## 相关入口
 

@@ -6,7 +6,7 @@ knifers　·　2175　·　[历史卷目录](../../HISTORY.md)　·　[全书目
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [元老院的爪牙——海上的书记官](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%85%83%E8%80%81%E9%99%A2%E7%9A%84%E7%88%AA%E7%89%99%E2%80%94%E2%80%94%E6%B5%B7%E4%B8%8A%E7%9A%84%E4%B9%A6%E8%AE%B0%E5%AE%98.txt) | knifers | 历史底稿 | 未注明 |
+| 1 | [元老院的爪牙——海上的书记官](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%85%83%E8%80%81%E9%99%A2%E7%9A%84%E7%88%AA%E7%89%99%E2%80%94%E2%80%94%E6%B5%B7%E4%B8%8A%E7%9A%84%E4%B9%A6%E8%AE%B0%E5%AE%98.txt) | knifers | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%85%83%E8%80%81%E9%99%A2%E7%9A%84%E7%88%AA%E7%89%99%E2%80%94%E2%80%94%E6%B5%B7%E4%B8%8A%E7%9A%84%E4%B9%A6%E8%AE%B0%E5%AE%98.txt#L15) |
 
 ## 相关入口
 

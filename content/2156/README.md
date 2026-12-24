@@ -6,7 +6,7 @@ zltts1　·　2156　·　[历史卷目录](../../HISTORY.md)　·　[全书目�
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [从长崎到巴达维亚](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%BB%8E%E9%95%BF%E5%B4%8E%E5%88%B0%E5%B7%B4%E8%BE%BE%E7%BB%B4%E4%BA%9A.txt) | zltts1 | 历史底稿 | 未注明 |
+| 1 | [从长崎到巴达维亚](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%BB%8E%E9%95%BF%E5%B4%8E%E5%88%B0%E5%B7%B4%E8%BE%BE%E7%BB%B4%E4%BA%9A.txt) | zltts1 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%BB%8E%E9%95%BF%E5%B4%8E%E5%88%B0%E5%B7%B4%E8%BE%BE%E7%BB%B4%E4%BA%9A.txt#L17) |
 
 ## 相关入口
 

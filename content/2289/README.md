@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [外星人的小礼物](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%A4%96%E6%98%9F%E4%BA%BA%E7%9A%84%E5%B0%8F%E7%A4%BC%E7%89%A9.txt) | 芒果叔蒋明 | 历史底稿 | 未注明 |
+| 1 | [外星人的小礼物](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%A4%96%E6%98%9F%E4%BA%BA%E7%9A%84%E5%B0%8F%E7%A4%BC%E7%89%A9.txt) | 芒果叔蒋明 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%A4%96%E6%98%9F%E4%BA%BA%E7%9A%84%E5%B0%8F%E7%A4%BC%E7%89%A9.txt#L14) |
 
 ## 相关入口
 

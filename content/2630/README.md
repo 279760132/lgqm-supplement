@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [电子管诞生记](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%94%B5%E5%AD%90%E7%AE%A1%E8%AF%9E%E7%94%9F%E8%AE%B0.txt) | 修语轩 | 历史底稿 | 未注明 |
+| 1 | [电子管诞生记](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%94%B5%E5%AD%90%E7%AE%A1%E8%AF%9E%E7%94%9F%E8%AE%B0.txt) | 修语轩 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%94%B5%E5%AD%90%E7%AE%A1%E8%AF%9E%E7%94%9F%E8%AE%B0.txt#L19) |
 
 ## 相关入口
 

@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [云笈别录](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%BA%91%E7%AC%88%E5%88%AB%E5%BD%95.txt) | 盗泉子 | 历史底稿 | 未注明 |
+| 1 | [云笈别录](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%BA%91%E7%AC%88%E5%88%AB%E5%BD%95.txt) | 盗泉子 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%BA%91%E7%AC%88%E5%88%AB%E5%BD%95.txt#L14) |
 
 ## 相关入口
 

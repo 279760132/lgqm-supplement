@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [鸿基行动](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%B8%BF%E5%9F%BA%E8%A1%8C%E5%8A%A8.txt) | 海盗 | 历史底稿 | 未注明 |
+| 1 | [鸿基行动](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%B8%BF%E5%9F%BA%E8%A1%8C%E5%8A%A8.txt) | 海盗 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%B8%BF%E5%9F%BA%E8%A1%8C%E5%8A%A8.txt#L15) |
 
 ## 相关入口
 

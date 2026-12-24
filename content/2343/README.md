@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [山东的那点事](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%B1%B1%E4%B8%9C%E7%9A%84%E9%82%A3%E7%82%B9%E4%BA%8B.txt) | 紫樱花灬沫兮 | 历史底稿 | 未注明 |
+| 1 | [山东的那点事](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%B1%B1%E4%B8%9C%E7%9A%84%E9%82%A3%E7%82%B9%E4%BA%8B.txt) | 紫樱花灬沫兮 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%B1%B1%E4%B8%9C%E7%9A%84%E9%82%A3%E7%82%B9%E4%BA%8B.txt#L16) |
 
 ## 相关入口
 

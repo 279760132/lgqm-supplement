@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [青霞别传](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%9D%92%E9%9C%9E%E5%88%AB%E4%BC%A0.txt) | 不懂装懂 | 历史底稿 | 未注明 |
+| 1 | [青霞别传](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%9D%92%E9%9C%9E%E5%88%AB%E4%BC%A0.txt) | 不懂装懂 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%9D%92%E9%9C%9E%E5%88%AB%E4%BC%A0.txt#L30) |
 
 ## 相关入口
 

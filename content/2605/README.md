@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [熊承武的阵中日记](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%86%8A%E6%89%BF%E6%AD%A6%E7%9A%84%E9%98%B5%E4%B8%AD%E6%97%A5%E8%AE%B0.txt) | 熊皮帽子近卫军 | 历史底稿 | 未注明 |
+| 1 | [熊承武的阵中日记](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%86%8A%E6%89%BF%E6%AD%A6%E7%9A%84%E9%98%B5%E4%B8%AD%E6%97%A5%E8%AE%B0.txt) | 熊皮帽子近卫军 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%86%8A%E6%89%BF%E6%AD%A6%E7%9A%84%E9%98%B5%E4%B8%AD%E6%97%A5%E8%AE%B0.txt#L18) |
 
 ## 相关入口
 

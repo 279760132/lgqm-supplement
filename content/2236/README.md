@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [南海的工作日](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%8D%97%E6%B5%B7%E7%9A%84%E5%B7%A5%E4%BD%9C%E6%97%A5.txt) | 南海 | 历史底稿 | 未注明 |
+| 1 | [南海的工作日](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%8D%97%E6%B5%B7%E7%9A%84%E5%B7%A5%E4%BD%9C%E6%97%A5.txt) | 南海 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%8D%97%E6%B5%B7%E7%9A%84%E5%B7%A5%E4%BD%9C%E6%97%A5.txt#L18) |
 
 ## 相关入口
 

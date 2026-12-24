@@ -17,3 +17,8 @@
 - [百度贴吧 · 3](https://tieba.baidu.com/p/4548666109)
 - [百度贴吧 · 4](https://tieba.baidu.com/p/4658304227)
 - [临高启明论坛 · 5](https://lgqmonline.top/thread-381-1-1.html)
+
+## 北朝原帖校补
+
+- [第三十一节题名 · 原帖 647222 第 5568 行](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/647222.md#L5568)　题名《封舟》。后文与旧稿对应，未重复编目。
+- [作者更正说明](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/647222.md#L3832-L3840)与[修改后的称谓](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/647222.md#L3400)可对读。

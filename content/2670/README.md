@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [破日——日本列岛分治计划](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%A0%B4%E6%97%A5%E2%80%94%E2%80%94%E6%97%A5%E6%9C%AC%E5%88%97%E5%B2%9B%E5%88%86%E6%B2%BB%E8%AE%A1%E5%88%92.txt) | 倚山观河 | 历史底稿 | 未注明 |
+| 1 | [破日——日本列岛分治计划](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%A0%B4%E6%97%A5%E2%80%94%E2%80%94%E6%97%A5%E6%9C%AC%E5%88%97%E5%B2%9B%E5%88%86%E6%B2%BB%E8%AE%A1%E5%88%92.txt) | 倚山观河 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%A0%B4%E6%97%A5%E2%80%94%E2%80%94%E6%97%A5%E6%9C%AC%E5%88%97%E5%B2%9B%E5%88%86%E6%B2%BB%E8%AE%A1%E5%88%92.txt#L14) |
 
 ## 相关入口
 

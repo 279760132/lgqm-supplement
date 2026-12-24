@@ -6,7 +6,7 @@ Avo17000　·　2688　·　[历史卷目录](../../HISTORY.md)　·　[全书�
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [穿越国的光学工业](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%A9%BF%E8%B6%8A%E5%9B%BD%E7%9A%84%E5%85%89%E5%AD%A6%E5%B7%A5%E4%B8%9A.txt) | Avo17000 | 历史底稿 | 未注明 |
+| 1 | [穿越国的光学工业](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%A9%BF%E8%B6%8A%E5%9B%BD%E7%9A%84%E5%85%89%E5%AD%A6%E5%B7%A5%E4%B8%9A.txt) | Avo17000 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%A9%BF%E8%B6%8A%E5%9B%BD%E7%9A%84%E5%85%89%E5%AD%A6%E5%B7%A5%E4%B8%9A.txt#L18) |
 
 ## 相关入口
 

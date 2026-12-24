@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [林阿水上城](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%9E%97%E9%98%BF%E6%B0%B4%E4%B8%8A%E5%9F%8E.txt) | 汉家天子使 | 历史底稿 | 未注明 |
+| 1 | [林阿水上城](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%9E%97%E9%98%BF%E6%B0%B4%E4%B8%8A%E5%9F%8E.txt) | 汉家天子使 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%9E%97%E9%98%BF%E6%B0%B4%E4%B8%8A%E5%9F%8E.txt#L19) |
 
 ## 相关入口
 

@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [临高番外──大图书馆之谶](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%B4%E9%AB%98%E7%95%AA%E5%A4%96%E2%94%80%E2%94%80%E5%A4%A7%E5%9B%BE%E4%B9%A6%E9%A6%86%E4%B9%8B%E8%B0%B6.txt) | 東羿墨 | 历史底稿 | 未注明 |
+| 1 | [临高番外──大图书馆之谶](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%B4%E9%AB%98%E7%95%AA%E5%A4%96%E2%94%80%E2%94%80%E5%A4%A7%E5%9B%BE%E4%B9%A6%E9%A6%86%E4%B9%8B%E8%B0%B6.txt) | 東羿墨 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%B4%E9%AB%98%E7%95%AA%E5%A4%96%E2%94%80%E2%94%80%E5%A4%A7%E5%9B%BE%E4%B9%A6%E9%A6%86%E4%B9%8B%E8%B0%B6.txt#L23) |
 
 ## 相关入口
 

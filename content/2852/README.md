@@ -6,7 +6,7 @@ dby250　·　2852　·　[历史卷目录](../../HISTORY.md)　·　[全书目�
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [雷州巡诊 外两篇](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%9B%B7%E5%B7%9E%E5%B7%A1%E8%AF%8A%20%E5%A4%96%E4%B8%A4%E7%AF%87.txt) | dby250 | 历史底稿 | 未注明 |
+| 1 | [雷州巡诊 外两篇](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%9B%B7%E5%B7%9E%E5%B7%A1%E8%AF%8A%20%E5%A4%96%E4%B8%A4%E7%AF%87.txt) | dby250 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%9B%B7%E5%B7%9E%E5%B7%A1%E8%AF%8A%20%E5%A4%96%E4%B8%A4%E7%AF%87.txt#L15) |
 
 ## 相关入口
 

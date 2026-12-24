@@ -6,7 +6,7 @@ super1854　·　2158　·　[历史卷目录](../../HISTORY.md)　·　[全书�
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [伏波军大陆攻略](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%BC%8F%E6%B3%A2%E5%86%9B%E5%A4%A7%E9%99%86%E6%94%BB%E7%95%A5.txt) | super1854 | 历史底稿 | 未注明 |
+| 1 | [伏波军大陆攻略](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%BC%8F%E6%B3%A2%E5%86%9B%E5%A4%A7%E9%99%86%E6%94%BB%E7%95%A5.txt) | super1854 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%BC%8F%E6%B3%A2%E5%86%9B%E5%A4%A7%E9%99%86%E6%94%BB%E7%95%A5.txt#L19) |
 
 ## 相关入口
 

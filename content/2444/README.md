@@ -6,7 +6,7 @@ knifers　·　2444　·　[历史卷目录](../../HISTORY.md)　·　[全书目
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [救命的方砖——临高救济口粮系列](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%95%91%E5%91%BD%E7%9A%84%E6%96%B9%E7%A0%96%E2%80%94%E2%80%94%E4%B8%B4%E9%AB%98%E6%95%91%E6%B5%8E%E5%8F%A3%E7%B2%AE%E7%B3%BB%E5%88%97.txt) | knifers | 历史底稿 | 未注明 |
+| 1 | [救命的方砖——临高救济口粮系列](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%95%91%E5%91%BD%E7%9A%84%E6%96%B9%E7%A0%96%E2%80%94%E2%80%94%E4%B8%B4%E9%AB%98%E6%95%91%E6%B5%8E%E5%8F%A3%E7%B2%AE%E7%B3%BB%E5%88%97.txt) | knifers | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%95%91%E5%91%BD%E7%9A%84%E6%96%B9%E7%A0%96%E2%80%94%E2%80%94%E4%B8%B4%E9%AB%98%E6%95%91%E6%B5%8E%E5%8F%A3%E7%B2%AE%E7%B3%BB%E5%88%97.txt#L14) |
 
 ## 相关入口
 

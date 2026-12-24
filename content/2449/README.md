@@ -6,7 +6,7 @@ dby250　·　2449　·　[历史卷目录](../../HISTORY.md)　·　[全书目�
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [文主席漫游D+100年](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%96%87%E4%B8%BB%E5%B8%AD%E6%BC%AB%E6%B8%B8D%2B100%E5%B9%B4.txt) | dby250 | 历史底稿 | 未注明 |
+| 1 | [文主席漫游D+100年](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%96%87%E4%B8%BB%E5%B8%AD%E6%BC%AB%E6%B8%B8D%2B100%E5%B9%B4.txt) | dby250 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%96%87%E4%B8%BB%E5%B8%AD%E6%BC%AB%E6%B8%B8D%2B100%E5%B9%B4.txt#L15) |
 
 ## 相关入口
 

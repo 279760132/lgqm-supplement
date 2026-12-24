@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [毕业旅行](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%AF%95%E4%B8%9A%E6%97%85%E8%A1%8C.txt) | 东门吹雨 | 历史底稿 | 未注明 |
+| 1 | [毕业旅行](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%AF%95%E4%B8%9A%E6%97%85%E8%A1%8C.txt) | 东门吹雨 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%AF%95%E4%B8%9A%E6%97%85%E8%A1%8C.txt#L15) |
 
 ## 相关入口
 

@@ -6,7 +6,7 @@ xuelindiao　·　2239　·　[历史卷目录](../../HISTORY.md)　·　[全书
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [博铺换乘地](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%8D%9A%E9%93%BA%E6%8D%A2%E4%B9%98%E5%9C%B0.txt) | xuelindiao | 历史底稿 | 未注明 |
+| 1 | [博铺换乘地](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%8D%9A%E9%93%BA%E6%8D%A2%E4%B9%98%E5%9C%B0.txt) | xuelindiao | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%8D%9A%E9%93%BA%E6%8D%A2%E4%B9%98%E5%9C%B0.txt#L21) |
 
 ## 相关入口
 

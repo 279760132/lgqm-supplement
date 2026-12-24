@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [武汉茶馆](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%AD%A6%E6%B1%89%E8%8C%B6%E9%A6%86.txt) | 波尔布特 | 历史底稿 | 未注明 |
+| 1 | [武汉茶馆](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%AD%A6%E6%B1%89%E8%8C%B6%E9%A6%86.txt) | 波尔布特 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%AD%A6%E6%B1%89%E8%8C%B6%E9%A6%86.txt#L14) |
 
 ## 相关入口
 

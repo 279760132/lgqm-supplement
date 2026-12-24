@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [夏日纪事](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%A4%8F%E6%97%A5%E7%BA%AA%E4%BA%8B.txt) | 7swords | 历史底稿 | 未注明 |
+| 1 | [夏日纪事](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%A4%8F%E6%97%A5%E7%BA%AA%E4%BA%8B.txt) | 7swords | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%A4%8F%E6%97%A5%E7%BA%AA%E4%BA%8B.txt#L25) |
 
 ## 相关入口
 

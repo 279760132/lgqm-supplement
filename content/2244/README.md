@@ -6,7 +6,7 @@ pl04058471　·　2244　·　[历史卷目录](../../HISTORY.md)　·　[全书
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [发动机后的幸福生活](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%8F%91%E5%8A%A8%E6%9C%BA%E5%90%8E%E7%9A%84%E5%B9%B8%E7%A6%8F%E7%94%9F%E6%B4%BB.txt) | pl04058471 | 历史底稿 | 未注明 |
+| 1 | [发动机后的幸福生活](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%8F%91%E5%8A%A8%E6%9C%BA%E5%90%8E%E7%9A%84%E5%B9%B8%E7%A6%8F%E7%94%9F%E6%B4%BB.txt) | pl04058471 | 历史底稿 | [未完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%8F%91%E5%8A%A8%E6%9C%BA%E5%90%8E%E7%9A%84%E5%B9%B8%E7%A6%8F%E7%94%9F%E6%B4%BB.txt#L19) |
 
 ## 相关入口
 

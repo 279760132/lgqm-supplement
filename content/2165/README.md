@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [倭奴澳宋国渡种传奇](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%80%AD%E5%A5%B4%E6%BE%B3%E5%AE%8B%E5%9B%BD%E6%B8%A1%E7%A7%8D%E4%BC%A0%E5%A5%87.txt) | 龙城飞将MK | 历史底稿 | 未注明 |
+| 1 | [倭奴澳宋国渡种传奇](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%80%AD%E5%A5%B4%E6%BE%B3%E5%AE%8B%E5%9B%BD%E6%B8%A1%E7%A7%8D%E4%BC%A0%E5%A5%87.txt) | 龙城飞将MK | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%80%AD%E5%A5%B4%E6%BE%B3%E5%AE%8B%E5%9B%BD%E6%B8%A1%E7%A7%8D%E4%BC%A0%E5%A5%87.txt#L16) |
 
 ## 相关入口
 

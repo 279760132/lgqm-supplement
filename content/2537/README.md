@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [江湖的末日，元老院之怒，剿灭武林](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%B1%9F%E6%B9%96%E7%9A%84%E6%9C%AB%E6%97%A5%EF%BC%8C%E5%85%83%E8%80%81%E9%99%A2%E4%B9%8B%E6%80%92%EF%BC%8C%E5%89%BF%E7%81%AD%E6%AD%A6%E6%9E%97.txt) | 蔚蓝如天 | 历史底稿 | 未注明 |
+| 1 | [江湖的末日，元老院之怒，剿灭武林](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%B1%9F%E6%B9%96%E7%9A%84%E6%9C%AB%E6%97%A5%EF%BC%8C%E5%85%83%E8%80%81%E9%99%A2%E4%B9%8B%E6%80%92%EF%BC%8C%E5%89%BF%E7%81%AD%E6%AD%A6%E6%9E%97.txt) | 蔚蓝如天 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%B1%9F%E6%B9%96%E7%9A%84%E6%9C%AB%E6%97%A5%EF%BC%8C%E5%85%83%E8%80%81%E9%99%A2%E4%B9%8B%E6%80%92%EF%BC%8C%E5%89%BF%E7%81%AD%E6%AD%A6%E6%9E%97.txt#L18) |
 
 ## 相关入口
 

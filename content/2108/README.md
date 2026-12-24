@@ -6,7 +6,7 @@ tr19821201　·　2108　·　[历史卷目录](../../HISTORY.md)　·　[全书
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [临高帝国传奇人物巡礼之----苟循礼](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%B4%E9%AB%98%E5%B8%9D%E5%9B%BD%E4%BC%A0%E5%A5%87%E4%BA%BA%E7%89%A9%E5%B7%A1%E7%A4%BC%E4%B9%8B----%E8%8B%9F%E5%BE%AA%E7%A4%BC.txt) | tr19821201 | 历史底稿 | 未注明 |
+| 1 | [临高帝国传奇人物巡礼之----苟循礼](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%B4%E9%AB%98%E5%B8%9D%E5%9B%BD%E4%BC%A0%E5%A5%87%E4%BA%BA%E7%89%A9%E5%B7%A1%E7%A4%BC%E4%B9%8B----%E8%8B%9F%E5%BE%AA%E7%A4%BC.txt) | tr19821201 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%B4%E9%AB%98%E5%B8%9D%E5%9B%BD%E4%BC%A0%E5%A5%87%E4%BA%BA%E7%89%A9%E5%B7%A1%E7%A4%BC%E4%B9%8B----%E8%8B%9F%E5%BE%AA%E7%A4%BC.txt#L14) |
 
 ## 相关入口
 

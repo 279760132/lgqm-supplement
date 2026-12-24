@@ -6,7 +6,7 @@
 
 | 序 | 题名 | 页面署名或账号 | 类型 | 历史页状态 |
 | ---: | --- | --- | --- | --- |
-| 1 | [特侦队的枪灵](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%89%B9%E4%BE%A6%E9%98%9F%E7%9A%84%E6%9E%AA%E7%81%B5.txt) | 汉家天子使 | 历史底稿 | 未注明 |
+| 1 | [特侦队的枪灵](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%89%B9%E4%BE%A6%E9%98%9F%E7%9A%84%E6%9E%AA%E7%81%B5.txt) | 汉家天子使 | 历史底稿 | [完结](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%89%B9%E4%BE%A6%E9%98%9F%E7%9A%84%E6%9E%AA%E7%81%B5.txt#L20) |
 
 ## 相关入口
 
