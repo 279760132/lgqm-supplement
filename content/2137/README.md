@@ -14,3 +14,7 @@
 
 - [北朝存档 · 1](https://beichao.halu.lu/beichao/704504/)
 - [临高启明论坛 · 2](https://lgqmonline.top/thread-885-1-1.html)
+
+## 手术一篇后续
+
+[历史页](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%B4%E9%AB%98%E9%BA%BB%E9%86%89%E5%8C%BB%E4%BA%8B.txt)第 69 行可对上[原帖第 84 行](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/704504.md#L84)。逃亡的北海子在[同帖补写五段](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/704504.md#L364-L372)，写到送返病房和术后谈话。可确认当日手术一篇的结尾，系列进度仍待查。

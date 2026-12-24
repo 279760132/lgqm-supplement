@@ -4,7 +4,7 @@
 
 卷 2028 至 2936 共 909 卷，合计 937 条原库文件索引。一个原文件可能是一篇短篇、整部连载、支线或异文。点书名查卷目，再点卷内篇名打开固定版本。
 
-[原帖校补与进度核对](sources/collation.md)、[续补对照](sources/segments.md)和[续章定位](sources/followup.md)合计另列 9 条原帖行段，另有[7 条分章和异本索引](sources/editions.md)。两类均不计入上述原库文件数。
+[原帖校补与进度核对](sources/collation.md)、[续补对照](sources/segments.md)、[续章定位](sources/followup.md)和[原帖补段](sources/serials.md)合计另列 10 条原帖行段，另有[7 条分章和异本索引](sources/editions.md)。两类均不计入上述原库文件数。
 
 ## 2028–2127
 
