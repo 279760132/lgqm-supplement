@@ -24,3 +24,13 @@
 - [百度贴吧 · 10](https://tieba.baidu.com/p/3895320924)
 - [临高启明论坛 · 11](https://lgqmonline.top/thread-81-1-1.html)
 - [百度贴吧 · 12](https://tieba.baidu.com/p/3866338626)
+
+## 原帖与历史页对读
+
+《鹿死谁手》在[历史页第 1233–1235 行](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%85%83%E8%80%81%E9%99%A2%E9%87%8C.txt#L1233-L1235)处停下，末句对应[北朝 600206 第 4556 行](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/600206.md#L4556)。北镇抚司在同帖续发五次，7 月 28 日署全文完。各楼按发帖顺序列出。中间的[北朝 600206 第 5018 行](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/600206.md#L5018)为作者说明。
+
+- [第十四节续文（1）](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/600206.md#L4878-L4962)　·　北镇抚司　·　4878–4962 行
+- [第十四节续文（2）](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/600206.md#L4986-L5016)　·　北镇抚司　·　4986–5016 行
+- [第十四节续文（3）](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/600206.md#L5024-L5086)　·　北镇抚司　·　5024–5086 行
+- [第十四节续文（4）](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/600206.md#L5094-L5174)　·　北镇抚司　·　5094–5174 行
+- [第十四节续文（5）](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/600206.md#L5438-L5514)　·　北镇抚司　·　5438–5514 行

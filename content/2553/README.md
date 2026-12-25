@@ -18,3 +18,10 @@
 - [临高启明论坛 · 4](https://lgqmonline.top/thread-49-1-1.html)
 - [github.com · 5](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%B5%B7%E5%B2%B8%E8%AD%A6%E5%A4%87%E9%98%9F%2B%E6%97%85%E9%A1%BA%E6%94%BB%E7%95%A5.txt)
 - [百度贴吧 · 6](https://tieba.baidu.com/p/3351150103)
+
+## 原帖与历史页对读
+
+[历史页第 389–391 行](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%B5%B7%E5%B2%B8%E8%AD%A6%E5%A4%87%E9%98%9F%2B%E6%97%85%E9%A1%BA%E6%94%BB%E7%95%A5.txt#L389-L391)从《工作交接》跳到第二章。第一章尚有第七节《得意弟子》，然后才是第二章《旅顺攻略》。原帖两节均于 10 月 14 日修订。两条定位略过引唱，后续正文接至第 1088 行章末。[北朝 547794 第 1090 行](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/547794.md#L1090)另有作者备注。
+
+- [第一章第七节 得意弟子（开头）](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/547794.md#L1004-L1006)　·　波尔布特　·　1004–1006 行
+- [第一章第七节 得意弟子（续至章末）](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/547794.md#L1016-L1088)　·　波尔布特　·　1016–1088 行

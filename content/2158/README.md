@@ -15,3 +15,7 @@ super1854　·　2158　·　[历史卷目录](../../HISTORY.md)　·　[全书�
 - [百度贴吧 · 1](https://tieba.baidu.com/p/2970963376)
 - [临高启明论坛 · 2](https://lgqmonline.top/thread-110-1-1.html)
 - [临高启明论坛 · 3](https://lgqmonline.top/thread-5086-1-1.html)
+
+## 原帖与历史页对读
+
+波尔布特在[北朝 668753 第 214–220 行](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/668753.md#L214-L220)说明本人也使用 super1854 这一账号。[北朝 538239 第 14–48 行](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/538239.md#L14-L48)为 4 月 8 日的编年初版，第 50 行预告《通州四日》。初版第 32 行纪年与前后不合。合订版另与卷 2812 重文。

@@ -14,3 +14,9 @@ Smokey_Days　·　2581　·　[历史卷目录](../../HISTORY.md)　·　[全�
 
 - [北朝存档 · 1](https://beichao.halu.lu/beichao/746182/)
 - [临高启明论坛 · 2](https://lgqmonline.top/thread-1071-1-1.html)
+
+## 原帖与历史页对读
+
+历史页止于 1290 年夏。作者在同帖另发两年纪事，末行仍标待续。
+
+- [1291年春至1292年冬](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/746182.md#L214-L226)　·　Smokey_Days　·　214–226 行

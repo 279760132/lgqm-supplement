@@ -15,3 +15,7 @@
 
 - [beichao.halu.lu · 1](https://beichao.halu.lu/beichao/660636/)
 - [lgqmonline.top · 2](https://lgqmonline.top/thread-633-1-1.html)
+
+## 原帖与历史页对读
+
+棋局开场前另有题解和前情，见[历史页第 36–38 行](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%BE%B3%E6%B4%B2%E6%A3%8B.txt#L36-L38)。正文可对读[北朝 660636 第 20–52 行](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/660636.md#L20-L52)。文内一处只见省略号，作者原帖亦如此。

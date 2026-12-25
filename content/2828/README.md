@@ -14,3 +14,9 @@
 
 - [北朝存档 · 1](https://beichao.halu.lu/beichao/759321/)
 - [临高启明论坛 · 2](https://lgqmonline.top/thread-1102-1-1.html)
+
+## 原帖与历史页对读
+
+首楼注释和文内作者简介之后，朱新城又以《补遗》为题发帖，从另一角度解说金五六的身份。
+
+- [作者补遗](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/759321.md#L88-L92)　·　朱新城　·　88–92 行

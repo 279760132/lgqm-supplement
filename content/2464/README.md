@@ -14,3 +14,9 @@ yebeng　·　2464　·　[历史卷目录](../../HISTORY.md)　·　[全书目�
 
 - [北朝存档 · 1](https://beichao.halu.lu/beichao/766922/)
 - [临高启明论坛 · 2](https://lgqmonline.top/thread-1162-1-1.html)
+
+## 原帖与历史页对读
+
+[历史页第 68–71 行](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%96%B0%E9%81%93%E6%95%99%E5%85%A5%E6%BB%87%E8%AE%B0.txt#L68-L71)的两段在原帖中间还隔着一段回顾。可按发帖顺序读第 52、54、56 行。
+
+- [田德能自传及后世礼俗](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/766922.md#L54)　·　yebeng　·　54 行

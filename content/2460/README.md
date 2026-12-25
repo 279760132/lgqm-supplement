@@ -16,3 +16,9 @@
 - [百度贴吧 · 2](https://tieba.baidu.com/p/4819984921)
 - [百度贴吧 · 3](https://tieba.baidu.com/p/4867724263)
 - [临高启明论坛 · 4](https://lgqmonline.top/thread-679-1-1.html)
+
+## 原帖与历史页对读
+
+在[历史页第 1743–1745 行](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%96%B0%E4%BB%BB%E7%9A%84%E6%96%87%E5%AE%A3%E7%9B%B8%E7%A7%A6%E5%85%83%E8%80%81.txt#L1743-L1745)之间，可对照[北朝 671638 第 1922–1938 行](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/671638.md#L1922-L1938)。楼主为 xuelindiao，郡主离开后的三段由表情生动泰瑞尔本人发出。此处只对应原版，重写本见[秦瑞雨分章索引](../../sources/serials.md)。
+
+- [郡主离开后李师爷出场](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/671638.md#L1928-L1932)　·　表情生动泰瑞尔　·　1928–1932 行

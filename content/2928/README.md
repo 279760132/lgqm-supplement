@@ -15,3 +15,7 @@
 
 - [beichao.halu.lu · 1](https://beichao.halu.lu/beichao/671383/)
 - [lgqmonline.top · 2](https://lgqmonline.top/thread-683-1-1.html)
+
+## 原帖与历史页对读
+
+[历史页第 69–75 行](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%88%98%E5%85%83%E8%80%81%E5%9C%A8%E5%86%85%E9%83%A8%E2%80%9C%E5%B7%AB%E8%9B%8A%E6%A1%88%E2%80%9D%E6%80%BB%E7%BB%93%E5%8F%8A%E5%96%84%E5%90%8E%E4%BC%9A%E8%AE%AE%E4%B8%8A%E7%9A%84%E5%8F%91%E8%A8%80.txt#L69-L75)另有两段会议现场与人物发言，对应[北朝 671383 第 68 行](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/671383.md#L68)和[北朝 671383 第 76 行](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/671383.md#L76)。两处在历史页内，直接按原页次序阅读。
