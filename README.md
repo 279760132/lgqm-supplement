@@ -1,5 +1,7 @@
 # 临高启明 · 同人补遗书库
 
+[官坛第五辑 · 23 份](sources/forum-collection-5.md)　·　[363 部（篇）校读目录](sources/reading-collection-5.csv)　·　[分章原帖定位](sources/collection-5-parts.csv)
+
 [官坛第四辑 · 怒海争锋等三组](sources/forum-collection-4.md)　·　[352 部（篇）校读目录](sources/reading-collection-4.csv)　·　[分章原帖定位](sources/collection-4-parts.csv)
 
 [官坛第三辑 · 27 组](sources/forum-collection-3.md)　·　[新版校读书目 · 350 部（篇）](sources/reading-collection-3.csv)　·　[第三辑分件定位](sources/collection-3-parts.csv)
