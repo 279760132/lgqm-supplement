@@ -190,3 +190,7 @@
 ## 2026-12-26 官坛第十三辑
 
 [第十三辑](sources/forum-collection-13.md)从 23 个原编号整理出 24 份稿件，新增 13 份可校读。核对《约定》双帖及旧卷 2399，列出番外和待补篇目。[合并目录](sources/reading-collection-13.csv)保留上版 399 份校验值。
+
+## 2026-12-26 收尾校订
+
+[核齐三篇](sources/forum-collection-final.md)，[校读目录](sources/reading-collection-final.csv)收 415 份。《英国内战记》《宿务港的余波》仅确认已发章节及结尾，文字待核。保留[514 条待取与核版线索](sources/remaining-leads.md)。

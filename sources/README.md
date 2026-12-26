@@ -1,5 +1,7 @@
 # 各站同人题录
 
+[收尾校订](forum-collection-final.md)　·　[415 份校读目录](reading-collection-final.csv)　·　[514 条待取线索](remaining-leads.md)
+
 [官坛第十三辑 · 24 份](forum-collection-13.md)　·　[412 部（篇）校读目录](reading-collection-13.csv)　·　[版本及缺篇线索](collection-13-links.csv)　·　[514 项待取与核版](collection-13-leads.md)
 
 [官坛第十二辑 · 18 份](forum-collection-12.md)　·　[399 部（篇）校读目录](reading-collection-12.csv)　·　[旧卷 2047 合校](collection-12-2047.csv)
