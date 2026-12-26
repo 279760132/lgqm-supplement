@@ -1,0 +1,5 @@
+﻿编号,对照事项,前一来源,后一来源,前一非空白字符,后一非空白字符,结论
+S0225,首发与重新发帖,https://lgqmonline.top/thread-1254-1-1.html#pid532170609,https://lgqmonline.top/thread-10610-1-1.html#pid532428555,4219,4222,去掉新版末尾完结标记及两版空白后相同，初版不再拼入
+S0240-1,重写首楼与续楼,https://lgqmonline.top/thread-10024-1-1.html#pid532411068,https://lgqmonline.top/thread-10024-2-1.html#pid532586189,3910,934,去空白后续楼含预告与首楼尾部一致，只取首楼到完字
+S0240-4,同题材不同署名,https://lgqmonline.top/thread-10009-1-1.html#pid532410523,https://lgqmonline.top/thread-2553-1-1.html#pid532197086,2017,775,塞百味与赛百味分列，未见连续 15 个归一字符重合
+S0240-1,与卷 2372 原序 2 对照,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/M%E8%AE%B0%E9%A9%AC%E8%A2%85%E5%A0%A1%26K%E8%AE%B0%E5%8D%9A%E9%93%BA%E7%82%B8%E9%B8%A1.txt,https://lgqmonline.top/thread-10024-1-1.html#pid532411068,1114,3888,两版第 3、5、7、9 行去空白后相同，第 11 行起出现差异，不拼接

@@ -174,3 +174,7 @@
 ## 2026-12-26 官坛第九辑
 
 [第九辑](sources/forum-collection-9.md)由九个原帖整理出十三份，新增七份校读索引。核对《新砖旧基》及《岗上之云》版本差异，分开标明续篇作者。[合并目录](sources/reading-collection-9.csv)保留第八辑全部 375 份校验值。
+
+## 2026-12-26 官坛第十辑
+
+[第十辑](sources/forum-collection-10.md)新增《金属罐头的制作》《金拱门》《塞百味》，校记另列两部《过年》的有声书记录、同题版本及未收部分。[合并目录](sources/reading-collection-10.csv)保留第九辑全部 382 份校验值。
