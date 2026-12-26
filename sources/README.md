@@ -1,5 +1,7 @@
 # 各站同人题录
 
+[官坛第四辑 · 怒海争锋等三组](forum-collection-4.md)　·　[352 部（篇）校读目录](reading-collection-4.csv)　·　[分章原帖定位](collection-4-parts.csv)
+
 [官坛第三辑 · 27 组](forum-collection-3.md)　·　[新版校读书目 · 350 部（篇）](reading-collection-3.csv)　·　[第三辑分件定位](collection-3-parts.csv)
 
 [官坛续收 · 15 组](forum-continued.md)　·　[新版校读书目 · 336 部（篇）](reading-336.csv)　·　[续收分件定位](continued-parts.csv)

@@ -150,3 +150,7 @@
 ## 2026-12-26 官坛第三辑
 
 [版本说明](sources/forum-collection-3.md)列出 27 组文字及其收录边界，新增 14 份校读稿。[三辑合并清单](sources/reading-collection-3.csv)共 350 部（篇）。旧表 complete.csv 同为 350 项，但选本不同，仍按原样保存。
+
+## 2026-12-26 官坛第四辑
+
+[第四辑](sources/forum-collection-4.md)以原帖核齐《怒海争锋》第一至五十三章，另列十段番外。核过《临高铁路二三事》26 节及特别回，只将特别回列入本批主读。对照《给姐姐的信》与《凯旋》第 32 集，避免重复收录。[新版目录](sources/reading-collection-4.csv)保留上版 350 份正文指纹。
