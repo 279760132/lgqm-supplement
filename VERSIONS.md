@@ -166,3 +166,7 @@
 ## 2026-12-26 官坛第七辑
 
 [第七辑](sources/forum-collection-7.md)新收四部，复核两部。校读新增五部，依据[公开制作记录](sources/collection-7-audio.csv)移出《金陵梦》。[合并目录](sources/reading-collection-7.csv)沿用上版另 368 份正文的校验值。
+
+## 2026-12-26 官坛第八辑
+
+[第八辑](sources/forum-collection-8.md)新增《鲸海指挥部》和《契卡楼档案之梅花社》校读稿索引。《虾夷拓殖团》有缺稿和制作中记录，《联勤案之洪璜楠番外》尚待确认收尾。[合并目录](sources/reading-collection-8.csv)保留第七辑 373 份正文校验值。

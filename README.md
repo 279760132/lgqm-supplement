@@ -1,5 +1,7 @@
 # 临高启明 · 同人补遗书库
 
+[官坛第八辑 · 4 部新收](sources/forum-collection-8.md)　·　[375 部（篇）校读目录](sources/reading-collection-8.csv)　·　[分章对照](sources/collection-8-contents.csv)
+
 [官坛第七辑 · 4 部新收与 2 部复核](sources/forum-collection-7.md)　·　[373 部（篇）校读目录](sources/reading-collection-7.csv)　·　[已制记录](sources/collection-7-audio.csv)
 
 新增五部校读稿。《金陵梦》已有全书制作记录，已从最新目录移出。旧版清单留作追溯。
