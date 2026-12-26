@@ -1,5 +1,7 @@
 # 临高启明 · 同人补遗书库
 
+[官坛补收 · 27 组](sources/forum-reading.md)　·　[校读书目 · 334 部（篇）](sources/reading.csv)　·　[分章及原帖位置](sources/forum-chapters.csv)
+
 [整本与独立完篇 · 350 部（篇）](sources/complete.md)　·　[下载目录与正文校验值](sources/complete.csv)
 
 与[临高启明公开图书馆](https://github.com/lzjluzijie/lgqm)配套的非官方阅读索引，收录续章、附录、异文和朗读校订稿。作品归原作者所有。请保留署名和原始出处，遵循各原作的使用条件。

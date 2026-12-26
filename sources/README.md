@@ -1,5 +1,7 @@
 # 各站同人题录
 
+[官坛补收 · 27 组](forum-reading.md)　·　[校读书目 · 334 部（篇）](reading.csv)　·　[分章及原帖位置](forum-chapters.csv)
+
 [整本与独立完篇 · 350 部（篇）](complete.md)　·　[下载目录与正文校验值](complete.csv)
 
 [全书目录](../README.md)　·　[历史卷目录](../HISTORY.md)　·　[《临高的女孩》分节出处](2027.md)
