@@ -1,5 +1,7 @@
 # 临高启明 · 同人补遗书库
 
+[官坛第十三辑 · 24 份](sources/forum-collection-13.md)　·　[412 部（篇）校读目录](sources/reading-collection-13.csv)　·　[版本及缺篇线索](sources/collection-13-links.csv)
+
 [官坛第十二辑 · 18 份](sources/forum-collection-12.md)　·　[399 部（篇）校读目录](sources/reading-collection-12.csv)　·　[旧卷 2047 合校](sources/collection-12-2047.csv)
 
 [官坛第十一辑 · 征文短篇](sources/forum-collection-11.md)　·　[393 部（篇）校读目录](sources/reading-collection-11.csv)　·　[校读判定表](sources/collection-11-review.csv)
