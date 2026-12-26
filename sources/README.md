@@ -1,5 +1,7 @@
 # 各站同人题录
 
+[官坛续收 · 15 组](forum-continued.md)　·　[新版校读书目 · 336 部（篇）](reading-336.csv)　·　[续收分件定位](continued-parts.csv)
+
 [官坛补收 · 27 组](forum-reading.md)　·　[校读书目 · 334 部（篇）](reading.csv)　·　[分章及原帖位置](forum-chapters.csv)
 
 [整本与独立完篇 · 350 部（篇）](complete.md)　·　[下载目录与正文校验值](complete.csv)
