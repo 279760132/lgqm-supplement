@@ -1,5 +1,7 @@
 # 临高启明 · 同人补遗书库
 
+[官坛第九辑 · 9 帖 13 份](sources/forum-collection-9.md)　·　[382 部（篇）校读目录](sources/reading-collection-9.csv)　·　[分章对照](sources/collection-9-contents.csv)
+
 [官坛第八辑 · 4 部新收](sources/forum-collection-8.md)　·　[375 部（篇）校读目录](sources/reading-collection-8.csv)　·　[分章对照](sources/collection-8-contents.csv)
 
 [官坛第七辑 · 4 部新收与 2 部复核](sources/forum-collection-7.md)　·　[373 部（篇）校读目录](sources/reading-collection-7.csv)　·　[已制记录](sources/collection-7-audio.csv)
