@@ -162,3 +162,7 @@
 ## 2026-12-26 官坛第六辑
 
 [第六辑](sources/forum-collection-6.md)新收九部，复核两部。新增校读《小人物的故事》《军火之王》《鲤城奇人》《联勤案》《临高的风》《炮击安平》。[合并目录](sources/reading-collection-6.csv)沿用上版 363 份正文的校验值。
+
+## 2026-12-26 官坛第七辑
+
+[第七辑](sources/forum-collection-7.md)新收四部，复核两部。校读新增五部，依据[公开制作记录](sources/collection-7-audio.csv)移出《金陵梦》。[合并目录](sources/reading-collection-7.csv)沿用上版另 368 份正文的校验值。

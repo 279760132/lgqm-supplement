@@ -1,5 +1,9 @@
 # 各站同人题录
 
+[官坛第七辑 · 4 部新收与 2 部复核](forum-collection-7.md)　·　[373 部（篇）校读目录](reading-collection-7.csv)　·　[已制记录](collection-7-audio.csv)
+
+新增五部校读稿。《金陵梦》已有全书制作记录，已从最新目录移出。旧版清单留作追溯。
+
 [官坛第六辑 · 9 部新收与 2 部复核](forum-collection-6.md)　·　[369 部（篇）校读目录](reading-collection-6.csv)　·　[分章原帖定位](collection-6-parts.csv)
 
 [官坛第五辑 · 23 份](forum-collection-5.md)　·　[363 部（篇）校读目录](reading-collection-5.csv)　·　[分章原帖定位](collection-5-parts.csv)
