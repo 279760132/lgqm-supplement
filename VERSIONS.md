@@ -178,3 +178,7 @@
 ## 2026-12-26 官坛第十辑
 
 [第十辑](sources/forum-collection-10.md)新增《金属罐头的制作》《金拱门》《塞百味》，校记另列两部《过年》的有声书记录、同题版本及未收部分。[合并目录](sources/reading-collection-10.csv)保留第九辑全部 382 份校验值。
+
+## 2026-12-26 官坛第十一辑
+
+[第十一辑](sources/forum-collection-11.md)整理十六个征文原帖，新增八份校读索引，逐条说明完结与单篇收束依据。[合并目录](sources/reading-collection-11.csv)保留上版全部 385 份校验值。
