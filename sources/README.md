@@ -1,5 +1,7 @@
 # 各站同人题录
 
+[官坛第十二辑 · 18 份](forum-collection-12.md)　·　[399 部（篇）校读目录](reading-collection-12.csv)　·　[旧卷 2047 合校](collection-12-2047.csv)
+
 [官坛第十一辑 · 征文短篇](forum-collection-11.md)　·　[393 部（篇）校读目录](reading-collection-11.csv)　·　[校读判定表](collection-11-review.csv)
 
 [官坛第十辑 · 版本与分章](forum-collection-10.md)　·　[385 部（篇）校读目录](reading-collection-10.csv)　·　[《过年》已制记录](collection-10-audio.csv)

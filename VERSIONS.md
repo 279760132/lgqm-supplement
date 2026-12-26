@@ -182,3 +182,7 @@
 ## 2026-12-26 官坛第十一辑
 
 [第十一辑](sources/forum-collection-11.md)整理十六个征文原帖，新增八份校读索引，逐条说明完结与单篇收束依据。[合并目录](sources/reading-collection-11.csv)保留上版全部 385 份校验值。
+
+## 2026-12-26 官坛第十二辑
+
+[第十二辑](sources/forum-collection-12.md)核对十八个原帖，补齐旧稿《【伪更】大结局》第十六节，另有五篇新增校读。记录《李永熏的家书》有声书范围疑点。[合并目录](sources/reading-collection-12.csv)保留前版 393 份校验值。
