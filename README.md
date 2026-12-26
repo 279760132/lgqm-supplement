@@ -1,5 +1,7 @@
 # 临高启明 · 同人补遗书库
 
+[官坛第三辑 · 27 组](sources/forum-collection-3.md)　·　[新版校读书目 · 350 部（篇）](sources/reading-collection-3.csv)　·　[第三辑分件定位](sources/collection-3-parts.csv)
+
 [官坛续收 · 15 组](sources/forum-continued.md)　·　[新版校读书目 · 336 部（篇）](sources/reading-336.csv)　·　[续收分件定位](sources/continued-parts.csv)
 
 [官坛补收 · 27 组](sources/forum-reading.md)　·　[校读书目 · 334 部（篇）](sources/reading.csv)　·　[分章及原帖位置](sources/forum-chapters.csv)
