@@ -1,6 +1,6 @@
 # 临高启明 · 同人补遗书库
 
-[云端 010 · 底稿核查](sources/cloud/README.md)　·　[工作总目](sources/cloud/catalog.csv)　·　[507 条未取稿](sources/cloud/leads.md)　·　[制作排除](sources/cloud/excluded.csv)
+[云端 011 · 底稿核查](sources/cloud/README.md)　·　[工作总目](sources/cloud/catalog.csv)　·　[507 条未取稿](sources/cloud/leads.md)　·　[制作排除](sources/cloud/excluded.csv)
 
 制作排重仅适用于已制同人有声书和同一作品的重复版本。无论同人转正与否、与正篇重合多少，完整原稿和全篇制作资格均保留。禁止据此删减、跳读或排除任何段落。正篇对照只作版本记录。
 
