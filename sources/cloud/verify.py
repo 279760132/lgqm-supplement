@@ -36,11 +36,11 @@ def main():
         require(row['校读正文 SHA-256']==checks[k]['原存本SHA256'], k)
         require(row['作品']==catalog[k]['作品'], k)
     original = set(re.findall(r'^\| (S\d{4}) \|', (base.parent/'remaining-leads-14.md').read_text(), re.M))
-    pending = re.findall(r'^\| (S\d{4}|N\d{4}-\d{2}) \|', (base/'leads.md').read_text(), re.M)
+    pending = re.findall(r'^\| (S\d{4}(?:-\d+)?|N\d{4}-\d{2}) \|', (base/'leads.md').read_text(), re.M)
     require(len(original)==506 and original=={k for k,x in catalog.items() if x['基线']=='十四辑线索'}, '原线索')
     require(len(pending)==len(set(pending)) and set(pending)=={k for k,x in catalog.items() if x['云端存档']=='仅线索'}, '待取表')
     require(sum(x['基线']=='十四辑待核' for x in catalog.values())==89, '待核组')
-    editions=by_id(read('editions-003.csv')+read('editions-005.csv')+read('editions-006.csv')+read('editions-007.csv')+read('editions-008.csv')+read('editions-009.csv')+read('editions-010.csv')+read('editions-011.csv')+read('editions-012.csv')+read('editions-013.csv')+read('quotes-013.csv')+read('editions-014.csv')+read('editions-015.csv')+read('editions-016.csv')+read('editions-017.csv')+read('editions-018.csv')+read('editions-019.csv')+read('editions-020.csv'))
+    editions=by_id(read('editions-003.csv')+read('editions-005.csv')+read('editions-006.csv')+read('editions-007.csv')+read('editions-008.csv')+read('editions-009.csv')+read('editions-010.csv')+read('editions-011.csv')+read('editions-012.csv')+read('editions-013.csv')+read('quotes-013.csv')+read('editions-014.csv')+read('editions-015.csv')+read('editions-016.csv')+read('editions-017.csv')+read('editions-018.csv')+read('editions-019.csv')+read('editions-020.csv')+read('editions-021.csv'))
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -876,6 +876,53 @@ def main():
     require(Counter(x['编号'] for x in receipts)=={k:int(x['回执数'])for k,x in handoff.items()},'分集覆盖')
     for k,x in handoff.items():
         require(catalog[k]['存本SHA256'].startswith(x['选本指纹']),k)
+    batch=by_id(read('review-021.csv'))
+    parts21=read('chapters-021.csv')
+    aux21=read('annex-021.csv')
+    require((len(batch),len(parts21),len(aux21))==(27,278,54),'021篇目')
+    require(sum(r['分类']=='A' for r in batch.values())==17,'021开工')
+    for k,x in batch.items():
+        sub=[q for q in parts21 if q['编号']==k]
+        more=[q for q in aux21 if q['编号']==k]
+        require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
+        require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
+        require(x['存本SHA256']==catalog[k]['存本SHA256'] and x['署名']==catalog[k]['署名'],k)
+        start=1
+        for group in (sub,more):
+            for i,q in enumerate(group,1):
+                require(int(q['顺序'])==i and re.fullmatch('[a-f0-9]{64}',q['SHA256']) and q['来源'].startswith('https://'),k)
+                if group is sub:
+                    require(int(q['起行'])==start<=int(q['止行']),k)
+                    start=int(q['止行'])+1
+    e21=by_id(read('editions-021.csv'))
+    require(len(e21)==18 and len(read('edits-021.csv'))==149,'021校记')
+    for k,x in e21.items():
+        require(x['基线SHA256']==checks[k]['原存本SHA256'] and x['归一SHA256']==checks[k]['归一SHA256'],k)
+        require(x['整理SHA256']==batch[k]['存本SHA256'],k)
+    require(set(by_id(read('project-021.csv')))==set(batch),'021制作核查')
+    require(len(read('witnesses-021.csv'))==14,'021来源')
+    require(sum(int(x['非空白字符'])for x in batch.values()if x['分类']=='A')==227753,'021开工字数')
+
+    origins=read('origins-021.csv')
+    require(len(origins)==260,'021官坛分件')
+    indexed={}
+    for file in ['forum-chapters']+['collection-%s-parts'%i for i in (3,5,6,8,10,12)]:
+        for x in read('../'+file+'.csv'):
+            indexed[x['编号'],x['分区'],x['顺序']]=x
+    for x in origins:
+        r=indexed[x['原编号'],x['原分区'],x['原顺序']]
+        require(x['原件SHA256']==(r.get('分件 SHA-256')or r['校读分件 SHA-256']),x['编号'])
+        require(x['来源']==r['阅读地址'] and x['来源'].endswith(x['发文号']),x['编号'])
+    require(sum(x['原编号']=='S0198'and x['本批分区']=='正文' for x in origins)==36,'金陵梦章序')
+    require(batch['S0175-01']['存本SHA256']==indexed['S0175','附录','3']['分件 SHA-256'],'番外独立编目')
+    require(Counter(x['分类'] for x in batch.values())=={'A':17,'B':8,'C':1,'D':1},'021类目')
+    queue=by_id(read('queue-021.csv'))
+    require(len(queue)==464 and Counter(x['021批末'] for x in queue.values())=={'是':16,'否':5,'待核':443},'021队列')
+    require(sum(x['指定快照待核']=='是' and x['021批末']=='待核' for x in queue.values())==437,'021指定版本')
+    external=read('external-021.csv')
+    require(len(external)==11 and len(set(x['编号']for x in external))==8,'021外部备注')
+    for k in ['S0121-1','S0121-2','S0121-4','S0240-5']:
+        require(k in pending and catalog[k]['来源'] in (base/'leads.md').read_text(),k)
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
