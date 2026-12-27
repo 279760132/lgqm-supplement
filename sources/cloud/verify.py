@@ -40,7 +40,7 @@ def main():
     require(len(original)==506 and original=={k for k,x in catalog.items() if x['基线']=='十四辑线索'}, '原线索')
     require(len(pending)==len(set(pending)) and set(pending)=={k for k,x in catalog.items() if x['云端存档']=='仅线索'}, '待取表')
     require(sum(x['基线']=='十四辑待核' for x in catalog.values())==89, '待核组')
-    editions=by_id(read('editions-003.csv')+read('editions-005.csv')+read('editions-006.csv'))
+    editions=by_id(read('editions-003.csv')+read('editions-005.csv')+read('editions-006.csv')+read('editions-007.csv'))
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -182,6 +182,46 @@ def main():
     for k,x in leads.items():
         require(x['官坛']==catalog[k]['来源'] and x['作品']==catalog[k]['作品'],k)
         require(sum(int(x[col]) for col in ['正篇','原库其他','补遗','历史底稿','旧Wiki','北朝','存本'])==int(x['全题命中文件']),k)
+    current = by_id(read('editions-007.csv'))
+    parts = read('chapters-007.csv')
+    expected = {'S0726': (1,22,123075), 'S0729': (0,18,38694), 'S0741': (1,1,2149)}
+    require(set(expected)==set(current) and len(parts)==42, '007分件')
+    for k,(first,last,total) in expected.items():
+        ed = current[k]
+        group = [x for x in parts if x['编号']==k]
+        require(ed['基线SHA256']==checks[k]['原存本SHA256'] and ed['基线字符']==checks[k]['非空白字符'],k)
+        require(ed['整理SHA256']==catalog[k]['存本SHA256'] and int(ed['分件数'])==len(group),k)
+        require([int(x['章序']) for x in group]==list(range(first,last+1)),k)
+        require(sum(int(x['非空白字符']) for x in group)==int(ed['整理字符'])==total,k)
+        require(len(set(x['SHA256'] for x in group))==len(group),k)
+        for x in group:
+            require(all(re.fullmatch('[0-9a-f]{64}',x[y]) for y in ['原段SHA256','SHA256','归一SHA256']),k)
+            require(int(x['起行'])<=int(x['止行']) and '#L'+x['起行'] in x['来源'],k)
+        if k=='S0729':
+            require(group[0]['SHA256']==ed['基线SHA256'],k)
+            require([x['来源版本'] for x in group]==['档1']*11+['档2']*8,k)
+            require(sum(int(x['非空白字符']) for x in group[1:])==36693,k)
+        if k=='S0726':
+            require(sum(int(x['非空白字符']) for x in group[14:17])==13055,k)
+    gaps = read('gaps-007.csv')
+    require([int(x['章序']) for x in gaps]==list(range(23,51)) and all(x['编号']=='S0726' for x in gaps),'007缺章')
+    require(len(read('sources-007.csv'))==6 and len(read('annex-007.csv'))==13,'007来源')
+    require(len(read('cues-007.csv'))==13, '007提示')
+    ads = read('ads-007.csv')
+    require(len({(x['档号'],x['行号']) for x in ads})==len(ads)==38,'007推广')
+    require(sum(int(x['移出长度']) for x in ads)==1005,'007隔离')
+    matches = read('overlap-007.csv')
+    require(len(matches)==4 and sum(int(x['同文长度']) for x in matches)==138,'007同文')
+    stop = 0
+    for x in matches:
+        require(x['参照卷']=='1008' and x['参照章']=='37' and x['章序']=='21','007分集')
+        require(stop<=int(x['归一起'])<int(x['归一止']),'007坐标')
+        stop = int(x['归一止'])
+        require(stop-int(x['归一起'])==int(x['同文长度'])==int(x['对照止'])-int(x['对照起']),'007区间')
+    leads=by_id(read('leads-007.csv'))
+    require(set(leads)<=original and len(leads)==15,'007线索')
+    for k,x in leads.items():
+        require(catalog[k]['来源']==x['原帖'] and catalog[k]['作品']==x['作品'],k)
     print(len(catalog), Counter(x['分类'] for x in catalog.values()), '未取',len(pending))
 
 if __name__=='__main__':
