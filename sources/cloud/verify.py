@@ -57,6 +57,16 @@ def main():
         seq=[x for x in parts if x['编号']==k]
         require([int(x['次序']) for x in seq]==list(range(1,n+1)), k)
         require(sum(int(x['非空白字符']) for x in seq)==(9905 if k=='S0631' else int(catalog[k]['非空白字符'])), k)
+    audit = by_id(read('review-002.csv'))
+    require(len(audit)==89 and sum(int(x['正文分件数']) for x in audit.values())==1039, '分件复核')
+    for k,x in audit.items():
+        require(checks[k]['原存本SHA256']==x['基线合稿SHA256'], k)
+    review = read('chapters-002.csv')
+    require(len(read('quotes-002.csv'))==7 and len(review)==45, '第二批')
+    for k,n in [('2846',5),('2159',23),('S0451',12),('S0639',5)]:
+        seq=[r for r in review if r['编号']==k]
+        require([int(r['章序'])for r in seq]==list(range(1,n+1)),k)
+        require(sum(int(r['非空白字符'])for r in seq)==int(checks[k]['非空白字符']),k)
     print(len(catalog), Counter(x['分类'] for x in catalog.values()), '未取',len(pending))
 
 if __name__=='__main__':
