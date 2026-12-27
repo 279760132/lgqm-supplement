@@ -1,6 +1,6 @@
 # 各站同人题录
 
-[达标作品完整书目](cloud/ready/README.md)　·　[云端 029 · 底稿核查](cloud/README.md)　·　[工作总目](cloud/catalog.csv)　·　[517 条未取稿](cloud/leads.md)　·　[制作排除](cloud/excluded.csv)
+[达标作品完整书目](cloud/ready/README.md)　·　[云端 030 · 底稿核查](cloud/README.md)　·　[工作总目](cloud/catalog.csv)　·　[517 条未取稿](cloud/leads.md)　·　[制作排除](cloud/excluded.csv)
 
 制作排重仅适用于已制同人有声书和同一作品的重复版本。无论同人转正与否、与正篇重合多少，完整原稿和全篇制作资格均保留。禁止据此删减、跳读或排除任何段落。正篇对照只作版本记录。
 
