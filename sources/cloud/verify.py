@@ -87,6 +87,36 @@ def main():
     require(set(tie)|set(more)<=original,'原线索编号')
     for k,r in tie.items():
         require(r['原帖']==catalog[k]['来源'] and r['作品']==catalog[k]['作品'],k)
+    stories=by_id(read('stories-004.csv'))
+    require(len(stories)==9 and sum(int(r['非空白字符']) for r in stories.values())==19241,'004旧藏')
+    for k,x in stories.items():
+        require(x['SHA256']==checks[k]['原存本SHA256'] and x['归一SHA256']==checks[k]['归一SHA256'],k)
+    origins=read('origins-004.csv')
+    require(len(origins)==13 and {r['编号'] for r in origins}==set(stories),'004原件')
+    variants=read('variants-004.csv')
+    require(len(variants)==8 and sum(int(x['长本字数'])-int(x['续校字数']) for x in variants)==267,'004异文')
+    overlap=by_id(read('overlap-004.csv'))
+    passages=read('passages-004.csv')
+    require(len(overlap)==5 and len(passages)==42,'004区间')
+    for k,x in overlap.items():
+        require(x['校读SHA256']==checks[k]['原存本SHA256'] and x['正篇覆盖']==checks[k]['正篇覆盖'],k)
+        require(int(x['正篇覆盖'])+int(x['未命中'])==int(checks[k]['归一长度']),k)
+        seq=[row for row in passages if row['编号']==k]
+        require(len(seq)==int(x['长区间数']),k)
+        end=0
+        for r in seq:
+            start,stop=int(r['归一起']),int(r['归一止'])
+            require(end<=start<stop<=int(x['归一长度']) and stop-start==int(r['未命中长度'])>=80,k)
+            end=stop
+    gaps=read('gaps-004.csv')
+    require(len(gaps)==78 and len(set(x['发文号'] for x in gaps))==78,'缺章定位')
+    for k,n,m in [('S0063',75,4),('S0401',2,1)]:
+        current=[r for r in gaps if r['编号']==k and r['类型']!='初稿定位']
+        require([int(x['序号']) for x in current]==list(range(1,n+1)),k)
+        require(sum(int(x['字符'] or 0) for x in current)==int(checks[k]['非空白字符']),k)
+        require([int(x['序号']) for x in current if x['SHA256']]==list(range(1,m+1)),k)
+    require({x['发文号'] for x in gaps if x['序号']=='72'}=={'532649864','532649911'},'第72节')
+    require(all(not x['字符'] and not x['SHA256'] for x in gaps if x['进度']=='未取'),'未取缺章')
     print(len(catalog), Counter(x['分类'] for x in catalog.values()), '未取',len(pending))
 
 if __name__=='__main__':
