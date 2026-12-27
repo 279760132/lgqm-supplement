@@ -40,7 +40,7 @@ def main():
     require(len(original)==506 and original=={k for k,x in catalog.items() if x['基线']=='十四辑线索'}, '原线索')
     require(len(pending)==len(set(pending)) and set(pending)=={k for k,x in catalog.items() if x['云端存档']=='仅线索'}, '待取表')
     require(sum(x['基线']=='十四辑待核' for x in catalog.values())==89, '待核组')
-    editions=by_id(read('editions-003.csv')+read('editions-005.csv')+read('editions-006.csv')+read('editions-007.csv')+read('editions-008.csv')+read('editions-009.csv')+read('editions-010.csv')+read('editions-011.csv'))
+    editions=by_id(read('editions-003.csv')+read('editions-005.csv')+read('editions-006.csv')+read('editions-007.csv')+read('editions-008.csv')+read('editions-009.csv')+read('editions-010.csv')+read('editions-011.csv')+read('editions-012.csv'))
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -416,14 +416,58 @@ def main():
     ap=read('audio-011.csv')
     require(len(ap)==5 and len({x['已制链接'] for x in ap})==5,'011历史分集')
     require(all(x['目标帖']==catalog[x['编号']]['来源'] and x['原帖结论']=='已制范围待核' for x in ap),'011原帖范围')
+    e12=by_id(read('editions-012.csv'))
+    expected={'S0585': 8, 'S0633': 5, 'S0456': 8, 'S0089': 24, 'S0012': 13, 'S0010': 14, '2455': 21, '2851': 1, '2031': 1}
+    ch12=read('chapters-012.csv')
+    annex12=read('annex-012.csv')
+    require(set(e12)==set(expected) and (len(ch12),len(annex12))==(95,9),'012篇目')
+    loc={}
+    for k,n in expected.items():
+        e=e12[k]
+        require(e['基线SHA256']==checks[k]['原存本SHA256'] and e['整理SHA256']==catalog[k]['存本SHA256'],k)
+        seq=[x for x in ch12 if x['编号']==k]
+        require([int(x['顺序']) for x in seq]==list(range(1,n+1)),k)
+        require(sum(int(x['整理字符'])for x in seq)==int(e['整理字符']),k)
+        i=1
+        for q in seq:
+            require(int(q['起行'])==i and int(q['止行'])>=i,k)
+            i=int(q['止行'])+2
+            loc[k,q['顺序']]=q
+
+    for k,name in [('S0585','collection-5-parts'),('S0633','collection-3-parts'),('S0456','collection-5-parts'),('S0456','collection-6-parts'),('S0089','collection-6-parts'),('S0010','forum-chapters'),('S0012','forum-chapters')]:
+        for x in read('../'+name+'.csv'):
+            if x['编号']!=k:continue
+            q=loc[k,x['顺序']] if x['分区']=='正文' else next(z for z in annex12 if z['编号']==k and z['顺序']==x['顺序'])
+            require((q.get('原分件SHA256')or q['SHA256'])==(x.get('分件 SHA-256')or x['校读分件 SHA-256']),k)
+            require(q['来源']==x['阅读地址'],k)
+            pid=x.get('发文号')or x.get('章节或发文号')or x.get('章节号或发文号')or x['阅读地址'].split('#pid')[-1]
+            require((q.get('发文号或分区')or q['定位'])==pid,k)
+    for x in read('../collection-final-parts.csv'):
+        if x['编号']=='S0585':
+            r=loc['S0585',x['次序']]
+            require(r['发文号或分区']==x['发文号']and r['原分件SHA256']==x['分件 SHA-256'],'终校')
+    for x in read('edits-012.csv')+read('flags-012.csv'):
+        r=loc[x['编号'],x['分件']]
+        require(int(r['起行'])<=int(x['存本行'])<=int(r['止行'])and r['来源']==x['来源'],'012行号')
+    for k,r in e12.items():
+        require(r['归一SHA256']==checks[k]['归一SHA256'],k)
+    require(len(read('flags-012.csv'))==7 and len(read('edits-012.csv'))==130,'012校记')
+    hunter=read('hunter-012.csv')
+    require(len(hunter)==len(set(x['章址']for x in hunter))==21,'第一季')
+    for x in hunter:
+        require(x['题名']==loc['2455',x['顺序']]['题名'],'文物猎人')
+    require(len(read('pictures-012.csv'))==11 and len(read('witnesses-012.csv'))==5,'012来源')
+    require(len(read('variants-012.csv'))==23 and len(read('leads-012.csv'))==43,'012异文和线索')
+    for x in read('overlap-012.csv'):
+        require(int(x['归一止'])-int(x['归一起'])==int(x['同文长度'])==int(x['对照止'])-int(x['对照起'])>=15,'012同文')
     progress=by_id(read('coverage.csv'))
     require(set(progress)==original,'原506条的核查进度')
     refs={k:[] for k in original}
-    for name in ['tieba-003.csv','evidence-003.csv','leads-006.csv','leads-007.csv','leads-008.csv','leads-009.csv','leads-010.csv','leads-011.csv']:
+    for name in ['tieba-003.csv','evidence-003.csv','leads-006.csv','leads-007.csv','leads-008.csv','leads-009.csv','leads-010.csv','leads-011.csv','leads-012.csv']:
         for x in read(name):
             k=x['编号']
             refs[k].append(name)
-            if name in ('leads-008.csv','leads-009.csv','leads-010.csv','leads-011.csv'):
+            if name in ('leads-008.csv','leads-009.csv','leads-010.csv','leads-011.csv','leads-012.csv'):
                 require(x['原帖']==catalog[k]['来源'] and x['作品']==catalog[k]['作品'],k)
     refs['S0631'].append('chapters.csv')
     for k,x in progress.items():
