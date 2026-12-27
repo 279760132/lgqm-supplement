@@ -136,3 +136,7 @@ N0045、N0047、N0052保留改写范围疑问。未查得可公开整篇转载�
 ## 030 · 作者同意收录的范围
 
 [北朝745551](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/745551.md#L1754-L1788)第1756行询问临高启明Wiki收录许可，第1786行黄汉民同意。未见包含公开GitHub全文转载的表述。本批沿用旧书库、已存官坛发文和北朝公开备份。对需单独处理的引唱仅记录位置，未试图绕过原站访问限制。
+
+## 031 · 分章备份和北朝旧帖
+
+[分章备份](https://github.com/shwdbd/lgqm_story/tree/2df8c88c37830ec5c9fea6211e8dfc9360cfc442)核对至《北洋风云第二部》第五节，未见后续。沿用已存北朝公开备份，未找到2728对应的22026号帖，不能用其他人的回帖补全信件。2653的外书同文依据来自历史校记，尚未独立复核。四条原型支线据[北朝汇编](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/17573.md#L588-L590)与旧页核对，未见公开库全文转载许可。

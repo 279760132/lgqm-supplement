@@ -77,6 +77,10 @@ def main():
     for k,r in new30.items():
         require(k not in editions,k)
         editions[k]=r
+    new31=by_id(read('editions-031.csv'))
+    for k,r in new31.items():
+        require(k not in editions,k)
+        editions[k]=r
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -1397,6 +1401,60 @@ def main():
     for x in pairs:
         k=x['编号']
         require(x['分章归一字']==x['分章命中并集'] and (k,x['北朝SHA256']) in {(i,d) for (i,_),d in refs.items()},k)
+    batch=by_id(read('review-031.csv'))
+    parts31=read('chapters-031.csv')
+    aux31=read('annex-031.csv')
+    require((len(batch),len(parts31),len(aux31))==(18,60,12),'031篇目')
+    require(sum(r['分类']=='A' for r in batch.values())==9,'031开工')
+    for k,x in batch.items():
+        sub=[q for q in parts31 if q['编号']==k]
+        more=[q for q in aux31 if q['编号']==k]
+        require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
+        require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
+        require(x['存本SHA256']==catalog[k]['存本SHA256'] and x['署名']==catalog[k]['署名'],k)
+        start=1
+        for group in (sub,more):
+            for i,q in enumerate(group,1):
+                require(int(q['顺序'])==i and re.fullmatch('[a-f0-9]{64}',q['SHA256']) and q['来源'].startswith('https://'),k)
+                if group is sub:
+                    require(int(q['起行'])==start<=int(q['止行']),k)
+                    start=int(q['止行'])+1
+    e31=by_id(read('editions-031.csv'))
+    require(len(e31)==11 and len(read('edits-031.csv'))==48,'031校记')
+    for k,x in e31.items():
+        require(x['基线SHA256']==checks[k]['原存本SHA256'] and x['归一SHA256']==checks[k]['归一SHA256'],k)
+        require(x['整理SHA256']==batch[k]['存本SHA256'],k)
+    require(set(by_id(read('project-031.csv')))==set(batch),'031制作核查')
+    require(len(read('witnesses-031.csv'))==43,'031来源')
+    require(sum(int(x['非空白字符'])for x in batch.values()if x['分类']=='A')==73195,'031开工字数')
+    require(Counter(x['分类']for x in batch.values())=={'A':9,'B':5,'D':3,'H':1},'031类目')
+    queue=by_id(read('queue-031.csv'))
+    require(len(queue)==219 and Counter(x['031批末'] for x in queue.values())=={'是':9,'否':4,'待核':206},'031队列')
+    require(sum(x['指定快照待核']=='是' and x['031批末']=='待核' for x in queue.values())==198,'031指定版本')
+    require(set(queue)=={x['编号'] for x in read('queue-030.csv') if x['030批末']=='待核'},'031承接')
+    require(all(queue[k]['031批末']==r['可开始制作'] and queue[k]['版本指纹']==r['存本SHA256'][:12] for k,r in batch.items() if k in queue),'031待核判定')
+    located=by_id(read('pending-031.csv'))
+    require(set(located)=={'2090','2294','2308','2037'} and {k for k,x in queue.items() if x['本批处理']=='核源定位'}==set(located),'031另核')
+    for k,x in located.items():
+        require(queue[k]['版本指纹']==x['既有存本SHA256'][:12] and queue[k]['031批末']=='待核',k)
+    refs={(r['编号'],r['版本']):r['SHA256']for r in read('witnesses-031.csv')}
+    require(len(refs)==43 and {k for k,v in refs}==set(batch),'031对照稿')
+    comp=read('parallel-031.csv')
+    require(len(comp)==26,'031版本对照')
+    added31={'2308-01','2308-02','2308-03','2308-04'}
+    require(set(batch)-set(queue)==added31 and all(batch[k]['分类']=='B' for k in added31),'031支线')
+    require(any(x['编号']=='S0104' and '2223' in x['已核范围'] for x in read('excluded.csv')),'031别名')
+    pairs=read('boundaries-031.csv')
+    require(Counter(x['编号'] for x in pairs)=={'2223':5,'2908':5},'031分章对照')
+    selected31={(x['编号'],x['顺序']):x['SHA256'] for x in parts31 if x['编号'] in ('2223','2908')}
+    require(selected31=={(x['编号'],x['顺序']):x['分章SHA256'] for x in pairs},'031分章')
+    for x in pairs:
+        k=x['编号']
+        require((k,x['对照SHA256']) in {(i,d) for (i,_),d in refs.items()},k)
+    seq31=read('sequence-031.csv')
+    require(len(seq31)==5 and [sum(int(x['非空白字符'])for x in group) for group in (seq31[:3],seq31[3:])]==[6373,6209],'031长短本')
+    sc31=read('sc-031.csv')
+    require(Counter(x['版本']for x in sc31)=={'支线汇编':31,'剪辑整理版':8} and {x['管理编号']for x in sc31}==added31|{'2037','2308'},'031编次')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
