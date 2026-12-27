@@ -88,3 +88,5 @@ S0752,黄二爷的噩梦,F,仅排除已核正篇同文段，整篇仍待核。10
 S0765,王七索的最后时刻,F,仅排除2015年6月8日跟帖。与6月24日单发归一相同，末尾点数不同。,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/595633.md#L122-L124
 S0672,仪表车间,F,作者确认旧稿并入第一部。保留两段及差异，仅排独立重复。,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/729927.md#L336
 S0740,那年花开·蓝翔技校,F,仅排旧选篇，9069字与第11至13章拼接逐字节相同。,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/767321.md#L798
+S0727,吕宋归心·南洋之虎勋素济,F,只排重复选篇。前三节连读与旧选篇7873字逐字节一致，尚未核清音频。,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/730237.md#L562-L586
+S0736,那黑糊糊的婆罗洲石油·第7至13节,F,只排七处重复更新，剥离编辑头、粗体记号和空白后相同。详见reposts-006.csv。,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/730671.md#L232-L320

@@ -40,7 +40,7 @@ def main():
     require(len(original)==506 and original=={k for k,x in catalog.items() if x['基线']=='十四辑线索'}, '原线索')
     require(len(pending)==len(set(pending)) and set(pending)=={k for k,x in catalog.items() if x['云端存档']=='仅线索'}, '待取表')
     require(sum(x['基线']=='十四辑待核' for x in catalog.values())==89, '待核组')
-    editions=by_id(read('editions-003.csv')+read('editions-005.csv'))
+    editions=by_id(read('editions-003.csv')+read('editions-005.csv')+read('editions-006.csv'))
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -149,6 +149,39 @@ def main():
             if row['编号']==k:
                 require(len(used.intersection(range(int(row['归一起']),int(row['归一止']))))==int(row['同文字']), k)
     require(sum(int(x['同文字']) for x in borrowed if x['编号']=='S0740' and 32<=int(x['章序'])<=36)==10435,'改编五章')
+    current = by_id(read('editions-006.csv'))
+    part6 = read('chapters-006.csv')
+    require(set(current)==set(by_id(read('mirrors-006.csv')))=={'S0727','S0736'}, '006来源')
+    require(len(part6)==60 and len(read('annex-006.csv'))==13, '006分章')
+    for k,n,total in [('S0727',8,20257),('S0736',52,83335)]:
+        ed = current[k]
+        seq = [x for x in part6 if x['编号']==k]
+        require(ed['基线SHA256']==checks[k]['原存本SHA256'] and ed['基线字符']==checks[k]['非空白字符'], k)
+        require(ed['整理SHA256']==catalog[k]['存本SHA256'] and int(ed['分件数'])==n, k)
+        require([int(x['章序']) for x in seq]==list(range(1,n+1)),k)
+        require(sum(int(x['非空白字符']) for x in seq)==int(ed['整理字符'])==total,k)
+        require(sum(int(x['基线字符']) for x in seq)==int(ed['基线字符']), k)
+        require(len({x['来源'] for x in seq})==n and all('#L' in x['来源'] for x in seq), k)
+        for x in seq:
+            require(all(re.fullmatch('[0-9a-f]{64}',x[y]) for y in ['原段SHA256','存本分件SHA256','SHA256']),k)
+        if k=='S0727':
+            require(int(seq[2]['非空白字符'])-int(seq[2]['基线字符'])==1225,k)
+            require(sum(int(x['非空白字符']) for x in seq[:3])==7873,k)
+        else:
+            require([int(x['章序']) for x in seq if '补题' in x['说明']]==[42,45,48],k)
+            floors=[int(x['目录楼号']) for x in seq]
+            require(floors==sorted(set(floors)) and floors[0]==1 and floors[-1]==449,k)
+            dup=read('reposts-006.csv')
+            require([int(x['章序']) for x in dup]==list(range(7,14)),k)
+            require(sum(int(x['去空白字符']) for x in dup)==11163,k)
+            for x in dup:
+                require(seq[int(x['章序'])-1]['来源']==x['选本'],k)
+    leads=by_id(read('leads-006.csv'))
+    require(set(leads)<=original and len(leads)==44, '006核查')
+    require(len({x['官坛'] for x in leads.values()})==44 and sum(x['署名']=='乐在其中2' for x in leads.values())==42, '006帖号')
+    for k,x in leads.items():
+        require(x['官坛']==catalog[k]['来源'] and x['作品']==catalog[k]['作品'],k)
+        require(sum(int(x[col]) for col in ['正篇','原库其他','补遗','历史底稿','旧Wiki','北朝','存本'])==int(x['全题命中文件']),k)
     print(len(catalog), Counter(x['分类'] for x in catalog.values()), '未取',len(pending))
 
 if __name__=='__main__':
