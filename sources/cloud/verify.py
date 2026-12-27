@@ -81,6 +81,10 @@ def main():
     for k,r in new31.items():
         require(k not in editions,k)
         editions[k]=r
+    new32=by_id(read('editions-032.csv'))
+    for k,r in new32.items():
+        require(k not in editions,k)
+        editions[k]=r
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -1455,6 +1459,58 @@ def main():
     require(len(seq31)==5 and [sum(int(x['非空白字符'])for x in group) for group in (seq31[:3],seq31[3:])]==[6373,6209],'031长短本')
     sc31=read('sc-031.csv')
     require(Counter(x['版本']for x in sc31)=={'支线汇编':31,'剪辑整理版':8} and {x['管理编号']for x in sc31}==added31|{'2037','2308'},'031编次')
+    batch=by_id(read('review-032.csv'))
+    parts32=read('chapters-032.csv')
+    aux32=read('annex-032.csv')
+    require((len(batch),len(parts32),len(aux32))==(11,23,10),'032篇目')
+    require(sum(r['分类']=='A' for r in batch.values())==8,'032开工')
+    for k,x in batch.items():
+        sub=[q for q in parts32 if q['编号']==k]
+        more=[q for q in aux32 if q['编号']==k]
+        require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
+        require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
+        require(x['存本SHA256']==catalog[k]['存本SHA256'] and x['署名']==catalog[k]['署名'],k)
+        start=1
+        for group in (sub,more):
+            for i,q in enumerate(group,1):
+                require(int(q['顺序'])==i and re.fullmatch('[a-f0-9]{64}',q['SHA256']) and q['来源'].startswith('https://'),k)
+                if group is sub:
+                    require(int(q['起行'])==start<=int(q['止行']),k)
+                    start=int(q['止行'])+1
+    e32=by_id(read('editions-032.csv'))
+    require(len(e32)==6 and len(read('edits-032.csv'))==45,'032校记')
+    for k,x in e32.items():
+        require(x['基线SHA256']==checks[k]['原存本SHA256'] and x['归一SHA256']==checks[k]['归一SHA256'],k)
+        require(x['整理SHA256']==batch[k]['存本SHA256'],k)
+    require(set(by_id(read('project-032.csv')))==set(batch),'032制作核查')
+    require(len(read('witnesses-032.csv'))==32,'032来源')
+    require(sum(int(x['非空白字符'])for x in batch.values()if x['分类']=='A')==41013,'032开工字数')
+    require(Counter(x['分类']for x in batch.values())=={'A':8,'B':3},'032类目')
+    queue=by_id(read('queue-032.csv'))
+    require(len(queue)==210 and Counter(x['032批末'] for x in queue.values())=={'是':8,'待核':202},'032队列')
+    require(sum(x['指定快照待核']=='是' and x['032批末']=='待核' for x in queue.values())==190,'032指定版本')
+    require(all(queue[k]['032批末']==r['可开始制作'] and queue[k]['版本指纹']==r['存本SHA256'][:12] for k,r in batch.items() if k in queue),'032待核判定')
+    located=by_id(read('pending-032.csv'))
+    require(set(located)=={'2044','2067','2226','2300','2395','2804'} and {k for k,x in queue.items() if x['本批处理']=='核源定位'}==set(located),'032另核')
+    for k,x in located.items():
+        require(queue[k]['版本指纹']==x['既有存本SHA256'][:12] and queue[k]['032批末']=='待核',k)
+    refs={(r['编号'],r['版本']):r['SHA256']for r in read('witnesses-032.csv')}
+    require(len(refs)==32 and {k for k,v in refs}==set(batch),'032对照稿')
+    comp=read('parallel-032.csv')
+    require(len(comp)==32 and set(batch)<=set(queue),'032版本对照')
+    require(set(queue)=={x['编号']for x in read('queue-031.csv') if x['031批末']=='待核'}|{'2308-01','2308-02','2308-03','2308-04'},'032四支线')
+    links=read('positions-032.csv')
+    require(len(links)==13 and all(re.fullmatch('[0-9a-f]{64}',x['行段SHA256']) and '#L' in x['位置'] for x in links),'032定位')
+    pairs=read('boundaries-032.csv')
+    require(Counter(x['编号']for x in pairs)=={'2721':2,'2056':1,'2343':4,'2512':2},'032分段')
+    for x in pairs:
+        require((x['编号'],x['对照SHA256']) in {(i,d) for (i,_),d in refs.items()},x['编号'])
+    joins=read('joins-032.csv')
+    require([int(x['衔接归一字']) for x in joins]==[247,90,3,0] and sum(int(x['合计归一字'])for x in joins)==5415,'032跨楼')
+    require([x['选段SHA256']for x in joins]==[x['选段SHA256']for x in pairs if x['编号']=='2343'],'032选段')
+    for x in joins:
+        require(int(x['合计归一字'])==int(x['归一字'])+int(x['衔接归一字']),'032跨楼字数')
+        if x['衔接位置']:require(('2343',x['衔接SHA256']) in {(i,d) for (i,_),d in refs.items()},'032衔接')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))

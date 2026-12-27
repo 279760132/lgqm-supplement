@@ -140,3 +140,9 @@ N0045、N0047、N0052保留改写范围疑问。未查得可公开整篇转载�
 ## 031 · 分章备份和北朝旧帖
 
 [分章备份](https://github.com/shwdbd/lgqm_story/tree/2df8c88c37830ec5c9fea6211e8dfc9360cfc442)核对至《北洋风云第二部》第五节，未见后续。沿用已存北朝公开备份，未找到2728对应的22026号帖，不能用其他人的回帖补全信件。2653的外书同文依据来自历史校记，尚未独立复核。四条原型支线据[北朝汇编](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/17573.md#L588-L590)与旧页核对，未见公开库全文转载许可。
+
+## 032 · 旧页同源与原帖限制
+
+核对原书库历史分支，2557的旧页在hugo分支仍出自a4f7b338，不能用相同存本补字。按书名和遮字附近词组检索GitHub，未取得不同的正文。2395的[推荐帖](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/712662.md#L286)回链旧页，[投票行](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/753128.md#L416)仅列题名票数。北朝备份未收11424、39137、39953三个路径，分别对应2092、2677、2927。沿用已记录的原站访问限制。
+
+本轮核对北朝、资料库、分章库和公众号备份的远端HEAD，与现有d8efbfb、d739be8、2df8c88、9b48763相符。2226[作者同意转发北朝](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/721989.md#L12)，未推定为公开库全文转载授权。2081作者自称开源同人，现有说明未具体列明全文转载条件。
