@@ -40,12 +40,13 @@ def main():
     require(len(original)==506 and original=={k for k,x in catalog.items() if x['基线']=='十四辑线索'}, '原线索')
     require(len(pending)==len(set(pending)) and set(pending)=={k for k,x in catalog.items() if x['云端存档']=='仅线索'}, '待取表')
     require(sum(x['基线']=='十四辑待核' for x in catalog.values())==89, '待核组')
+    editions=by_id(read('editions-003.csv'))
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
             require(not row['非空白字符'] and not row['存本SHA256'], k)
         elif k in checks:
-            require(row['非空白字符']==checks[k]['非空白字符'], k)
+            require(row['非空白字符']==(editions[k]['整理字符'] if k in editions else checks[k]['非空白字符']), k)
             if row['存本SHA256']!=checks[k]['原存本SHA256']:
                 require(row['存本SHA256'] in (base/'notes.md').read_text(), k)
         if row['分类']=='A':
@@ -67,6 +68,25 @@ def main():
         seq=[r for r in review if r['编号']==k]
         require([int(r['章序'])for r in seq]==list(range(1,n+1)),k)
         require(sum(int(r['非空白字符'])for r in seq)==int(checks[k]['非空白字符']),k)
+    groups={'2178':set(range(1,97))-{85},'2796':set(range(1,48))-{29},
+            'W0120':set(range(1,8)),'S0294':{1,2,3}}
+    parts=read('chapters-003.csv')
+    require(set(groups)==set(editions)==set(by_id(read('sources-003.csv'))),'003来源')
+    require(len(parts)==151 and all(re.fullmatch('[0-9a-f]{64}',x['SHA256']) for x in parts),'003分件')
+    for k,nums in groups.items():
+        ed=editions[k]
+        seq=[x for x in parts if x['编号']==k]
+        require([int(x['原序位']) for x in seq]==sorted(nums),k)
+        require(len(seq)==int(ed['分件数']),k)
+        require(sum(int(x['非空白字符']) for x in seq)==int(ed['整理字符']),k)
+        require(ed['基线SHA256']==checks[k]['原存本SHA256'] and ed['基线字符']==checks[k]['非空白字符'],k)
+        require(ed['整理SHA256']==catalog[k]['存本SHA256'],k)
+    tie=by_id(read('tieba-003.csv'))
+    more=by_id(read('evidence-003.csv'))
+    require(len(tie)==30 and len(more)==24 and len(set(tie)|set(more))==50,'003线索')
+    require(set(tie)|set(more)<=original,'原线索编号')
+    for k,r in tie.items():
+        require(r['原帖']==catalog[k]['来源'] and r['作品']==catalog[k]['作品'],k)
     print(len(catalog), Counter(x['分类'] for x in catalog.values()), '未取',len(pending))
 
 if __name__=='__main__':
