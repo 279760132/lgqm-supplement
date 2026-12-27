@@ -194,3 +194,7 @@
 ## 2026-12-26 收尾校订
 
 [核齐三篇](sources/forum-collection-final.md)，[校读目录](sources/reading-collection-final.csv)收 415 份。《英国内战记》《宿务港的余波》仅确认已发章节及结尾，文字待核。保留[514 条待取与核版线索](sources/remaining-leads.md)。
+
+## 2026-12-27 官坛第十四辑
+
+[逐篇核对《临高杂记》](sources/forum-collection-14.md)，沿用两篇，另选九篇，加上《愚人节》《宝石山游记》共新增 11 篇。保留前版 415 份正文校验值。[线索表](sources/remaining-leads-14.md)更新为 506 条。

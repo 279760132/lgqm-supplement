@@ -1,5 +1,7 @@
 # 临高启明 · 同人补遗书库
 
+[第十四辑 · 邓子睿短篇](sources/forum-collection-14.md)　·　[426 份校读目录](sources/reading-collection-14.csv)　·　[506 条待取线索](sources/remaining-leads-14.md)
+
 [收尾校订](sources/forum-collection-final.md)　·　[415 份校读目录](sources/reading-collection-final.csv)　·　[514 条待取线索](sources/remaining-leads.md)
 
 [官坛第十三辑 · 24 份](sources/forum-collection-13.md)　·　[412 部（篇）校读目录](sources/reading-collection-13.csv)　·　[版本及缺篇线索](sources/collection-13-links.csv)　·　[514 项待取与核版](sources/collection-13-leads.md)
