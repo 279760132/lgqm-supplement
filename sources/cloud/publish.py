@@ -1,0 +1,126 @@
+"""从公开校核记录生成达标书目。只读取公开字段，默认检查，--write 更新。"""
+import argparse
+import csv
+import re
+from collections import defaultdict
+from pathlib import Path
+from html import escape
+
+root = Path(__file__).resolve().parent
+dest = root / 'ready'
+
+
+def load(name):
+    with (root / name).open(encoding='utf-8-sig', newline='') as f:
+        return list(csv.DictReader(f))
+
+
+def clean(value):
+    return escape(value, quote=False).replace('|', '&#124;').replace('[', '&#91;').replace(']', '&#93;')
+
+
+def check(ok, message):
+    if not ok:
+        raise ValueError(message)
+
+
+def group(name):
+    groups = defaultdict(list)
+    for row in load(name):
+        groups[row['编号']].append(row)
+    return groups
+
+
+def section(k, entry, book, tag, parts, extras):
+    digest = entry['存本SHA256']
+    count = int(entry['非空白字符'])
+    check(parts and sum(int(x['非空白字符']) for x in parts) == count, k)
+    check(book['可开始制作'] == '是' and digest.startswith(book['版本指纹']), k)
+    note = entry['复核说明']
+    suffix = book['底稿依据'].rstrip('。')
+    if suffix and note.rstrip('。').endswith(suffix):
+        note = re.sub(r'\s*\d{3}复核。$', '', note.rstrip('。')[:-len(suffix)]).strip()
+    lines = [f'## {k}', '', f"**{clean(entry['作品'])}**　{clean(entry['署名'])}", '',
+             f"[作品来源]({entry['来源']}) · [第{tag}批](../review-{tag}.md) · [版本对照](../versions.csv) · [返回书目](README.md)", '',
+             f"选本范围　{clean(entry['选用范围'])}　{count:,} 字　核稿日 {book['底稿核查日']}", '',
+             f"核准依据　{clean(book['底稿依据'])}", '',
+             *([f"校记　{clean(note)}", ''] if note and note != "原帖见 sources-019.csv。" else []),
+             f"选本 SHA-256　`{digest}`", '']
+    if tag == '019' and k in group('sources-019.csv'):
+        source, = group('sources-019.csv')[k]
+        lines.extend([f"[原帖入口]({source['原始入口']}) · [存档定位](../sources-019.csv)", ''])
+    if k == 'S0006':
+        lines.extend(['[作者声明](https://lgqmonline.top/plugin.php?id=novel:chapter&cid=1180)提到可按设定续写或改写，并明确原作终篇。整篇转载范围待核。', ''])
+    if k == 'S0484':
+        bonus, = group('bonus-018.csv')[k]
+        lines.extend([f"含番外合读本 {int(bonus['非空白字符']):,} 字　SHA-256　`{bonus['合读SHA256']}`", ''])
+    for label, seq in [('正文分件', parts), ('附录', extras)]:
+        if not seq:
+            continue
+        lines += [f'**{label}**', '', '| 顺序 | 名称与来源 | 字数 | SHA-256 |', '|---:|---|---:|---|']
+        start = 1
+        for i, x in enumerate(seq, 1):
+            check(int(x['顺序']) == i and re.fullmatch('[a-f0-9]{64}', x['SHA256']), k)
+            if label == '正文分件':
+                check(int(x['起行']) == start <= int(x['止行']), k)
+                start = int(x['止行']) + 1
+            name = clean(x['分件名'] or label)
+            check(x['来源'].startswith('https://'), k)
+            lines.append(f"| {i} | [{name}](<{x['来源']}>) | {int(x['非空白字符']):,} | `{x['SHA256']}` |")
+        lines.append('')
+    return lines
+
+
+def render():
+    records = load('ready.csv')
+    production = {x['编号']: x for x in load('../../production/list.csv')}
+    chapters = {}
+    for path in sorted(root.glob('chapters-[0-9][0-9][0-9].csv')):
+        tag = path.stem[-3:]
+        if tag < '013':
+            continue
+        prefix = 'ready-' if tag == '013' else ''
+        primary = 'ready-parts-013.csv' if prefix else path.name
+        joins = group(prefix + 'annex-' + tag + '.csv')
+        for k, subs in group(primary).items():
+            chapters[k] = tag, subs, joins[k]
+    by_batch = defaultdict(list)
+    total = sum(int(r['非空白字符']) for r in records)
+    n = m = 0
+    links = []
+    for x in sorted(records, key=lambda r: r['编号']):
+        k = x['编号']
+        tag, parts, extras = chapters[k]
+        by_batch[tag].extend(section(k, x, production[k], tag, parts, extras))
+        n += len(parts)
+        m += len(extras)
+        links.append(f"| [{k}]({tag}.md#{k.lower()}) | {clean(x['作品'])} | {clean(x['署名'])} | {len(parts)} | {len(extras)} | {int(x['非空白字符']):,} |")
+    intro = ['# 达标作品完整书目', '',
+             f'{len(records)} 项 · {n:,} 个正文分件 · {m:,} 件附录 · 选本共 {total:,} 个非空白字符', '',
+             '按原编号打开条目，可查选本、署名、校记、分章、附录、来源和完整 SHA-256。分件按校读目录计，可能是跨楼的一部分或合并的几章。附录不计入选本总字数。', '',
+             '公开库维护全部达标书目。[下载书目](../ready.csv) · [校订说明](../notes.md) · [制作状态](../../../production/list.csv)', '',
+             '本页只列底稿达标作品。排期请按制作总表过滤已制和待核范围。公开全文须有相应转载依据，目前仅发布书目与校核信息。存档栏说明正文所在位置。', '',
+             '| 编号 | 作品 | 署名 | 分件 | 附录 | 字数 |', '|---|---|---|---:|---:|---:|']
+    pages = {'README.md': intro + links}
+    for tag, lines in by_batch.items():
+        pages[tag + '.md'] = [f'# 达标作品目录 · {tag}', '', '[总书目](README.md) · [制作总表](../../../production/list.csv)', ''] + lines
+    return {name: ('\n'.join(lines).rstrip() + '\n').encode() for name, lines in pages.items()}
+
+
+def main(write=False):
+    pages = render()
+    if write:
+        dest.mkdir(exist_ok=True)
+    for name, data in pages.items():
+        target = dest / name
+        if write:
+            target.write_bytes(data)
+        check(target.read_bytes() == data, str(target))
+    check({p.name for p in dest.glob('*.md')} == set(pages), '检查旧书目页')
+    print(pages['README.md'].decode().splitlines()[2])
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--write', action='store_true')
+    main(parser.parse_args().write)
