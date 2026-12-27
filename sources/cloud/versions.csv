@@ -1,13 +1,13 @@
 ﻿编号,作品,处理,依据,出处
-2688,穿越国的光学工业,异文留档,第 83、427 行涉及抛光和装配细节，差异分散，主要情节与正篇相近。保存技术异文，暂不独立排期。,历史制作筛选表
-2887,魏斯·兰度的临高之行,异文留档,第 165 至 169 行的答话和第 179 行的船上情节有异文。多处与九节正篇相同，留作版本对照。,历史制作筛选表
-2299,大明军武宅的一天,异文留档,区别主要在第 3 至 5 行的入学背景，后文与三个正篇章节高度重合。保留开头差异。,历史制作筛选表
-2097,临高古典文艺团体的肇始,异文留档,与《艺术的开头》《百仞城夜话》高度重合。电话代号和谈话措辞不单列成新篇。,历史制作筛选表
-2836,铜人阵之茶馆一幕,异文留档,与《叹早茶》《阅兵》高度重合，较长差异在第 3 行和第 41 行。按茶馆异文留存。,历史制作筛选表
-2142,云升观的课、张道士的书,异文留档,与《沂州的正月》《说法会》大段对应，未连续命中的最长一段只有 17 个归一字符。保留异文。,历史制作筛选表
-2075,且尽杯中酒,异文留档,仅九行，张纯阳与庆云观两处正篇已覆盖主要情节。保留结尾措辞，避免与卷 2092 重排。,历史制作筛选表
-2622,琼山五君子墓碑记,异文留档,碑记和信件已与《宗教人士》大段相合。未命中的片段很短，保留书信格式及附录回帖。,历史制作筛选表
-2777,虽然估计牛大后面都想好了，但耐不住还是给活尸续个下文,与正篇重合，单列留档,扣除开帖语，主文归一后 884 字与第七卷《供词》开头连续相同，暂不另排。,历史制作筛选表
+2688,穿越国的光学工业,全篇候选，正篇仅作版本对照,第 83、427 行涉及抛光和装配细节，差异分散，主要情节与正篇相近。篇内题为《穿越国光学工业的建立》。卷首说明另存。2121仅见15字交集。,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%A9%BF%E8%B6%8A%E5%9B%BD%E7%9A%84%E5%85%89%E5%AD%A6%E5%B7%A5%E4%B8%9A.txt
+2887,魏斯·兰度的临高之行,全篇候选，正篇仅作版本对照,第 165 至 169 行的答话和第 179 行的船上情节有异文。兰度的1031第52、53集为另一作的章外补遗。与2124有三处短同文。双引号净多四个开引，待校。,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%AD%8F%E6%96%AF%C2%B7%E5%85%B0%E5%BA%A6%E7%9A%84%E4%B8%B4%E9%AB%98%E4%B9%8B%E8%A1%8C.txt
+2299,大明军武宅的一天,全篇候选，正篇仅作版本对照,区别主要在第 3 至 5 行的入学背景，后文与三个正篇章节高度重合。与1001第141件有30字相同。保留入学背景与结尾。,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%A4%A7%E6%98%8E%E5%86%9B%E6%AD%A6%E5%AE%85%E7%9A%84%E4%B8%80%E5%A4%A9.txt
+2097,临高古典文艺团体的肇始,全篇候选，正篇仅作版本对照,与《艺术的开头》《百仞城夜话》高度重合。另存创作缘起。双引号净多三个闭引，另核电话代号。,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%B4%E9%AB%98%E5%8F%A4%E5%85%B8%E6%96%87%E8%89%BA%E5%9B%A2%E4%BD%93%E7%9A%84%E8%82%87%E5%A7%8B.txt
+2836,铜人阵之茶馆一幕,全篇候选，正篇仅作版本对照,与《叹早茶》《阅兵》高度重合，较长差异在第 3 行和第 41 行。同作者另有《九山王计划》制作记录。保留方言与括注。,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%93%9C%E4%BA%BA%E9%98%B5%E4%B9%8B%E8%8C%B6%E9%A6%86%E4%B8%80%E5%B9%95.txt
+2142,云升观的课、张道士的书,全篇候选，正篇仅作版本对照,与《沂州的正月》《说法会》大段对应，未连续命中的最长一段只有 17 个归一字符。2016第18集为崔汉唐的《会师云升观》，非本篇制成证据。,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%BA%91%E5%8D%87%E8%A7%82%E7%9A%84%E8%AF%BE%E3%80%81%E5%BC%A0%E9%81%93%E5%A3%AB%E7%9A%84%E4%B9%A6.txt
+2075,且尽杯中酒,全篇候选，正篇仅作版本对照,仅九行，张纯阳与庆云观两处正篇已覆盖主要情节。归一全篇559字见同署汇编2092，采用单篇，汇编同文副本不另计。,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%94%E5%B0%BD%E6%9D%AF%E4%B8%AD%E9%85%92.txt
+2622,琼山五君子墓碑记,全篇候选，正篇仅作版本对照,碑记和信件已与《宗教人士》大段相合。保留碑记、书信及私信格式。戴鄂回帖作为附录单存。,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%90%BC%E5%B1%B1%E4%BA%94%E5%90%9B%E5%AD%90%E5%A2%93%E7%A2%91%E8%AE%B0.txt
+2777,虽然估计牛大后面都想好了，但耐不住还是给活尸续个下文,全篇候选，正篇仅作版本对照,故事随答语收束。另存18字开帖语。归一正文884字全部与第七卷221节重合，随同人版完整保留。,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%99%BD%E7%84%B6%E4%BC%B0%E8%AE%A1%E7%89%9B%E5%A4%A7%E5%90%8E%E9%9D%A2%E9%83%BD%E6%83%B3%E5%A5%BD%E4%BA%86%EF%BC%8C%E4%BD%86%E8%80%90%E4%B8%8D%E4%BD%8F%E8%BF%98%E6%98%AF%E7%BB%99%E6%B4%BB%E5%B0%B8%E7%BB%AD%E4%B8%AA%E4%B8%8B%E6%96%87.txt
 2038,“三公”实录,平行版本,五篇分件已核。前四篇与 2814 制作计划多个章节重合，末篇《影响（下）》可单独核对。身份代号按匿名处理，已有同题素材的场合不重复排期。,历史制作筛选表
 2602,炮击旅顺,平行版本,五节正文均与作者原帖逐节归一相合。作者原意是插入旅顺同人。五节均有交叠，保留为独立版本，不再接入主读本。,历史制作筛选表
 2560,满人笔记中的髡铜贸易,平行版本,前 23 行与布特稿重合 828/834，末两段有 128 个归一字符未见连续 15 字相同。保留兰度原篇，末两段另供比对。,历史制作筛选表
@@ -62,16 +62,16 @@ S0715,常师德对其指控的答辩,重核存本,第9行署名。按完整申�
 S0734,毕业舞会,重核存本,从舞会筹办到萧子山对成长的感慨。作者第138行说明结尾设想。行52舞曲场景，另核官坛同题。第114行是Wiki收录请求。,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/708396.md#L12-L60
 S0742,舌尖上的澳宋·L记罗森,重核存本,独立番外，大学回忆到返校。行12编辑提示另存，第3行末连用三个同字，原帖如此，未擅删。,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/767625.md#L14-L16
 S0744,临高「儒」战始末,重核存本,论战起因至平息与影响。第34至52行实际列十题，内文称十一，保留冲突。保留题名，网址随原稿，作者说明另存。,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/769358.md#L12-L66
-S0752,黄二爷的噩梦,重核存本,作者题标短篇，31段至商议后启程。第七卷64、65节共用部分不排重制，另核末段。行12仅为作者对原书作者的说明。,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/631558.md#L14-L74
+S0752,黄二爷的噩梦,重核存本,作者题标短篇，31段至商议后启程。第七卷64、65节共用部分随同人全文保留，另核末段。行12仅为作者对原书作者的说明。,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/631558.md#L14-L74
 S0757,首席记者丁丁探访劳改营,重核存本,拟报道从探访至末段揭示案由。只取作者主楼，另核连续人物对话的断句。,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/724007.md#L12-L36
 S0758,广州的新年,重核存本,春节筹备至元宵。11个注号与11条附注对应。44处转义标记去除，诗文出处随注另核。第110至120行仅见特定公众号转载同意。,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/793967.md#L12
 S0764,《临高时报》老记者记录1648年元老院凯旋开封,重核存本,以拟报道形式记述凯旋仪式至结束。唱国歌仅为情节提示。第9至13行跨段引语成对。行84读者引用另排除。,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/712811.md#L14-L32
 S0765,王七索的最后时刻,重核存本,末段写至行刑。对读同一作者6月8日跟帖和6月24日单发，仅早本末尾多两个点。选后本，保留原标点。与卷2613分列。,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/598416.md#L12
-2497,机械式计算机的诞生,排除正篇同文，保留差异,作者旧页2192行说明主要部分转正。下篇《同学会》校读稿1227至1353行有长异文，保留完整场景，避免另录原卷后再录同学会。,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%9C%BA%E6%A2%B0%E5%BC%8F%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%9A%84%E8%AF%9E%E7%94%9F.txt#L29
-2228,卓一凡与练霓裳,排除正篇同文，保留差异,旧页标待转正，实核与第六卷364、365、397节相交。重点核开篇与会面，保留独立话别结局。,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%8D%93%E4%B8%80%E5%87%A1%E4%B8%8E%E7%BB%83%E9%9C%93%E8%A3%B3.txt#L15
-2079,东方恪的意外发现,排除正篇同文，保留差异,旧页第22行标已转正。第551至569行有连续1168字未命中，行动段另核，保留原专案收尾。,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%9C%E6%96%B9%E6%81%AA%E7%9A%84%E6%84%8F%E5%A4%96%E5%8F%91%E7%8E%B0.txt#L22
-2157,伏波军刺杀英雄李刚生,排除正篇同文，保留差异,旧页第28至29行标已转正，所记第七卷在现行库对应第八卷，实核105至111节。人物简介和结尾另核。,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%BC%8F%E6%B3%A2%E5%86%9B%E5%88%BA%E6%9D%80%E8%8B%B1%E9%9B%84%E6%9D%8E%E5%88%9A%E7%94%9F.txt#L26
-S0752,黄二爷的噩梦,排除正篇同文，保留差异,第七卷64、65节有同文，跟帖不得并入。重点复核第57至61行启程段。,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/631558.md#L14-L74
+2497,机械式计算机的诞生,全篇候选，正篇仅作版本对照,作者旧页2192行说明主要部分转正。下篇《同学会》校读稿1227至1353行有长异文，保留完整场景，同人版含《同学会》全节。,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%9C%BA%E6%A2%B0%E5%BC%8F%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%9A%84%E8%AF%9E%E7%94%9F.txt#L29
+2228,卓一凡与练霓裳,全篇候选，正篇仅作版本对照,旧页标待转正，实核与第六卷364、365、397节相交。重点核开篇与会面，保留独立话别结局。,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%8D%93%E4%B8%80%E5%87%A1%E4%B8%8E%E7%BB%83%E9%9C%93%E8%A3%B3.txt#L15
+2079,东方恪的意外发现,全篇候选，正篇仅作版本对照,旧页第22行标已转正。第551至569行有连续1168字未命中，行动段另核，保留原专案收尾。,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%9C%E6%96%B9%E6%81%AA%E7%9A%84%E6%84%8F%E5%A4%96%E5%8F%91%E7%8E%B0.txt#L22
+2157,伏波军刺杀英雄李刚生,全篇候选，正篇仅作版本对照,旧页第28至29行标已转正，所记第七卷在现行库对应第八卷，实核105至111节。人物简介和结尾另核。,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%BC%8F%E6%B3%A2%E5%86%9B%E5%88%BA%E6%9D%80%E8%8B%B1%E9%9B%84%E6%9D%8E%E5%88%9A%E7%94%9F.txt#L26
+S0752,黄二爷的噩梦,全篇候选，正篇仅作版本对照,第七卷64、65节有同文，跟帖不得并入。重点复核第57至61行启程段。,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/631558.md#L14-L74
 S0765,王七索的最后时刻,同一作者先发跟帖,同文归一778字，旧末多两点。单发稿为选本。,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/595633.md#L122-L124
 S0715,常师德对其指控的答辩,另本有缺文,短本保留校记，勿与长本叠加。,https://github.com/lpi/illuminelingao2/blob/8fefab13e37d8d71dcb0ee9e3fb4ee2b615937a0/chapters/00-extras-fanworks/001-%E7%AC%AC1%E7%AB%A0-%E5%B8%B8%E5%B8%88%E5%BE%B7%E5%AF%B9%E5%85%B6%E6%8C%87%E6%8E%A7%E7%9A%84%E7%AD%94%E8%BE%A9.md
 S0758,广州的新年,许可范围,作者同意特定公众号转载，不外推至音频。,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/793967.md#L108-L120
@@ -112,3 +112,10 @@ S0100,禅让大典,上下两部分八件，含引唱略记,首楼纪年另存。
 S0747,大航海俱乐部,三段存稿，含冰淇淋和计划书,核19次作者发帖。正文至北朝787287第590行，2019-02-09。章程和更新说明分存。其后同帖《明哲保身》为另一作者的2785番外四。 见009。,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/787287.md#L16-L20
 2785,西加勒比公司,第一至十八章及四篇番外,旧Wiki目录22项至《海陆鲜烩》，旧页标未完结。第107行依北朝759985第218行补闭引号。番外四与787287楼内稿相合，比759985多20字答话。保留人名异写，25处图位另核。 见009。,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%A5%BF%E5%8A%A0%E5%8B%92%E6%AF%94%E5%85%AC%E5%8F%B8.txt#L71-L2962
 2785,西加勒比公司,明哲保身版本定位,第8434行合并四段，继以第8438行。独立帖第922行有20字答话，旧页2088和历史合稿1977一致。,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/759985.md#L8430-L8442
+S0355,小额货币硬币化,全篇候选,原题标超短篇，首楼完整一则。作者在第 37 楼称转正，仅记版本关系，原限制撤销。另查到《逍遥墟风云（二）》公开检索片段与本稿有连续 119 个归一字符相同。第39、41行同一人物连续发言，保留跨段引号。独立收束属编辑判断。,https://lgqmonline.top/thread-13245-1-1.html#pid532489092
+S0050,丙子大战,32章及彩蛋,第322楼彩蛋保留。,https://lgqmonline.top/thread-7319-1-1.html#pid532333018
+S0011,岗上之云,日记、六章及最终章,第99至101行跨段闭引号归位。,https://lgqmonline.top/thread-21629-1-1.html#pid532642077
+S0003,怒海争锋,原帖53章，另存十件番外,第16章跨两楼，核齐原帖。第2、14章引语边界及四处双星待核。,https://lgqmonline.top/thread-22310-1-1.html#pid532657905
+S0405,长宁国的诞生,42节及第十六节续件,本批按连续15字起算，与2899相交21件。引唱略记待处理。,https://lgqmonline.top/thread-7749-1-1.html#pid532346958
+S0425,黑池舞会,九件完篇,保留两件第七节和作者插语。,https://lgqmonline.top/thread-10558-1-1.html#pid532427574
+S0428,建文疑踪,首楼衍生篇存档,不插入S0405主线。,https://lgqmonline.top/thread-11518-1-1.html#pid532448862
