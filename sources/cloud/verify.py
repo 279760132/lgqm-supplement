@@ -53,6 +53,9 @@ def main():
         if k in editions:
             require(k=='S0783' and r['基线SHA256']==editions[k]['整理SHA256'],k)
         editions[k]=r
+    for k,r in by_id(read('editions-025.csv')).items():
+        require(k not in editions,k)
+        editions[k]=r
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -1065,6 +1068,60 @@ def main():
     require({(x['篇序'],x['全卷命中并集'])for x in episodes}==set(zip('12345',['1135','1025','1017','1190','0'])),'2038选篇')
     require(len(read('segments-024.csv'))==36 and len(read('variants-024.csv'))==7,'024笑话异文')
     require([x['分件名'] for x in parts24 if x['编号']=='S0783']==[x['原题']for x in columns],'024专栏顺序')
+    batch=by_id(read('review-025.csv'))
+    parts25=read('chapters-025.csv')
+    aux25=read('annex-025.csv')
+    require((len(batch),len(parts25),len(aux25))==(36,163,39),'025篇目')
+    require(sum(r['分类']=='A' for r in batch.values())==26,'025开工')
+    for k,x in batch.items():
+        sub=[q for q in parts25 if q['编号']==k]
+        more=[q for q in aux25 if q['编号']==k]
+        require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
+        require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
+        require(x['存本SHA256']==catalog[k]['存本SHA256'] and x['署名']==catalog[k]['署名'],k)
+        start=1
+        for group in (sub,more):
+            for i,q in enumerate(group,1):
+                require(int(q['顺序'])==i and re.fullmatch('[a-f0-9]{64}',q['SHA256']) and q['来源'].startswith('https://'),k)
+                if group is sub:
+                    require(int(q['起行'])==start<=int(q['止行']),k)
+                    start=int(q['止行'])+1
+    e25=by_id(read('editions-025.csv'))
+    require(len(e25)==26 and len(read('edits-025.csv'))==100,'025校记')
+    for k,x in e25.items():
+        require(x['基线SHA256']==checks[k]['原存本SHA256'] and x['归一SHA256']==checks[k]['归一SHA256'],k)
+        require(x['整理SHA256']==batch[k]['存本SHA256'],k)
+    require(set(by_id(read('project-025.csv')))==set(batch),'025制作核查')
+    require(len(read('witnesses-025.csv'))==120,'025来源')
+    require(sum(int(x['非空白字符'])for x in batch.values()if x['分类']=='A')==145156,'025开工字数')
+
+
+
+
+    require(Counter(x['分类']for x in batch.values())=={'A':26,'B':5,'D':1,'H':4},'025类目')
+    queue=by_id(read('queue-025.csv'))
+    require(len(queue)==364 and Counter(x['025批末'] for x in queue.values())=={'是':21,'否':5,'待核':338},'025队列')
+    require(sum(x['指定快照待核']=='是' and x['025批末']=='待核' for x in queue.values())==331,'025指定版本')
+    require(set(queue)=={x['编号'] for x in read('queue-024.csv') if x['024批末']=='待核'},'025承接')
+    require(all(queue[k]['025批末']==r['可开始制作'] for k,r in batch.items() if k in queue),'025待核判定')
+    require(set(batch)-set(queue)=={'2390-01','S0786','S0787','S0788','S0789','S0790'},'025新号')
+    for tag in ('023','024','025'):
+        require({x['编号'] for x in read('witnesses-'+tag+'.csv')}<=set(by_id(read('review-'+tag+'.csv'))),tag+'对照稿归属')
+    require([x['编号']for x in read('witnesses-024.csv')if x['版本']=='北朝793178-104']==['N0023'],'024借用声明归属')
+    require(len([x for x in parts25 if x['编号']=='2136'])==37,'025鬼故事')
+    index=by_id(read('press-025.csv'))
+    require(len(index)==6 and len(set(x['旧帖号'] for x in index.values()))==6,'025新闻块')
+    for k,r in index.items():
+        require(r['存本SHA256']==batch[k]['存本SHA256'] and r['固定来源']==batch[k]['来源'],k)
+    letters=read('letters-025.csv')
+    original_letters=[x for x in read('../collection-3-parts.csv') if x['编号']=='S0718' and x['分区']=='正文']
+    require(len(letters)==6 and len([x for x in parts25 if x['编号']=='S0718'])==20,'025书信')
+    for i,(x,y) in enumerate(zip(letters,original_letters,strict=True),1):
+        require(x['发文号']==y['章节或发文号'] and x['基线SHA256']==y['分件 SHA-256'] and x['处理']==('核准' if i<=3 else '单存待核'),'025书信原件')
+    lvs=read('lvs-025.csv')
+    require(len(lvs)==10 and sum(int(x['归一命中']) for x in lvs)==4618 and sum({x['源节']:int(x['源节命中并集']) for x in lvs}.values())==4600,'旅顺插篇')
+    cites=read('cited-025.csv')
+    require([(x['选本行'],x['项目卷'],x['分集'],x['连续归一字'])for x in cites]==[('279','2148','17','23'),('281','2148','17','15'),('487','2151','27','83')],'025书信注释')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
