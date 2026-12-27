@@ -1,0 +1,63 @@
+"""Validate the public metadata and the unchanged 14th collection, without manuscripts."""
+import csv
+import hashlib
+import re
+from collections import Counter
+from pathlib import Path
+
+base = Path(__file__).resolve().parent
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+def read(name):
+    with (base/name).open(encoding='utf-8-sig', newline='') as f:
+        rows = list(csv.DictReader(f))
+    require(all(None not in x and None not in x.values() for x in rows), name)
+    return rows
+
+def by_id(rows):
+    data = {r['编号']: r for r in rows}
+    require(len(data) == len(rows), '重复编号')
+    return data
+
+def main():
+    for line in (base/'SHA256SUMS').read_text().splitlines():
+        value, name = line.split('  ', 1)
+        require(Path(name).name == name, name)
+        require(hashlib.sha256((base/name).read_bytes()).hexdigest() == value, name)
+    catalog = by_id(read('catalog.csv'))
+    checks = by_id(read('checks.csv'))
+    legacy = by_id(read('../reading-collection-14.csv'))
+    require(len(legacy) == 426, '十四辑校读数')
+    require(sum(int(x['非空白字符']) for k,x in checks.items() if k in legacy)==4174977, '校读字符')
+    for k, row in legacy.items():
+        require(row['校读正文 SHA-256']==checks[k]['原存本SHA256'], k)
+        require(row['作品']==catalog[k]['作品'], k)
+    original = set(re.findall(r'^\| (S\d{4}) \|', (base.parent/'remaining-leads-14.md').read_text(), re.M))
+    pending = re.findall(r'^\| (S\d{4}) \|', (base/'leads.md').read_text(), re.M)
+    require(len(original)==506 and original=={k for k,x in catalog.items() if x['基线']=='十四辑线索'}, '原线索')
+    require(len(pending)==len(set(pending)) and set(pending)=={k for k,x in catalog.items() if x['云端存档']=='仅线索'}, '待取表')
+    require(sum(x['基线']=='十四辑待核' for x in catalog.values())==89, '待核组')
+    for k,row in catalog.items():
+        require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
+        if row['云端存档']=='仅线索':
+            require(not row['非空白字符'] and not row['存本SHA256'], k)
+        elif k in checks:
+            require(row['非空白字符']==checks[k]['非空白字符'], k)
+            if row['存本SHA256']!=checks[k]['原存本SHA256']:
+                require(row['存本SHA256'] in (base/'notes.md').read_text(), k)
+        if row['分类']=='A':
+            require('待核' not in row['制作核查'] and row['存本SHA256'] and k in checks, k)
+    for ch,name in zip('ABCD',['ready','proof','missing','serials']):
+        require(read(name+'.csv')==[x for x in catalog.values() if x['分类']==ch], name)
+    parts=read('chapters.csv')
+    for k,n in [('2381',20), ('2298',7), ('S0631',3), ('S0074',1), ('S0143',2), ('S0081',1)]:
+        seq=[x for x in parts if x['编号']==k]
+        require([int(x['次序']) for x in seq]==list(range(1,n+1)), k)
+        require(sum(int(x['非空白字符']) for x in seq)==(9905 if k=='S0631' else int(catalog[k]['非空白字符'])), k)
+    print(len(catalog), Counter(x['分类'] for x in catalog.values()), '未取',len(pending))
+
+if __name__=='__main__':
+    main()
