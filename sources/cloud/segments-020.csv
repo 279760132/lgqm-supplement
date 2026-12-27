@@ -1,0 +1,13 @@
+﻿编号,基线起行,基线止行,归一字符,归一SHA256,比较,来源
+2560,1,27,962,b2196fc49ad029ef2d1bfdbe2ba0b7a25387208cbdd3582bd69d623e01d04bd5,去编辑头后相同,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/535090.md#L12
+2330,793,853,1859,616dcb86a1b2e16d3775d95c91b421b6517bd9504db38244f11196492c73c87c,归一相同,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/768982.md#L1638-L1698
+2330,639,639,94,bd988e384851670208ee17743eff9a664c5f018067bde11a53fc8ac27ca48a1d,单行包含,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/768982.md#L1470
+2716,369,369,306,8c1d511e6e579b72db77a215008aca9fac4cbdee6f56e34c0f64e8ff1a3388dd,归一相同,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/598292.md#L274
+2716,383,383,276,710cc24db4d349a56aa3bedb0aee507450228209def02a63aead2413d113a1cd,归一相同,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/598292.md#L286
+2384,373,373,142,41854a4afba461fe72402bd509c67ffd1f8bb94ee88f84bd43f45f40b8684a73,单行包含,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/771243.md#L670
+2506,489,555,2923,9a1fc91336209cc4da451f1380848333381c614952e83c63c45d4403207b6e21,归一相同,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/127881.md#L4034-L4100
+2506,557,605,2053,a97f52548cf5e6c84c8264e63f2985a6af642a1ab90b9e86845c59af24f5bb57,归一相同,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/127881.md#L4304-L4352
+2247,269,269,58,524c0e1301a26b4cca0a803eb8500f101e1f69771c09aef48e21fd73d873bc00,单行包含,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/39277.md#L2398
+2843,145,145,114,aac6ae386661150b9f8d5f65504bc53c8b222ec148619cb9686c76700d723e36,归一相同,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/223646.md#L1398
+S0778,1,5,135,692a2497f0fe1f9f5ab2c2f2ea1d3043335a67515fce4026dc3fcd5203fb9f26,归一相同,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/540881.md#L176-L178
+S0778,7,13,323,479ef22233eb1d91b333b06ad10a68289ef1e7e3e07933bc7982f3f7cea6f3e2,归一相同,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/540881.md#L16-L22
