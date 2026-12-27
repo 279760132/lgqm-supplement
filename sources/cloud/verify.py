@@ -36,11 +36,11 @@ def main():
         require(row['校读正文 SHA-256']==checks[k]['原存本SHA256'], k)
         require(row['作品']==catalog[k]['作品'], k)
     original = set(re.findall(r'^\| (S\d{4}) \|', (base.parent/'remaining-leads-14.md').read_text(), re.M))
-    pending = re.findall(r'^\| (S\d{4}) \|', (base/'leads.md').read_text(), re.M)
+    pending = re.findall(r'^\| (S\d{4}|N\d{4}-\d{2}) \|', (base/'leads.md').read_text(), re.M)
     require(len(original)==506 and original=={k for k,x in catalog.items() if x['基线']=='十四辑线索'}, '原线索')
     require(len(pending)==len(set(pending)) and set(pending)=={k for k,x in catalog.items() if x['云端存档']=='仅线索'}, '待取表')
     require(sum(x['基线']=='十四辑待核' for x in catalog.values())==89, '待核组')
-    editions=by_id(read('editions-003.csv'))
+    editions=by_id(read('editions-003.csv')+read('editions-005.csv'))
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -71,7 +71,7 @@ def main():
     groups={'2178':set(range(1,97))-{85},'2796':set(range(1,48))-{29},
             'W0120':set(range(1,8)),'S0294':{1,2,3}}
     parts=read('chapters-003.csv')
-    require(set(groups)==set(editions)==set(by_id(read('sources-003.csv'))),'003来源')
+    require(set(groups)==set(by_id(read('editions-003.csv')))==set(by_id(read('sources-003.csv'))),'003来源')
     require(len(parts)==151 and all(re.fullmatch('[0-9a-f]{64}',x['SHA256']) for x in parts),'003分件')
     for k,nums in groups.items():
         ed=editions[k]
@@ -117,6 +117,38 @@ def main():
         require([int(x['序号']) for x in current if x['SHA256']]==list(range(1,m+1)),k)
     require({x['发文号'] for x in gaps if x['序号']=='72'}=={'532649864','532649911'},'第72节')
     require(all(not x['字符'] and not x['SHA256'] for x in gaps if x['进度']=='未取'),'未取缺章')
+    current = by_id(read('editions-005.csv'))
+    seq = read('chapters-005.csv')
+    expected = dict(S0672=2,S0737=3,S0738=7,S0739=12,S0601=9,S0740=38,S0359=83)
+    require(set(current)==set(expected) and len(seq)==sum(expected.values()), '005分章')
+    for k,n in expected.items():
+        part = [x for x in seq if x['编号']==k]
+        ed = current[k]
+        require(ed['基线SHA256']==checks[k]['原存本SHA256'] and ed['基线字符']==checks[k]['非空白字符'], k)
+        require(ed['整理SHA256']==catalog[k]['存本SHA256'] and int(ed['分件数'])==n, k)
+        require([int(x['章序']) for x in part]==list(range(1,n+1)),k)
+        require(sum(int(x['非空白字符']) for x in part)==int(ed['整理字符']), k)
+        require(len({x['来源'] for x in part})==n, k)
+        for x in part:
+            require(all(re.fullmatch('[0-9a-f]{64}',x[y]) for y in ['SHA256','原段SHA256','存本分件SHA256']), k)
+    require(len(read('changes-005.csv'))==221 and len(read('annex-005.csv'))==70, '005校记')
+    require(len(read('resources-005.csv'))==50 and len(read('flags-005.csv'))==165,'005疑点')
+    require(Counter(x['用法'] for x in read('symbols-005.csv'))=={'计算或尺寸':6,'遮字照存':3,'作者注号':1},'005星号')
+    borrowed = read('borrowed-005.csv')
+    for k,total in [('S0672',1882),('S0740',10562)]:
+        used = set()
+        for x in read('overlap-005.csv'):
+            if x['编号']!=k:
+                continue
+            start, stop = int(x['本稿起']),int(x['本稿止'])
+            require(0<=start<stop<=int(checks[k]['归一长度']), k)
+            require(stop-start==int(x['长度'])==int(x['对照止'])-int(x['对照起'])>=15,k)
+            used.update(range(start,stop))
+        require(len(used)==total==sum(int(x['同文字']) for x in borrowed if x['编号']==k), k)
+        for row in borrowed:
+            if row['编号']==k:
+                require(len(used.intersection(range(int(row['归一起']),int(row['归一止']))))==int(row['同文字']), k)
+    require(sum(int(x['同文字']) for x in borrowed if x['编号']=='S0740' and 32<=int(x['章序'])<=36)==10435,'改编五章')
     print(len(catalog), Counter(x['分类'] for x in catalog.values()), '未取',len(pending))
 
 if __name__=='__main__':

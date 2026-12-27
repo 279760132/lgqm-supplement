@@ -14,3 +14,7 @@
 | [北朝 220491](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/220491.md#L20-L32) | 旧疑目《七点钟的元老们》作者 sugarman1202，两个位置仅见屏蔽提示 | 保留原排除结论，不尝试还原，不计入506条 |
 
 可用来源包括[北朝旧帖](https://github.com/lzjluzijie/beichao/tree/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao)、[另一套北朝目录](https://github.com/lzjluzijie/lgqm-sjk/tree/d739be8b7104ac65f39880cc9f0e01a2737dcb7a/content/9025)和[原库](https://github.com/lzjluzijie/lgqm/tree/d0792c9149e555cbb346868e5d5db5d8b63b2bad/content)。两套北朝目录的同号帖不能算两篇，行号也不能混用。另查 shwdbd/lgqm_story 同人目录。my19940202/lgqm-wechat-ghz 为自动回复项目，未当作公众号正文。
+
+## 005 · 晚到的约瑟
+
+北朝两套公开镜像可读，同源存档只算一条证据链。查北朝作者名下25帖、书库及 GitHub 题名，未定位独立的第五部和《产能大爆炸》。官坛3197、7986沿用已存分件及发文号，未重抓受限页，无法确认当前楼层或更新。第十辑第155楼及北朝两处引唱仅记位置。见[分章](chapters-005.csv)和[资源提示](resources-005.csv)。
