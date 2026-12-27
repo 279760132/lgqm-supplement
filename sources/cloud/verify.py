@@ -40,7 +40,7 @@ def main():
     require(len(original)==506 and original=={k for k,x in catalog.items() if x['基线']=='十四辑线索'}, '原线索')
     require(len(pending)==len(set(pending)) and set(pending)=={k for k,x in catalog.items() if x['云端存档']=='仅线索'}, '待取表')
     require(sum(x['基线']=='十四辑待核' for x in catalog.values())==89, '待核组')
-    editions=by_id(read('editions-003.csv')+read('editions-005.csv')+read('editions-006.csv')+read('editions-007.csv')+read('editions-008.csv')+read('editions-009.csv')+read('editions-010.csv')+read('editions-011.csv')+read('editions-012.csv')+read('editions-013.csv')+read('quotes-013.csv')+read('editions-014.csv'))
+    editions=by_id(read('editions-003.csv')+read('editions-005.csv')+read('editions-006.csv')+read('editions-007.csv')+read('editions-008.csv')+read('editions-009.csv')+read('editions-010.csv')+read('editions-011.csv')+read('editions-012.csv')+read('editions-013.csv')+read('quotes-013.csv')+read('editions-014.csv')+read('editions-015.csv'))
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -575,14 +575,71 @@ def main():
         require(x['编号']in reviewed14 and x['BV']in x['回执链接'] and x['回执链接'].endswith('p='+x['分P']),x['编号'])
     require(len(read('leads-014.csv'))==25,'014线索')
     require({x['编号']for x in read('variants-014.csv')}=={'2841','2881'} and len(read('witnesses-014.csv'))==7,'014异本')
+    batch=by_id(read('review-015.csv'))
+    parts15=read('chapters-015.csv')
+    aux15=read('annex-015.csv')
+    require((len(batch),len(parts15),len(aux15))==(40,137,44),'015篇目')
+    require(sum(r['分类']=='A' for r in batch.values())==29,'015开工')
+    source_tables={}
+    for k,x in batch.items():
+        sub=[q for q in parts15 if q['编号']==k]
+        more=[q for q in aux15 if q['编号']==k]
+        require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
+        require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
+        require(x['存本SHA256']==catalog[k]['存本SHA256'] and x['署名']==catalog[k]['署名'],k)
+        start=1
+        for group in (sub,more):
+            for i,q in enumerate(group,1):
+                require(int(q['顺序'])==i and re.fullmatch('[a-f0-9]{64}',q['SHA256']) and q['来源'].startswith('https://'),k)
+                if group is sub:
+                    require(int(q['起行'])==start<=int(q['止行']),k)
+                    start=int(q['止行'])+1
+                name=q['依据表']
+                if name:
+                    require(re.fullmatch(r'[a-z0-9-]+\.csv',name),name)
+                    if name not in source_tables:
+                        source_tables[name]=read('../'+name)
+                    sig=q.get('原分件SHA256')or q['SHA256']
+                    require(any(y['编号']==k and sig in y.values() and q['来源']in y.values() for y in source_tables[name]),k)
+    e15=by_id(read('editions-015.csv'))
+    require(set(e15)==set('S0474 2693 2274 2766 2760 2444'.split()),'015选本')
+    for k,r in e15.items():
+        require(r['基线SHA256']==checks[k]['原存本SHA256'] and r['归一SHA256']==checks[k]['归一SHA256'],k)
+        require(r['整理SHA256']==batch[k]['存本SHA256'] and r['分件数']==batch[k]['分件数'],k)
+    edits=read('edits-015.csv')
+    require(len(edits)==9 and set(x['编号']for x in edits)=={'2693','S0474'},'015校记')
+    for x in edits:
+        require(any(t['编号']==x['编号'] and int(t['起行'])<=int(x['原行'])<=int(t['止行'])for t in parts15),'015行号')
+
+    divs=read('divisions-015.csv')
+    require(len(divs)==11 and {r['编号']for r in divs}==set('2274 2766 2760 2444'.split()),'015分离附录')
+    end={}
+    for x in divs:
+        k=x['编号']
+        require(end.get(k,0)<int(x['起行'])<=int(x['止行']),k)
+        end[k]=int(x['止行'])
+        require(any(t['编号']==k and t['顺序']==x['附录序']and t['SHA256']==x['SHA256']and t['非空白字符']==x['非空白字符'] for t in aux15),k)
+    for k in end:
+        require(sum(int(x['非空白字符'])for x in divs if x['编号']==k)+int(e15[k]['整理字符'])==int(e15[k]['基线字符']),k)
+    require(set(by_id(read('project-015.csv')))==set(batch),'015本项目复核')
+    require(set(by_id(read('status-015.csv')))=={k for k in batch if k.isdigit()},'015完结')
+    require(len(read('masks-015.csv'))==12 and len(read('leads-015.csv'))==32,'015疑字与线索')
+    for r in read('masks-015.csv'):
+        require(any(t['编号']==r['编号'] and t['来源']==r['入口'] and int(t['起行'])<=int(r['原行'])<=int(t['止行']) for t in parts15),r['编号'])
+    witnesses=read('witnesses-015.csv')
+    require(len(witnesses)==25,'015异本')
+    for x in witnesses:
+        k=x['编号']
+        require(x['基线归一字']==checks[k]['归一长度'] and int(x['连续命中并集'])<=int(x['基线归一字']),k)
+        require(re.fullmatch('[a-f0-9]{64}',x['SHA256'])and x['依据'].startswith('https://'),k)
     progress=by_id(read('coverage.csv'))
     require(set(progress)==original,'原506条的核查进度')
     refs={k:[] for k in original}
-    for name in ['tieba-003.csv','evidence-003.csv','leads-006.csv','leads-007.csv','leads-008.csv','leads-009.csv','leads-010.csv','leads-011.csv','leads-012.csv','leads-013.csv','leads-014.csv']:
+    for name in ['tieba-003.csv','evidence-003.csv','leads-006.csv','leads-007.csv','leads-008.csv','leads-009.csv','leads-010.csv','leads-011.csv','leads-012.csv','leads-013.csv','leads-014.csv','leads-015.csv']:
         for x in read(name):
             k=x['编号']
             refs[k].append(name)
-            if name in ('leads-008.csv','leads-009.csv','leads-010.csv','leads-011.csv','leads-012.csv','leads-013.csv','leads-014.csv'):
+            if name in ('leads-008.csv','leads-009.csv','leads-010.csv','leads-011.csv','leads-012.csv','leads-013.csv','leads-014.csv','leads-015.csv'):
                 require(x['原帖']==catalog[k]['来源'] and x['作品']==catalog[k]['作品'],k)
     refs['S0631'].append('chapters.csv')
     for k,x in progress.items():

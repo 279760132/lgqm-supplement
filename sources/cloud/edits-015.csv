@@ -1,0 +1,10 @@
+﻿编号,原行,依据,来源
+S0474,71,内层协议名改用单引，补引文闭引,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E3%80%90%E4%BC%AA%E6%9B%B4%E3%80%91%E5%A4%A7%E7%BB%93%E5%B1%80.txt#L60-L153
+S0474,73,对话两组方向颠倒,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E3%80%90%E4%BC%AA%E6%9B%B4%E3%80%91%E5%A4%A7%E7%BB%93%E5%B1%80.txt#L60-L153
+S0474,431,答话后另起他人发言,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E3%80%90%E4%BC%AA%E6%9B%B4%E3%80%91%E5%A4%A7%E7%BB%93%E5%B1%80.txt#L510-L602
+S0474,757,广州后反向闭引,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E3%80%90%E4%BC%AA%E6%9B%B4%E3%80%91%E5%A4%A7%E7%BB%93%E5%B1%80.txt#L803-L947
+S0474,759,两处问话引号反向,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E3%80%90%E4%BC%AA%E6%9B%B4%E3%80%91%E5%A4%A7%E7%BB%93%E5%B1%80.txt#L803-L947
+S0474,761,提醒前一对反向引号,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E3%80%90%E4%BC%AA%E6%9B%B4%E3%80%91%E5%A4%A7%E7%BB%93%E5%B1%80.txt#L803-L947
+S0474,1007,问句后转入叙述，补闭引,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E3%80%90%E4%BC%AA%E6%9B%B4%E3%80%91%E5%A4%A7%E7%BB%93%E5%B1%80.txt#L1154-L1261
+S0474,1315,愤然发言与叙述之间补闭引,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E3%80%90%E4%BC%AA%E6%9B%B4%E3%80%91%E5%A4%A7%E7%BB%93%E5%B1%80.txt#L1450-L1593
+2693,455,叙述末多余闭引，前句引语已闭合,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%AA%81%E7%84%B6%E8%80%8C%E6%9D%A5%E7%9A%84%E8%84%91%E6%B4%9E%EF%BC%8C%E7%89%87%E6%96%AD.txt
