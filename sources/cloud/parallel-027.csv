@@ -1,0 +1,7 @@
+﻿编号,选本,归一长度,对照号,对照片段,对照长度,命中并集,最长连续,说明,对照来源
+2047,原选稿,637,S0474,第二节179至199,637,637,637,字节一致，仅保留在合校本,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E3%80%90%E4%BC%AA%E6%9B%B4%E3%80%91%E5%A4%A7%E7%BB%93%E5%B1%80.txt#L241-L261
+2901,三则补字后,4399,671469,北朝楼主,4443,4399,4399,补两处同名问号，主文归一连续一致,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/671469.md#L10-L100
+2534,首帖全文,4547,605490,北朝楼主,4567,4547,4547,换装及行前部分恢复，年份及港名仍为代号,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/605490.md#L10-L280
+2201,全篇,7341,2747,第一节搬迁计划,3598,0,0,旧合卷局部同，第一节与本稿未命中,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%88%9F%E5%B1%B1%E5%9F%BA%E5%9C%B0.txt
+2397,第三题,237,2001,P09-第十七章插播　网友摸心拿肝同人,1575,0,0,网友署名同题，叙事有别,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%B1%9F%E5%8D%97%E7%83%BD%E7%81%AB.txt#L11230-L11340
+2285,第四则,1662,2285,第六篇,5518,1650,1650,合卷时核对讲话复现，暂列番外一次,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%A3%AE%E5%BF%97%E5%8D%83%E9%87%8C.txt#L968-L1095
