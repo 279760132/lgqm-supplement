@@ -1,0 +1,9 @@
+﻿编号,校前位置,校后处理,依据,来源
+2182,旧选179前,补一则含署名，插入64行,双题先后两见，第一篇正文逐段与北朝相同（归一后）,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%85%83%E8%80%81%E9%99%A2%E9%92%A6%E5%AE%9A%E8%AF%BE%E6%96%87%E9%9B%86%E9%94%A6.txt#L273-L340
+2182,旧页248至271,原卷退稿留018对照,249自标退稿，非篇目缺文,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%85%83%E8%80%81%E9%99%A2%E9%92%A6%E5%AE%9A%E8%AF%BE%E6%96%87%E9%9B%86%E9%94%A6.txt#L248-L271
+N0054,旧帖344至354,保留署名，答复前引文不重复计入,第356行起连续45段,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/44271.md#L344-L444
+N0057,首帖后,不纳入读者回帖，保留转正同文,旧页15完结，署名和原帖一致,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%B4%E9%AB%98%E6%97%B6%E6%8A%A5%EF%BC%9A%E5%85%AC%E6%96%87%E5%86%8D%E6%BC%82%E4%BA%AE%E4%B9%9F%E6%97%A0%E6%B3%95%E6%9B%BF%E4%BB%A3%E5%85%83%E8%80%81%E4%B8%8B%E5%9F%BA%E5%B1%82.txt#L4-L15
+2390-01,旧页315、317、430,保留025引唱定位，校前后语句,全篇七件，2233附录不重排,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%BC%98%E5%85%89%E7%AC%94%E8%AE%B0.txt#L313-L434
+S0801,第四件,保留起首称呼,电头分栏,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%B7%AF%E8%BE%B9%E7%A4%BE.txt#L1456-L1477
+S0801,第八件,首句从内容栏等号后提取,首句与三段受访者发言均留,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%90%AF%E6%98%8E%E7%A4%BE.txt#L1533-L1547
+S0802,第三件,保留剧情内公司声明,紧接两篇报道，后文有市场反应,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%90%AF%E6%98%8E%E7%A4%BE.txt#L1610-L1623
