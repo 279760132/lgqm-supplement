@@ -282,6 +282,12 @@ def main():
         require(k not in editions and r['基线SHA256']==checks[k]['原存本SHA256'] and r['归一SHA256']==checks[k]['归一SHA256'],k)
         require(r['整理SHA256']==catalog[k]['存本SHA256'],k)
         editions[k]=r
+    e64=by_id(read('editions-064.csv'))
+    require(set(e64)=={'2178-81'},'064分注')
+    for k,r in e64.items():
+        require(k not in editions and r['基线SHA256']==checks[k]['原存本SHA256'] and r['归一SHA256']==checks[k]['归一SHA256'],k)
+        require(r['整理SHA256']==catalog[k]['存本SHA256'],k)
+        editions[k]=r
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -3377,6 +3383,55 @@ def main():
     require(by_id(read('hold-039.csv'))['2226']['存本SHA256']==e63['2226']['基线SHA256'],'063首部原件')
     released=by_id(read('release-additions-063.csv'))
     require(set(released)=={k for k,x in batch.items()if x['分类']=='A'},'063公开范围')
+    for k,x in released.items():
+        require(x['选本SHA256']==batch[k]['存本SHA256'] and x['公开范围']=='仅公开书目' and x['分章复验数']==batch[k]['分件数'] and x['附录复验数']==batch[k]['附录数'],k)
+    batch=by_id(read('review-064.csv'))
+    parts64=read('chapters-064.csv')
+    aux64=read('annex-064.csv')
+    require((len(batch),len(parts64),len(aux64))==(3,11,6),'064篇目')
+    require(sum(r['分类']=='A' for r in batch.values())==3,'064开工')
+    for k,x in batch.items():
+        sub=[q for q in parts64 if q['编号']==k]
+        more=[q for q in aux64 if q['编号']==k]
+        require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
+        require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
+        require(x['存本SHA256']==catalog[k]['存本SHA256'] and x['署名']==catalog[k]['署名'],k)
+        start=1
+        for group in (sub,more):
+            for i,q in enumerate(group,1):
+                require(int(q['顺序'])==i and re.fullmatch('[a-f0-9]{64}',q['SHA256']) and q['来源'].startswith('https://'),k)
+                if group is sub:
+                    require(int(q['起行'])==start<=int(q['止行']),k)
+                    start=int(q['止行'])+1
+    e64=by_id(read('editions-064.csv'))
+    require(len(e64)==1 and int(e64['2178-81']['基线字符'])-int(e64['2178-81']['整理字符'])==34,'064校记')
+    for k,x in e64.items():
+        require(x['整理字符']==batch[k]['非空白字符'],k)
+        require(x['整理SHA256']==batch[k]['存本SHA256'],k)
+    require(set(by_id(read('project-064.csv')))==set(batch),'064制作核查')
+    require(len(read('witnesses-064.csv'))==16,'064来源')
+    require(sum(int(x['非空白字符'])for x in batch.values()if x['分类']=='A')==31071,'064开工字数')
+
+
+    queue=by_id(read('queue-064.csv'))
+    require(set(queue)=={x['编号']for x in read('queue-063.csv')if x['063批末']=='待核'},'064期初')
+    require(len(queue)==66 and all(x['064批末']=='待核' for x in queue.values()),'064待核')
+    require(sum(x['指定快照待核']=='是' for x in queue.values())==62,'064快照')
+    require(Counter(x['编号']for x in read('names-064.csv'))=={k:11 for k in batch},'064项目核查')
+    require(set(batch)=={'S0035','2178-81','2178-95'},'064编号')
+    for name,n in [('lines-2178',17),('parts-2178',5),('release',11),('aliases-2178',22),('project-2178',2),('matches',33),('sources',20)]:
+        require(len(read(name+'-064.csv'))==n,name)
+    remaining=by_id(read('positions-064.csv'))
+    require(set(remaining)=={x['编号'] for x in read('sources-064.csv')}|{'2178'} and len(remaining)==5,'064五篇')
+    for k,x in remaining.items():
+        require(queue[k]['底稿依据']==x['未决依据'] and queue[k]['版本指纹']==x['版本指纹'],k)
+    parent={x['原序位']:x for x in read('chapters-003.csv') if x['编号']=='2178'}
+    for x in read('parts-2178-064.csv'):
+        require(parent[x['原序']]['SHA256']==x['003分件SHA256'],x['原序'])
+        require(x['题内署名']==batch[x['编号']]['署名'],x['原序'])
+    require(batch['S0035']['存本SHA256']==checks['S0035']['原存本SHA256'],'064首卷')
+    released=by_id(read('release-additions-064.csv'))
+    require(set(released)=={k for k,x in batch.items()if x['分类']=='A'},'064公开范围')
     for k,x in released.items():
         require(x['选本SHA256']==batch[k]['存本SHA256'] and x['公开范围']=='仅公开书目' and x['分章复验数']==batch[k]['分件数'] and x['附录复验数']==batch[k]['附录数'],k)
     import publish
