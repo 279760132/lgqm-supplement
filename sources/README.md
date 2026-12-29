@@ -1,8 +1,8 @@
 # 各站同人题录
 
-[《弘光笔记》七题全文与分章](cloud/text/2390/README.md)　·　[达标底稿逐号转载核查](cloud/release-033.md)　·　[034 增补](cloud/release-034.md)　·　[035 增补](cloud/release-035.md)　·　[036 增补](cloud/release-036.md)　·　[037 增补](cloud/release-037.md)　·　[038 增补](cloud/release-038.md)　·　[039 增补](cloud/release-039.md)　·　[040 增补](cloud/release-040.md)　·　[041 增补](cloud/release-041.md)　·　[042 补署](cloud/release-042.md)　·　[043 来源](cloud/release-043.md)
+[《弘光笔记》七题全文与分章](cloud/text/2390/README.md)　·　[达标底稿逐号转载核查](cloud/release-033.md)　·　[034 增补](cloud/release-034.md)　·　[035 增补](cloud/release-035.md)　·　[036 增补](cloud/release-036.md)　·　[037 增补](cloud/release-037.md)　·　[038 增补](cloud/release-038.md)　·　[039 增补](cloud/release-039.md)　·　[040 增补](cloud/release-040.md)　·　[041 增补](cloud/release-041.md)　·　[042 补署](cloud/release-042.md)　·　[043 来源](cloud/release-043.md)　·　[044 余差复验](cloud/release-044.md)
 
-[达标作品完整书目](cloud/ready/README.md)　·　[云端 043 · 底稿核查](cloud/README.md)　·　[工作总目](cloud/catalog.csv)　·　[517 条未取稿](cloud/leads.md)　·　[制作排除](cloud/excluded.csv)
+[达标作品完整书目](cloud/ready/README.md)　·　[云端 044 · 底稿核查](cloud/README.md)　·　[工作总目](cloud/catalog.csv)　·　[517 条未取稿](cloud/leads.md)　·　[制作排除](cloud/excluded.csv)
 
 制作排重仅适用于已制同人有声书和同一作品的重复版本。无论同人转正与否、与正篇重合多少，完整原稿和全篇制作资格均保留。禁止据此删减、跳读或排除任何段落。正篇对照只作版本记录。
 
