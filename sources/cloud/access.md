@@ -176,3 +176,9 @@ S0094、S0730仅核题录和[003依据](evidence-003.csv)，均未获得可用�
 ## 039 · 续稿与作者仓
 
 北朝737937读至第42章，题录43至45未取得正文。官坛3409据固定发文记录可核至第十章，旧页未覆盖全部更新。使用既有备份核文，未将存本标作新抓原站。另取[作者仓](https://github.com/lispc/lgqm/tree/ced18858d8ef3a1390ea4ebb9053b775ff23b9c4)两份场景及编史材料。北朝759885核为游戏截图与规划说明，未列独立小说。
+
+## 040 · 重写稿与缺章
+
+核对北朝、原库快照和 GitHub 文件检索结果。2796《谍影重重》在[北朝747101](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/747101.md#L104)只有人物关联，第338、346行是追问。[707639第350行](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/707639.md#L350)为目录。2619《玻璃剑》[652460第108行及1144行](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/652460.md#L108)仅简介与目录。未定位S0726第23至50章或S0164受贿章独立来源。以上均未销缺。
+
+[2078的SC链接及2100转载声明](release-040.md)分别核实。未重试受限入口。N0070来自北朝转帖，附贴吧4124720883链接，未核原署。北朝732352第3122行追到735453，实取两次更新，未见第三次更新。

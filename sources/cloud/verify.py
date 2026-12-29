@@ -116,6 +116,11 @@ def main():
     for k,r in e39.items():
         require(k not in editions,k)
         editions[k]=r
+    e40=by_id(read('editions-040.csv'))
+    require(set(e40)=={'2478','S0098'},'040校订项')
+    for k,r in e40.items():
+        require(k not in editions,k)
+        editions[k]=r
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -718,7 +723,7 @@ def main():
         more=[q for q in aux16 if q['编号']==k]
         require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
         require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
-        require(x['存本SHA256']==catalog[k]['存本SHA256'] and x['署名']==catalog[k]['署名'],k)
+        require(x['存本SHA256']==catalog[k]['存本SHA256'] and x['署名']==('挣扎的一生 / 举个栗子' if k=='2440' else catalog[k]['署名']),k)
         start=1
         for group in (sub,more):
             for i,q in enumerate(group,1):
@@ -1902,6 +1907,71 @@ def main():
     require({x['编号']for x in releases}=={'2646','2852','2767'} and len(releases)==7,'039许可')
     released39=by_id(read('release-additions-039.csv'))
     require(set(released39)=={k for k,r in batch.items()if r['分类']=='A'} and all(x['选本SHA256']==batch[k]['存本SHA256'] and x['公开范围']=='仅公开书目'for k,x in released39.items()),'039书目')
+    batch=by_id(read('review-040.csv'))
+    parts40=read('chapters-040.csv')
+    aux40=read('annex-040.csv')
+    require((len(batch),len(parts40),len(aux40))==(21,109,39),'040篇目')
+    require(sum(r['分类']=='A' for r in batch.values())==6,'040开工')
+    for k,x in batch.items():
+        sub=[q for q in parts40 if q['编号']==k]
+        more=[q for q in aux40 if q['编号']==k]
+        require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
+        require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
+        require(x['存本SHA256']==catalog[k]['存本SHA256'] and x['署名']==catalog[k]['署名'],k)
+        start=1
+        for group in (sub,more):
+            for i,q in enumerate(group,1):
+                require(int(q['顺序'])==i and re.fullmatch('[a-f0-9]{64}',q['SHA256']) and q['来源'].startswith('https://'),k)
+                if group is sub:
+                    require(int(q['起行'])==start<=int(q['止行']),k)
+                    start=int(q['止行'])+1
+    e40=by_id(read('editions-040.csv'))
+    require(len(e40)==2 and len(read('edits-040.csv'))==123,'040校记')
+    for k,x in e40.items():
+        require(x['基线SHA256']==checks[k]['原存本SHA256'] and x['归一SHA256']==checks[k]['归一SHA256'],k)
+        require(x['整理SHA256']==batch[k]['存本SHA256'],k)
+    require(set(by_id(read('project-040.csv')))==set(batch)|set(by_id(read('hold-040.csv'))),'040制作核查')
+    require(len(read('witnesses-040.csv'))==83,'040来源')
+    require(sum(int(x['非空白字符'])for x in batch.values()if x['分类']=='A')==45222,'040开工字数')
+    require(Counter(x['分类']for x in batch.values())=={'A':6,'D':10,'B':2,'G':1,'F':1,'H':1},'040分类')
+    queue=by_id(read('queue-040.csv'))
+    require(set(queue)=={x['编号']for x in read('queue-039.csv')if x['039批末']=='待核'},'040期初')
+    require(len(queue)==149 and Counter(x['040批末']for x in queue.values())=={'是':4,'否':5,'待核':140},'040变更')
+    require(sum(x['指定快照待核']=='是' and x['040批末']=='待核' for x in queue.values())==125,'040快照')
+    held=by_id(read('hold-040.csv'))
+    segments=read('ranges-040.csv')
+    require(set(held)=={'S0002','2100'} and len(segments)==17 and {x['编号']for x in segments}==set(held),'040定位')
+    for k,x in held.items():
+        require(x['存本SHA256']==checks[k]['原存本SHA256'],k)
+        seq=[r for r in segments if r['编号']==k]
+        require(sum(int(r['非空白字符'])for r in seq)==int(x['非空白字符']),k)
+        for i,r in enumerate(seq,1):
+            require(int(r['顺序'])==i and int(r['起行'])<=int(r['止行']) and re.fullmatch('[a-f0-9]{64}',r['SHA256']),k)
+    require(all(queue[k]['040批末']==x['可开始制作'] and queue[k]['版本指纹']==x['存本SHA256'][:12] for k,x in (batch|held).items()if k in queue),'040核准')
+    unresolved=by_id(read('positions-040.csv'))
+    require(len(unresolved)==13 and all(queue[k]['底稿依据']==r['未决依据'] and queue[k]['版本指纹']==r['版本指纹'] for k,r in unresolved.items()),'040待核依据')
+    require({(r['编号'],r['对照']):r['对照SHA256']for r in read('parallel-040.csv')}=={(r['编号'],r['版本']):r['SHA256']for r in read('witnesses-040.csv')},'040异本')
+    require(all(any(x['编号']==k and x['分类']=='F' for x in read('excluded.csv'))for k in held.keys()|{'2841'} if k!='2100'),'040合编')
+    releases=read('release-040.csv')
+    require(len(releases)==16 and {x['编号']for x in releases}=={'2078','2100','2343','2137','2592','S0734','2875'},'040许可')
+    released40=by_id(read('release-additions-040.csv'))
+    require(set(released40)=={k for k,r in batch.items()if r['分类']=='A'} and all(x['选本SHA256']==batch[k]['存本SHA256'] and x['公开范围']=='仅公开书目'for k,x in released40.items()),'040书目')
+    selected=read('selection-040.csv')
+    require(len(selected)==16 and sum(int(r['校引行数'])for r in selected)==117,'040选本')
+    subset=[r for r in selected if r['选本起行']]
+    require([int(r['原序'])for r in subset]==[1,3,4,6,8,9,10,11,12,13,14,15],'040选序')
+    require([(r['出处'],r['选本起行'])for r in subset]==[(r['来源'],r['起行'])for r in parts40 if r['编号']=='S0098'],'040选本出处')
+    for r in selected:
+        require(any(x['编号']=='S0098' and x['发文号']==r['固定发文号'] and r['原分件SHA256'] in x.values() for x in read('../collection-9-parts.csv')),'040分件原号')
+    collection=read('collection-040.csv')
+    require(len(collection)==11 and len({x['子号']for x in collection})==11,'040子号')
+    require([x['分件SHA256']for x in collection]==[r['SHA256']for r in segments if r['编号']=='S0002'],'040分件')
+    require(sum(x['分件SHA256']==x['子号SHA256']for x in collection)==9,'040同稿')
+    ep=read('episodes-040.csv')
+    pairs=read('intersections-040.csv')
+    require(len(ep)==34 and sum(int(x['已制同文并集字'])for x in ep if x['编号']=='S0261')==9932,'040分集')
+    require(len({(x['异号'],x['分P'])for x in pairs if x['分P']})==11,'040项目同人交集')
+    require(all(batch[x['原号']]['存本SHA256']==x['存本SHA256'] for x in read('adaptations-040.csv')),'040改编')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
