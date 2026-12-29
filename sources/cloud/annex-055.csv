@@ -1,0 +1,43 @@
+﻿编号,顺序,分件名,非空白字符,SHA256,来源
+2229,1,文言版及后计 · tr19821201,1531,4f0abba87a767627a03cbd0736fd153eef756b2ab96b47925a1db6387216eeaa,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/32109.md#L108-L144
+2229,2,漫画说明及来源,550,2befef329f66e8d2ae1f04d1ff038bad44e32c80453d85f0265d5ada44222a61,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%8D%97%E4%BA%AC%E6%94%BF%E4%BA%8B%E5%A0%82%E9%95%87%E5%8E%8B%E5%84%92%E7%94%9F%E4%BA%8B%E4%BB%B6%E5%A7%8B%E6%9C%AB.txt#L146
+2882,1,前言,25,73213073f53f735881435c2c7ea55fa6070c7aeab12312a11fddc4dc7a376c01,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%AB%A1%E8%B4%BC%E6%B8%B8%E8%80%8C%E4%B8%8D%E5%87%BB%EF%BC%81%E6%BE%B3%E5%AE%8B%E5%85%AC%E7%9F%A5%E7%BA%AA%E5%AE%9Evol.1.txt#L38-L40
+2882,2,更新提示,12,d4af1eb5ef123efa63c112d68547f93277fa93bdec206f393cee6dc59dbe62ad,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%AB%A1%E8%B4%BC%E6%B8%B8%E8%80%8C%E4%B8%8D%E5%87%BB%EF%BC%81%E6%BE%B3%E5%AE%8B%E5%85%AC%E7%9F%A5%E7%BA%AA%E5%AE%9Evol.1.txt#L26
+2578,1,作者开篇语,5,17a1629e835594798da50d51c2ec673dfea59c21d892ffeb3bef6f76731c1cc1,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%BE%B3%E5%AE%8B%E5%B0%BD%E6%98%AF%E9%A9%AC%E6%9D%A5%E4%BA%BA%EF%BC%81%E2%80%94%E2%80%94%E6%BE%B3%E5%AE%8B%E5%85%AC%E7%9F%A5%E7%BA%AA%E5%AE%9Evol.2.txt#L46
+2578,2,收句及两次声明,42,d088b2825cddbee4e3ab29a3c781e7bd2bc570042119f85b0835073dd277b70f,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%BE%B3%E5%AE%8B%E5%B0%BD%E6%98%AF%E9%A9%AC%E6%9D%A5%E4%BA%BA%EF%BC%81%E2%80%94%E2%80%94%E6%BE%B3%E5%AE%8B%E5%85%AC%E7%9F%A5%E7%BA%AA%E5%AE%9Evol.2.txt#L120-L126
+2298,1,系列说明与人物介绍,283,49d8ed5f670c51b9ea392eaa8b731f65a29d9e1b934699f3b785e0ff5bb66c7e,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%A4%A7%E6%97%B6%E4%BB%A3%EF%BC%8C%E5%B0%8F%E6%95%85%E4%BA%8B%E2%80%94%E2%80%94%E5%B9%BF%E8%A5%BF%E6%8E%A0%E5%BD%B1.txt#L39-L55
+2298,2,第一章完与作者说明,76,5047efe14ea38e151dc3daedadb4bc678615ac5ec677b5d64b9aa63ebbba3f1c,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%A4%A7%E6%97%B6%E4%BB%A3%EF%BC%8C%E5%B0%8F%E6%95%85%E4%BA%8B%E2%80%94%E2%80%94%E5%B9%BF%E8%A5%BF%E6%8E%A0%E5%BD%B1.txt#L116-L118
+2298,3,第二章完及预告,15,8ee4150b694c813e88702b924ba8ff1ae6b0596fd17e09aa1f740a3e8254d3a1,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%A4%A7%E6%97%B6%E4%BB%A3%EF%BC%8C%E5%B0%8F%E6%95%85%E4%BA%8B%E2%80%94%E2%80%94%E5%B9%BF%E8%A5%BF%E6%8E%A0%E5%BD%B1.txt#L196-L196
+2298,4,第三章完及预告,13,ea9479f094eb6acf260a550db9f21b257e849c418cbd16447ec07596ba4b3ad2,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%A4%A7%E6%97%B6%E4%BB%A3%EF%BC%8C%E5%B0%8F%E6%95%85%E4%BA%8B%E2%80%94%E2%80%94%E5%B9%BF%E8%A5%BF%E6%8E%A0%E5%BD%B1.txt#L266-L266
+2298,5,第四章完与作者说明,31,4a4b4b5e0d2125ec11bbb10b546c5271774f064b74fe539ffb864d482181ae97,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%A4%A7%E6%97%B6%E4%BB%A3%EF%BC%8C%E5%B0%8F%E6%95%85%E4%BA%8B%E2%80%94%E2%80%94%E5%B9%BF%E8%A5%BF%E6%8E%A0%E5%BD%B1.txt#L388-L390
+2298,6,第五章完及预告,16,a32b97e8de46dd46302c98b2e17cdcd90dbcfa3c3f7aae593886302f3c191208,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%A4%A7%E6%97%B6%E4%BB%A3%EF%BC%8C%E5%B0%8F%E6%95%85%E4%BA%8B%E2%80%94%E2%80%94%E5%B9%BF%E8%A5%BF%E6%8E%A0%E5%BD%B1.txt#L488-L488
+2298,7,第六章完及预告,10,a1075ae64def38251c66fe59ca04018ae25a698aac1232e06ba2b4e18f6e4787,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%A4%A7%E6%97%B6%E4%BB%A3%EF%BC%8C%E5%B0%8F%E6%95%85%E4%BA%8B%E2%80%94%E2%80%94%E5%B9%BF%E8%A5%BF%E6%8E%A0%E5%BD%B1.txt#L580-L580
+2298,8,第七章完与淤泥预告,10,87852d0b4c7437092a08dff10c508415bac58c44fd80c7d49cd7196d78207966,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%A4%A7%E6%97%B6%E4%BB%A3%EF%BC%8C%E5%B0%8F%E6%95%85%E4%BA%8B%E2%80%94%E2%80%94%E5%B9%BF%E8%A5%BF%E6%8E%A0%E5%BD%B1.txt#L692-L692
+2822,1,作者后记,36,b01e72665cce951b95c8db5c610a5f7d73fb53d15a672fd7429c5d32cbb1629d,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%85%B1%E6%B2%B9%E5%85%83%E8%80%81%E7%A9%86%E7%BB%B4%E6%96%B0.txt#L241-L241
+S0546,1,开篇与第一部完结声明,134,6216c8ee5111e61d0bed4573eec62fa5d27cfcefe54c41a59340919c4dc02140,https://lgqmonline.top/thread-6383-1-1.html#pid532306674
+S0546,2,第十一节补注,14,b257cf1eed69010849621247acde17913c996153d698feec27dbb779f3cb6247,https://lgqmonline.top/thread-6383-3-1.html#pid532310071
+S0546,3,作者谈下一部,26,62103abf4fb6a818e5270607de404c9f93a6082a9304b27e8272fa6834957e9a,https://lgqmonline.top/thread-6383-4-1.html#pid532313647
+S0546,4,第 1 节 · 原注,183,7a0268c793a58eae2b7e48e186b2bfe9d990af34c42937b2975e2f455189045c,https://lgqmonline.top/thread-6383-1-1.html#pid532306675
+S0546,5,第 2 节 · 原注,291,055514fa1594b79d115c1f06c0270474779f257d16f1f405fd6cd792cba392e7,https://lgqmonline.top/thread-6383-1-1.html#pid532306676
+S0546,6,第 2 节 · 卷首说明或参考出处,25,4c1b419f44b2901de48c59d53d64cafa83b88ae81c78170eb5306ab59328c82b,https://lgqmonline.top/thread-6383-1-1.html#pid532306676
+S0546,7,第 4 节 · 原注,43,091bd50fa6848cd515ca3bc768e55f0f3a77a66d021a0ad469ebdbb5a1a47a29,https://lgqmonline.top/thread-6383-1-1.html#pid532307276
+S0546,8,第 4 节 · 卷首说明或参考出处,41,568247636c7dedb04adf28adb79152ff73d4f03c7222588391aafc005ec1dd4f,https://lgqmonline.top/thread-6383-1-1.html#pid532307276
+S0546,9,第 5 节 · 原注,114,f04c4eb9abff7b771a1abb53c271e88a841656952081e584379c7ddd0e467e85,https://lgqmonline.top/thread-6383-2-1.html#pid532307738
+S0546,10,第 5 节 · 卷首说明或参考出处,87,822c887722e6a62809c3c88667e19583cf47624aa57ebff12d6ff2dae20db2ad,https://lgqmonline.top/thread-6383-2-1.html#pid532307738
+S0546,11,第 6 节 · 原注,365,9437ab483a37932dd850f91d05a503458b8b7c96f769004dfd2b4672a6801b56,https://lgqmonline.top/thread-6383-2-1.html#pid532308285
+S0546,12,第 7 节 · 原注,259,bf618b65de95bba0999240eebe97ecb3fc667946ffd41469c3590896759f9b97,https://lgqmonline.top/thread-6383-2-1.html#pid532308636
+S0546,13,第 7 节 · 卷首说明或参考出处,12,36ab9528cda01c502dc136064c154fc5d8944461b327c007f89bbcf54ee04a24,https://lgqmonline.top/thread-6383-2-1.html#pid532308636
+S0546,14,第 8 节 · 原注,173,479fd24d1fb2635a67ffc318af8acac0b46bbc053ec163c533e245664ebc03bc,https://lgqmonline.top/thread-6383-2-1.html#pid532309240
+S0546,15,第 9 节 · 原注,13,ddfa356b33ebe80d7b99fe4af3ce86a8e0d81fcf5008fd16304201bbab51f263,https://lgqmonline.top/thread-6383-3-1.html#pid532309660
+S0546,16,第 9 节 · 卷首说明或参考出处,21,bb6576edcb4d7a53848b75a2c9bc2719548a6c0f614c1f782f9b7950252b11ef,https://lgqmonline.top/thread-6383-3-1.html#pid532309660
+S0546,17,第 10 节（半个番外） · 原注,279,9eab167a6192a75d560897a5d4b86fef9e336c7b94432b349acacc66f0c6745e,https://lgqmonline.top/thread-6383-3-1.html#pid532310068
+S0546,18,第 11 节 · 番外,728,027cdabb27603b62726f5ff731a534603bf1f177dbefad68f0e391e245b12d2d,https://lgqmonline.top/thread-6383-3-1.html#pid532310070
+S0546,19,第 12 节 · 原注,103,0b88a406507cf6e25c8e89c5ca371a1fc436b7a99f20c3868216a67b55e9dbf6,https://lgqmonline.top/thread-6383-3-1.html#pid532310285
+S0546,20,第 13 节 · 卷首说明或参考出处,24,752814d1454ca682e3275fa187160b84606059e13a12bc823f78fdef011a3f2a,https://lgqmonline.top/thread-6383-3-1.html#pid532310286
+S0546,21,第 14 节 · 卷首说明或参考出处,7,f6236332505511199dd8a7436955bc0e6a4f94c8561adbc7a7af5da301229921,https://lgqmonline.top/thread-6383-3-1.html#pid532310287
+S0546,22,第 15 节 · 卷首说明或参考出处,33,2a70ba4918f9b284197b87132e8a90116f262fce4693841d8ab0cd7ade0dc825,https://lgqmonline.top/thread-6383-3-1.html#pid532310289
+S0546,23,第 16 节 · 原注,56,fa2fc9f37a7691300a804a77729b2afdd714a01a3ca521b083b095d9ed4af06f,https://lgqmonline.top/thread-6383-4-1.html#pid532311931
+S0546,24,点击示意图提示,12,e19771cb416b7e15b55c9e86e055d40215a4a0cb08ade7fe598085a7ef81df26,https://lgqmonline.top/thread-6383-4-1.html#pid532311931
+S0654,1,原型说明,16,1798734ac5e8931d529cb6afa5a57837a2651a351100c6da6339cda8e4ec3772,https://lgqmonline.top/thread-2548-1-1.html#pid532197005
+S0654,2,原型说明,478,e255182f6b3dc6250bc742427ff5e738fb6b8e5d4d97b7a6ddaab964d2668f0b,https://lgqmonline.top/thread-2548-1-1.html#pid532197005
+S0654,3,故事三整则待校，016第45行双星,967,0cb8ae8de4d00d5afc6f96aaf1cd989c4c38d7c4f16c99ca5507a1a7cc67791b,https://lgqmonline.top/thread-2548-1-1.html#pid532197005
