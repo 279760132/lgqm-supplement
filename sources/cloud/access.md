@@ -182,3 +182,7 @@ S0094、S0730仅核题录和[003依据](evidence-003.csv)，均未获得可用�
 核对北朝、原库快照和 GitHub 文件检索结果。2796《谍影重重》在[北朝747101](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/747101.md#L104)只有人物关联，第338、346行是追问。[707639第350行](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/707639.md#L350)为目录。2619《玻璃剑》[652460第108行及1144行](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/652460.md#L108)仅简介与目录。未定位S0726第23至50章或S0164受贿章独立来源。以上均未销缺。
 
 [2078的SC链接及2100转载声明](release-040.md)分别核实。未重试受限入口。N0070来自北朝转帖，附贴吧4124720883链接，未核原署。北朝732352第3122行追到735453，实取两次更新，未见第三次更新。
+
+## 041 · 原型与续文定位
+
+2113旧页所列北朝33756未见于快照。2315的[北朝旧帖](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/559611.md)三段在后半重复，未找到标为45楼的独立发文，续文取自旧页。2638查到作者[水不凉构想](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/594272.md#L196-L204)，未据此填补跳回。S0644、S0308未获异写，原站访问限制继续遵守。本次使用已存固定快照与原始发文号。
