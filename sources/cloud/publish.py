@@ -31,6 +31,33 @@ def group(name):
     return groups
 
 
+def previous_links(by_batch, records, chapters):
+    # 只把在旧批次出现过的原号引向现行记录，不计为新增书目。
+    current = {r['编号']: chapters[r['编号']][0] for r in records}
+    history = defaultdict(set)
+    for name in ['release-033.csv', *sorted(root.glob('release-additions-*.csv'))]:
+        for r in load(name):
+            k = r['编号']
+            old = r['核稿批次']
+            check(r['目录'].lower() == f'ready/{old}.md#{k.lower()}', k)
+            if current.get(k) != old:
+                history[old].add(k)
+    catalog = {r['编号']: r for r in load('catalog.csv')}
+    for old, keys in sorted(history.items()):
+        by_batch[old] += ['---', '', '**历史编号去向**', '']
+        for k in sorted(keys):
+            if k in current:
+                tag = current[k]
+                target = f'[转至第{tag}批的现行选本]({tag}.md#{k.lower()})'
+            else:
+                record = catalog[k]
+                check(record['分类'] != 'A', k)
+                target = f"《{clean(record['作品'])}》已改列 {record['分类']} 类，见[总目](../catalog.csv)。"
+                if k == '2868':
+                    target += ' [第048批改列依据](../review-048.md)'
+            by_batch[old] += [f'### {k}', '', target, '']
+
+
 def section(k, entry, book, tag, parts, extras):
     digest = entry['存本SHA256']
     count = int(entry['非空白字符'])
@@ -40,7 +67,7 @@ def section(k, entry, book, tag, parts, extras):
     suffix = book['底稿依据'].rstrip('。')
     if suffix and note.rstrip('。').endswith(suffix):
         note = re.sub(r'\s*\d{3}复核。$', '', note.rstrip('。')[:-len(suffix)]).strip()
-    if tag in ('035','036','037','038','039','040','041','042','043','044','045','046','047','048','049','050','051','052','053','054','055') and note:
+    if tag in ('035','036','037','038','039','040','041','042','043','044','045','046','047','048','049','050','051','052','053','054','055','056') and note:
         note = '历史记录，现行判定见核准依据。' + note
     lines = [f'## {k}', '', f"**{clean(entry['作品'])}**　{clean(entry['署名'])}", '',
              f"[作品来源]({entry['来源']}) · [第{tag}批](../review-{tag}.md) · [版本对照](../versions.csv) · [返回书目](README.md)", '',
@@ -82,6 +109,8 @@ def section(k, entry, book, tag, parts, extras):
         lines.extend(['[补篇与转载答复](../release-053.md) · [分段](../boundaries-053.csv)', ''])
     if k in group('release-054.csv'):
         lines.extend(['[附篇及署名](../release-054.md) · [附篇分段](../boundaries-054.csv)', ''])
+    if tag == '056':
+        lines.extend(['[转载核查](../release-additions-056.csv) · [本批报告](../review-056.md) · [分章](../chapters-056.csv) · [未核准部分](../remaining-056.csv)', ''])
     if tag == '055':
         lines.extend(['[转载核查](../release-additions-055.csv) · [本批报告](../review-055.md) · [分章](../chapters-055.csv)', ''])
         if k in group('boundaries-055.csv'):
@@ -147,6 +176,11 @@ def section(k, entry, book, tag, parts, extras):
     if k == 'S0484':
         bonus, = group('bonus-018.csv')[k]
         lines.extend([f"含番外合读本 {int(bonus['非空白字符']):,} 字　SHA-256　`{bonus['合读SHA256']}`", ''])
+    # 仅更正目录里的页码，旧表和发文号保持原样。
+    fixes = [x for x in group('release-056.csv').get(k, []) if x['批次'] == tag]
+    if fixes:
+        lines.extend(['[目录页码复核](../release-056.md) · [原辑及分件证据](../release-056.csv)', ''])
+    previous = {}
     for label, seq in [('正文分件', parts), ('附录', extras)]:
         if not seq:
             continue
@@ -159,8 +193,24 @@ def section(k, entry, book, tag, parts, extras):
                 start = int(x['止行']) + 1
             name = clean(x['分件名'] or label)
             check(x['来源'].startswith('https://'), k)
-            lines.append(f"| {i} | [{name}](<{x['来源']}>) | {int(x['非空白字符']):,} | `{x['SHA256']}` |")
+            url = x['来源']
+            if label == '附录':
+                for item in fixes:
+                    if item['类别'] != '附录' or item['次序或原行'] != str(i):
+                        continue
+                    check(item['附录SHA256'] == x['SHA256'] and item['旧地址'] == url, k)
+                    address = item['校正地址']
+                    check(parts[int(item['章节序']) - 1]['来源'] == address, k)
+                    check(url.partition('#pid')[2] == address.partition('#pid')[2] == item['发文号'], k)
+                    previous.setdefault(url, []).append(str(i))
+                    url = address
+            lines.append(f"| {i} | [{name}](<{url}>) | {int(x['非空白字符']):,} | `{x['SHA256']}` |")
         lines.append('')
+    if previous:
+        lines.extend(['<details><summary>附录旧页码记录，查阅请用上表链接</summary>', ''])
+        for url, ids in previous.items():
+            lines.extend([f"附录 {'、'.join(ids)} 的原表地址为 `{url}`。", ''])
+        lines.extend(['</details>', ''])
     return lines
 
 
@@ -192,15 +242,9 @@ def render():
              f'{len(records)} 项 · {n:,} 个正文分件 · {m:,} 件附录 · 选本共 {total:,} 个非空白字符', '',
              '按原编号打开条目，可查选本、署名、校记、分章、附录、来源和完整 SHA-256。分件按校读目录计，可能是跨楼的一部分或合并的几章。附录不计入选本总字数。', '',
              '公开库维护全部达标书目。[下载书目](../ready.csv) · [校订说明](../notes.md) · [制作状态](../../../production/list.csv)', '',
-             '本页只列底稿达标作品。排期请按制作总表过滤已制和待核范围。存档栏说明正文所在位置。[《弘光笔记》七题全文](../text/2390/README.md) · [逐号转载核查](../release-033.md) · [034 增补](../release-034.md) · [035 增补](../release-035.md) · [036 增补](../release-036.md) · [037 增补](../release-037.md) · [038 增补](../release-038.md) · [039 增补](../release-039.md) · [040 增补](../release-040.md) · [041 增补](../release-041.md) · [042 补署](../release-042.md) · [043 来源](../release-043.md) · [044 余差复验](../release-044.md) · [045 旧附编](../release-045.md) · [046 补署与异版](../release-046.md) · [047 续稿](../release-047.md) · [048 异本](../release-048.md) · [049 分署](../release-049.md) · [050 补文](../release-050.md) · [051 长本](../release-051.md) · [052 附记](../release-052.md) · [053 补篇](../release-053.md) · [054 异题](../release-054.md) · [055 分署](../release-055.md)。', '',
+             '本页只列底稿达标作品。排期请按制作总表过滤已制和待核范围。存档栏说明正文所在位置。[《弘光笔记》七题全文](../text/2390/README.md) · [逐号转载核查](../release-033.md) · [034 增补](../release-034.md) · [035 增补](../release-035.md) · [036 增补](../release-036.md) · [037 增补](../release-037.md) · [038 增补](../release-038.md) · [039 增补](../release-039.md) · [040 增补](../release-040.md) · [041 增补](../release-041.md) · [042 补署](../release-042.md) · [043 来源](../release-043.md) · [044 余差复验](../release-044.md) · [045 旧附编](../release-045.md) · [046 补署与异版](../release-046.md) · [047 续稿](../release-047.md) · [048 异本](../release-048.md) · [049 分署](../release-049.md) · [050 补文](../release-050.md) · [051 长本](../release-051.md) · [052 附记](../release-052.md) · [053 补篇](../release-053.md) · [054 异题](../release-054.md) · [055 分署](../release-055.md) · [056 旧目录修复](../release-056.md)。', '',
              '| 编号 | 作品 | 署名 | 分件 | 附录 | 字数 |', '|---|---|---|---:|---:|---:|']
-    # 旧目录迁移。给第033批历史表保留可访问的目标，不增加选本数。
-    for old, ids in [('013', ('2108','2591','2879')), ('015', ('2491',))]:
-        by_batch[old] += ['---', '', '**历史编号去向**', '']
-        for key in ids:
-            current = chapters[key][0]
-            check(current != old, key)
-            by_batch[old] += [f'### {key}', '', f'[转至第{current}批的选本及分署记录]({current}.md#{key})', '']
+    previous_links(by_batch, records, chapters)
     pages = {'README.md': intro + links}
     for tag, lines in by_batch.items():
         pages[tag + '.md'] = [f'# 达标作品目录 · {tag}', '', '[总书目](README.md) · [制作总表](../../../production/list.csv)', ''] + lines

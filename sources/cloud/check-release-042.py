@@ -132,7 +132,14 @@ def main():
     for x in pointers:
         key,kind,tag=x['编号'],x['类别'],x['核稿批次']
         idx=int(x['顺序'])-1
-        r=current[key] if kind=='整稿' else parts(key,tag,kind=='附录')[idx]
+        if kind!='整稿':
+            r=parts(key,tag,kind=='附录')[idx]
+        elif tag=='013':
+            first=indexed('release-033.csv')[key]
+            check(first['核稿批次']==tag,key)
+            r={'存本SHA256':first['选本SHA256'],'来源':first['证据位置']}
+        else:
+            r=indexed(f'review-{tag}.csv')[key]
         check(x['原件SHA256']==(r.get('SHA256') or r['存本SHA256']),key)
         check(x['固定行段'].split('#')[0]==r['来源'].split('#')[0],key)
         _,q=excerpt(x['固定行段'])

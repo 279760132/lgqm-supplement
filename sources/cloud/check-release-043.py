@@ -62,12 +62,11 @@ def main():
     for r in load('anchors-043.csv'):
         entries[key(r)].append(r)
     check(len(entries)==213 and not entries.keys() & old,'重复编号或定位数')
-    ready={r['编号']:r for r in load('ready.csv')}
     gaps=0
     for (k,kind,i),group in entries.items():
         tag=group[0]['核稿批次']
         if kind=='整稿':
-            original=ready[k]
+            original,=[x for x in load(f'review-{tag}.csv') if x['编号']==k]
         else:
             filename=(('ready-parts-' if kind=='分章' else 'ready-annex-') if tag=='013'
                       else ('chapters-' if kind=='分章' else 'annex-'))+tag+'.csv'
