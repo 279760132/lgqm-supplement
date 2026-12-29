@@ -89,6 +89,10 @@ def main():
     for k,r in new33.items():
         require(k not in editions,k)
         editions[k]=r
+    new34=by_id(read('editions-034.csv'))
+    for k,r in new34.items():
+        require(k not in editions,k)
+        editions[k]=r
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -1575,6 +1579,60 @@ def main():
     require(manuscript33==b''.join(p.read_bytes()for p in pieces33),'2390重组')
     require(hashlib.sha256(manuscript33).hexdigest()==book33['选本SHA256']=='ee3f2f1785162c96c9187b3a1bc324318be9b4e90ba3fd4e6a4cddf5a73965e6','2390整本')
     require(len(''.join(manuscript33.decode().split()))==4213,'2390字数')
+    batch=by_id(read('review-034.csv'))
+    parts34=read('chapters-034.csv')
+    aux34=read('annex-034.csv')
+    require((len(batch),len(parts34),len(aux34))==(17,47,15),'034篇目')
+    require(sum(r['分类']=='A' for r in batch.values())==10,'034开工')
+    for k,x in batch.items():
+        sub=[q for q in parts34 if q['编号']==k]
+        more=[q for q in aux34 if q['编号']==k]
+        require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
+        require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
+        require(x['存本SHA256']==catalog[k]['存本SHA256'] and x['署名']==catalog[k]['署名'],k)
+        start=1
+        for group in (sub,more):
+            for i,q in enumerate(group,1):
+                require(int(q['顺序'])==i and re.fullmatch('[a-f0-9]{64}',q['SHA256']) and q['来源'].startswith('https://'),k)
+                if group is sub:
+                    require(int(q['起行'])==start<=int(q['止行']),k)
+                    start=int(q['止行'])+1
+    e34=by_id(read('editions-034.csv'))
+    require(len(e34)==7 and len(read('edits-034.csv'))==62,'034校记')
+    for k,x in e34.items():
+        require(x['基线SHA256']==checks[k]['原存本SHA256'] and x['归一SHA256']==checks[k]['归一SHA256'],k)
+        require(x['整理SHA256']==batch[k]['存本SHA256'],k)
+    require(set(by_id(read('project-034.csv')))==set(batch),'034制作核查')
+    require(len(read('witnesses-034.csv'))==34,'034来源')
+    require(sum(int(x['非空白字符'])for x in batch.values()if x['分类']=='A')==27514,'034开工字数')
+    require(Counter(x['分类']for x in batch.values())=={'A':10,'H':1,'G':3,'D':3},'034类目')
+    queue=by_id(read('queue-034.csv'))
+    require(set(queue)=={x['编号'] for x in read('queue-033.csv') if x['033批末']=='待核'}|{x['编号']for x in read('review-033.csv')if x['可开始制作']=='待核'},'034期初')
+    require(len(queue)==202 and Counter(x['034批末']for x in queue.values())=={'是':6,'否':2,'待核':194},'034变更')
+    require(sum(x['指定快照待核']=='是' and x['034批末']=='待核' for x in queue.values())==179,'034指定版本')
+    require(len(set(queue)&set(batch))==8,'034旧待核')
+    require(all(queue[k]['034批末']==r['可开始制作'] and queue[k]['版本指纹']==r['存本SHA256'][:12] for k,r in batch.items() if k in queue),'034待核判定')
+    located=by_id(read('pending-034.csv'))
+    require(set(located)=={'2034','2660','2904'} and all(x['既有存本SHA256'][:12]==queue[k]['版本指纹'] and queue[k]['034批末']=='待核'for k,x in located.items()),'034另核')
+    w34={(x['编号'],x['版本']):x['SHA256']for x in read('witnesses-034.csv')}
+    lim34=read('limits-034.csv')
+    require(len(lim34)==14 and {(x['编号'],x['章序'],x['起行'],x['章节SHA256'])for x in lim34}=={(x['编号'],x['顺序'],x['起行'],x['SHA256']) for x in parts34 if x['编号']in queue},'034章节')
+    loc34=read('locations-034.csv')
+    require(len(loc34)==64 and all(re.fullmatch('[a-f0-9]{64}',x['行文SHA256'])for x in loc34),'034选行')
+    names34=read('byline-034.csv')
+    require(len(names34)==16 and [x['章节SHA256']for x in names34]==[x['SHA256'] for x in parts34 if x['编号']=='S0796'],'034分署')
+    par34=read('parallel-034.csv')
+    require({(x['编号'],x['对照']):x['对照SHA256']for x in par34}==w34,'034异本')
+    scope34=read('continuity-034.csv')
+    require(len(scope34)==20 and sum(int(x['非空白字符'])for x in scope34)==42689,'034新安惊变')
+    prev=0
+    for j,r in enumerate(scope34,1):
+        require(r['编号']=='S0377' and int(r['顺序'])==j and int(r['起行'])==prev+1 and r['归一字']==r['命中并集'] and re.fullmatch('[a-f0-9]{64}',r['SHA256']),'034核界')
+        prev=int(r['止行'])
+    rel34=by_id(read('release-034.csv'))
+    require(set(rel34)=={'2245','2249','2451','2506','2706','2827'} and all(x['选本SHA256']==released33[k]['选本SHA256'] for k,x in rel34.items()),'034转载')
+    rnew34=by_id(read('release-additions-034.csv'))
+    require(set(rnew34)=={k for k,r in batch.items() if r['分类']=='A'} and all(x['选本SHA256']==batch[k]['存本SHA256'] and x['公开范围']=='仅公开书目'for k,x in rnew34.items()),'034新增转载范围')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
