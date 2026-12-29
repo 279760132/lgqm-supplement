@@ -288,6 +288,9 @@ def main():
         require(k not in editions and r['基线SHA256']==checks[k]['原存本SHA256'] and r['归一SHA256']==checks[k]['归一SHA256'],k)
         require(r['整理SHA256']==catalog[k]['存本SHA256'],k)
         editions[k]=r
+    e69=by_id(read('editions-069.csv'))
+    prior69=by_id(read('review-065.csv'))['2257-02']['存本SHA256']
+    require(prior69=='77c09de6278c41af0228b40b4d06190a81979eea5fa83afa81cf6f6d6e43cc6e','领事旧版')
     e65=by_id(read('editions-065.csv'))
     require(set(e65)=={'2565','2625','2257-01','2257-02','N0094','2501','2607'},'065选本')
     for k,r in e65.items():
@@ -295,7 +298,7 @@ def main():
             require(editions[k]['整理SHA256']==r['基线SHA256'] and editions[k]['整理字符']==r['基线字符'],k)
         else:
             require(k not in editions and r['基线SHA256']==checks[k]['原存本SHA256'] and r['归一SHA256']==checks[k]['归一SHA256'],k)
-        require(r['整理SHA256']==catalog[k]['存本SHA256'],k)
+        require(r['整理SHA256']==(prior69 if k=='2257-02' else catalog[k]['存本SHA256']),k)
         editions[k]=r
     e66=by_id(read('editions-066.csv'))
     require(set(e66)=={'N0085','N0095'},'066选本')
@@ -314,6 +317,14 @@ def main():
     for k,r in e68.items():
         if k=='2379':
             require(editions[k]['整理SHA256']==r['基线SHA256'] and editions[k]['整理字符']==r['基线字符'],k)
+        else:
+            require(k not in editions and r['基线SHA256']==checks[k]['原存本SHA256'] and r['归一SHA256']==checks[k]['归一SHA256'],k)
+        require(r['整理SHA256']==catalog[k]['存本SHA256'],k)
+        editions[k]=r
+    require(set(e69)=={'2275','N0098','2257-02'},'069选本')
+    for k,r in e69.items():
+        if k=='2257-02':
+            require(editions[k]['整理SHA256']==prior69 and r['基线SHA256']=='46757eae247930c6278e24a68174adc64f743973ea1cf17690f311d77f6e5c7e',k)
         else:
             require(k not in editions and r['基线SHA256']==checks[k]['原存本SHA256'] and r['归一SHA256']==checks[k]['归一SHA256'],k)
         require(r['整理SHA256']==catalog[k]['存本SHA256'],k)
@@ -3474,7 +3485,7 @@ def main():
         more=[q for q in aux65 if q['编号']==k]
         require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
         require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
-        require(x['存本SHA256']==catalog[k]['存本SHA256'] and x['署名']==catalog[k]['署名'],k)
+        require(x['存本SHA256']==(prior69 if k=='2257-02' else catalog[k]['存本SHA256']) and x['署名']==catalog[k]['署名'],k)
         start=1
         for group in (sub,more):
             for i,q in enumerate(group,1):
@@ -3665,6 +3676,60 @@ def main():
     require(set(released)=={k for k,x in batch.items()if x['分类']=='A'},'068公开范围')
     for k,x in released.items():
         require(x['选本SHA256']==batch[k]['存本SHA256'] and x['公开范围']=='仅公开书目' and x['分章复验数']==batch[k]['分件数'] and x['附录复验数']==batch[k]['附录数'],k)
+    batch=by_id(read('review-069.csv'))
+    parts69=read('chapters-069.csv')
+    aux69=read('annex-069.csv')
+    require((len(batch),len(parts69),len(aux69))==(3,16,3),'069篇目')
+    require(sum(r['分类']=='A' for r in batch.values())==2,'069开工')
+    for k,x in batch.items():
+        sub=[q for q in parts69 if q['编号']==k]
+        more=[q for q in aux69 if q['编号']==k]
+        require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
+        require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
+        require(x['存本SHA256']==catalog[k]['存本SHA256'] and x['署名']==catalog[k]['署名'],k)
+        start=1
+        for group in (sub,more):
+            for i,q in enumerate(group,1):
+                require(int(q['顺序'])==i and re.fullmatch('[a-f0-9]{64}',q['SHA256']) and q['来源'].startswith('https://'),k)
+                if group is sub:
+                    require(int(q['起行'])==start<=int(q['止行']),k)
+                    start=int(q['止行'])+1
+    e69=by_id(read('editions-069.csv'))
+    require(len(e69)==3 and len(read('edits-069.csv'))==11,'069校记')
+    for k,x in e69.items():
+        require(x['整理字符']==batch[k]['非空白字符'],k)
+        require(x['整理SHA256']==batch[k]['存本SHA256'],k)
+    require(set(by_id(read('project-069.csv')))==set(batch),'069制作核查')
+    require(len(read('witnesses-069.csv'))==20,'069来源')
+    require(sum(int(x['非空白字符'])for x in batch.values()if x['分类']=='A')==4548,'069开工字数')
+
+
+    queue=by_id(read('queue-069.csv'))
+    require(set(queue)=={x['编号']for x in read('queue-068.csv')if x['068批末']=='待核'}|{'2275'},'069承接')
+    require(len(queue)==63 and {k for k,x in queue.items() if x['069批末']!='待核'}=={'2257-02'},'069待核')
+    require(sum(x['指定快照待核']=='是' and x['069批末']=='待核' for x in queue.values())==58,'069快照')
+    require(Counter(x['编号']for x in read('names-069.csv'))=={k:11 for k in batch},'069项目核查')
+    require(set(batch)==set(e69) and batch['2275']['分类']=='B','069编号')
+    for k in ('2257-02','2275'):
+        require(queue[k]['069批末']==batch[k]['可开始制作'] and queue[k]['版本指纹']==batch[k]['存本SHA256'][:12],k)
+    for name,n in [('release',27),('consul',24),('play',51),('trial',6),('court',136),('hearing',25),('report',17),('legacy',3)]:
+        require(len(read(name+'-069.csv'))==n,name)
+    pp=read('play-069.csv')
+    require([(int(x['选本行']),int(x['北朝行']),int(x['镜像行']))for x in pp]==[(j,j+75,j+71)for j in range(1,102,2)],'069台词')
+    edge=41
+    for i,x in enumerate(read('consul-069.csv')):
+        require(int(x['北朝起字'])==edge+1 and int(x['现行'])==2*i+1 and int(x['旧行'])==2*i+3,'069领事分段')
+        edge=int(x['北朝止字'])
+    require(edge==3340 and [int(x['存本起行'])for x in read('trial-069.csv')]==[1,45,85,121,215,265],'069段界')
+    released=by_id(read('release-additions-069.csv'))
+    require(set(released)=={k for k,x in batch.items()if x['分类']=='A'},'069公开范围')
+    for k,x in released.items():
+        require(x['选本SHA256']==batch[k]['存本SHA256'] and x['公开范围']=='仅公开书目' and x['分章复验数']==batch[k]['分件数'] and x['附录复验数']==batch[k]['附录数'],k)
+    posts=read('posts-069.csv')
+    require([x['原PID']for x in posts]==['10129607', '10129610', '10129641', '11392410', '11392480', '11516735', '11520979', '11543425', '594701', '9258889', '11342350'],'069原发')
+    loc=read('positions-069.csv')
+    require(len(loc)==17 and all(re.fullmatch('[a-f0-9]{64}',x['SHA256']) for x in loc),'069原字段')
+    require(len({x['编号']for x in loc if x['编号'] in queue and queue[x['编号']]['本批处理']=='核原发字段'})==9,'069核原帖')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
