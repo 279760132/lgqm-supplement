@@ -288,6 +288,15 @@ def main():
         require(k not in editions and r['基线SHA256']==checks[k]['原存本SHA256'] and r['归一SHA256']==checks[k]['归一SHA256'],k)
         require(r['整理SHA256']==catalog[k]['存本SHA256'],k)
         editions[k]=r
+    e65=by_id(read('editions-065.csv'))
+    require(set(e65)=={'2565','2625','2257-01','2257-02','N0094','2501','2607'},'065选本')
+    for k,r in e65.items():
+        if k in ('2565','2625'):
+            require(editions[k]['整理SHA256']==r['基线SHA256'] and editions[k]['整理字符']==r['基线字符'],k)
+        else:
+            require(k not in editions and r['基线SHA256']==checks[k]['原存本SHA256'] and r['归一SHA256']==checks[k]['归一SHA256'],k)
+        require(r['整理SHA256']==catalog[k]['存本SHA256'],k)
+        editions[k]=r
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -715,7 +724,7 @@ def main():
     loc={}
     for k,n in expected.items():
         e=e13[k]
-        require(e['基线SHA256']==checks[k]['原存本SHA256'] and e['整理SHA256']==catalog[k]['存本SHA256'],k)
+        require(e['基线SHA256']==checks[k]['原存本SHA256'] and e['整理SHA256']==(e65[k]['基线SHA256'] if k in ('2565','2625') else catalog[k]['存本SHA256']),k)
         seq=[x for x in ch13 if x['编号']==k]
         require([int(x['顺序']) for x in seq]==list(range(1,n+1)),k)
         require(sum(int(x['整理字符'])for x in seq)==int(e['整理字符']),k)
@@ -3432,6 +3441,49 @@ def main():
     require(batch['S0035']['存本SHA256']==checks['S0035']['原存本SHA256'],'064首卷')
     released=by_id(read('release-additions-064.csv'))
     require(set(released)=={k for k,x in batch.items()if x['分类']=='A'},'064公开范围')
+    for k,x in released.items():
+        require(x['选本SHA256']==batch[k]['存本SHA256'] and x['公开范围']=='仅公开书目' and x['分章复验数']==batch[k]['分件数'] and x['附录复验数']==batch[k]['附录数'],k)
+    batch=by_id(read('review-065.csv'))
+    parts65=read('chapters-065.csv')
+    aux65=read('annex-065.csv')
+    require((len(batch),len(parts65),len(aux65))==(8,26,6),'065篇目')
+    require(sum(r['分类']=='A' for r in batch.values())==5,'065开工')
+    for k,x in batch.items():
+        sub=[q for q in parts65 if q['编号']==k]
+        more=[q for q in aux65 if q['编号']==k]
+        require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
+        require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
+        require(x['存本SHA256']==catalog[k]['存本SHA256'] and x['署名']==catalog[k]['署名'],k)
+        start=1
+        for group in (sub,more):
+            for i,q in enumerate(group,1):
+                require(int(q['顺序'])==i and re.fullmatch('[a-f0-9]{64}',q['SHA256']) and q['来源'].startswith('https://'),k)
+                if group is sub:
+                    require(int(q['起行'])==start<=int(q['止行']),k)
+                    start=int(q['止行'])+1
+    e65=by_id(read('editions-065.csv'))
+    require(len(e65)==7 and len(read('edits-065.csv'))==11,'065校记')
+    for k,x in e65.items():
+        require(x['整理字符']==batch[k]['非空白字符'],k)
+        require(x['整理SHA256']==batch[k]['存本SHA256'],k)
+    require(set(by_id(read('project-065.csv')))==set(batch),'065制作核查')
+    require(len(read('witnesses-065.csv'))==26,'065来源')
+    require(sum(int(x['非空白字符'])for x in batch.values()if x['分类']=='A')==24854,'065开工字数')
+
+
+    queue=by_id(read('queue-065.csv'))
+    require(set(queue)=={x['编号']for x in read('queue-064.csv')if x['064批末']=='待核'},'065期初')
+    require(Counter(x['065批末'] for x in queue.values())=={'待核':64,'是':2},'065期初待核去向')
+    require(sum(x['指定快照待核']=='是' and x['065批末']=='待核' for x in queue.values())==60,'065快照')
+    require(Counter(x['编号']for x in read('names-065.csv'))=={k:11 for k in batch},'065项目核查')
+    require(set(batch)==set(e65)|{'2764'} and batch['2764']['存本SHA256']==by_id(read('review-015.csv'))['2764']['存本SHA256'],'065编号')
+    require({k for k,x in queue.items()if x['065批末']=='是'}=={'2565','2764'},'065复核')
+    require(batch['2257-02']['可开始制作']=='待核' and batch['2625']['分类']=='H','065暂缓')
+    for name,n in [('li-lines',288),('pending-lines',138),('pending-evidence',46),('pending-variants',5),('pending-projectvariant',2),('pending-source2764',3),('pending-allow2764',27),('pending-checks',3),('release',31)]:
+        require(len(read(name+'-065.csv'))==n,name)
+    require(len(read('attribution-N0094.csv'))==8,'回帖')
+    released=by_id(read('release-additions-065.csv'))
+    require(set(released)=={k for k,x in batch.items()if x['分类']=='A'},'065公开范围')
     for k,x in released.items():
         require(x['选本SHA256']==batch[k]['存本SHA256'] and x['公开范围']=='仅公开书目' and x['分章复验数']==batch[k]['分件数'] and x['附录复验数']==batch[k]['附录数'],k)
     import publish
