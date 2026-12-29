@@ -1,0 +1,29 @@
+﻿编号,顺序,分件名,非空白字符,SHA256,来源
+2158,1,下集预告,23,d37938c9d91144fad3357dc95fb8ce02279442edab21e8d854c293eb7c3a6b6c,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/538239.md#L50
+2158,2,合编对照稿，不另排,4027,7fd8e51d25a2f0eaadad2ac1dfa1a0c6b6ef101a56a0f7a44fe644cb9dd8876e,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%BC%8F%E6%B3%A2%E5%86%9B%E5%A4%A7%E9%99%86%E6%94%BB%E7%95%A5.txt
+2699,1,卷首说明,174,1166165757fb00876022fd4fdd0a991e95d49fd584a460cc457486a43f2488a8,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%AC%A6%E5%9C%B0%E7%A3%A8%E7%9A%84%E5%88%9D%E9%98%B5.txt
+2699,2,作者的话,1200,fb1d449511a0fcb2f5fa8d3507faeea7b7d27e53d9ec5e700e501c564ce90cb7,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%AC%A6%E5%9C%B0%E7%A3%A8%E7%9A%84%E5%88%9D%E9%98%B5.txt
+S0071,1,单发帖正文对照,5971,94234c3bff881abd62894f872c4788e56f1a30fca78b36010742de02b071fadf,https://lgqmonline.top/thread-22073-1-1.html#pid532651706
+S0071,2,作者回复,18,89514ddd013a0cb3393e4e816b3c49b7cdc808cdef6f96f99b8530c0b37d0f4d,https://lgqmonline.top/thread-22073-1-1.html#pid532651725
+S0071,3,作品馆校前第 99 行,59,191cb2d2b3c45ed325b140228d2aa566e7fae4dd0645a8aec6629b9690d9d30d,https://lgqmonline.top/plugin.php?id=novel:chapter&cid=455
+S0114,1,作者目录和分支说明,70,1eed35f12a205c0125762b2b6558567c7d5318ee438b0ef838443560aa5967ba,https://lgqmonline.top/thread-13352-1-1.html#pid532491476
+S0114,2,6、暗流涌动 · 附注,163,fb5a74087d1c3fc9a0c30419ebfd079f4f1cf34af74f23ae3183f4c7734e1736,https://lgqmonline.top/thread-13352-2-1.html#pid532507938
+S0114,3,7、议事 · 附注,20,4357c5db09591d0a019737dd074568894ee050b17b093f09fd1dc4f2fbf1b35d,https://lgqmonline.top/thread-13352-2-1.html#pid532598575
+S0114,4,量子玫瑰另写版 · 第 10 楼,674,11fecb3c2a6be6302e3f32b88f601c619f82a3f228ce740d3dff3df86b220a57,https://lgqmonline.top/thread-13352-1-1.html#pid532491536
+S0451,1,写作缘起,146,b23a2f7659a13bcbe5e232ceb83e1b45dd60549c1fd6f22dfdf59d0f453f3fc9,https://lgqmonline.top/thread-10486-1-1.html#pid532425120
+S0451,2,参考资料,44,a1382f21e34686c94c8c7c3630cce4c2220416bfabbf84183036980d32513094,https://lgqmonline.top/thread-10486-1-1.html#pid532425120
+S0451,3,完结感言,88,cfe48a95337eb5e98eb01c7f2da0696d74106d34ee2415cdb011fb24a7cd7a92,https://lgqmonline.top/thread-10486-3-1.html#pid532432171
+S0728,1,题名、推演出处及伦敦题记,48,79d2707523a09dbc0b727661c2e01e2a3845e04557e5fc738129fb96964a517a,https://github.com/lispc/lgqm/blob/ced18858d8ef3a1390ea4ebb9053b775ff23b9c4/notes/10-%E5%86%AC%E5%A4%9C%E4%BA%BA%E5%A3%B0%EF%BC%88%E5%B0%8F%E8%AF%B4%EF%BC%89.md#L1
+S0421,1,外链篇目,88,66a10db595404efbd7bc27a677696a12ddb9cd98171a6352e006093584306920,https://lgqmonline.top/thread-11341-1-1.html#pid532445471
+S0421,2,更新说明,170,ec6415ac7e005a4b02df81113d2325e9f70044ddca1745dcf2e343a706cb10b6,https://lgqmonline.top/thread-11341-1-1.html#pid532445478
+S0421,3,创作经验,353,6ef2332e4627446758d221c6a2c1a0e7819049f9908e8b9b3295f2799dab4c60,https://lgqmonline.top/thread-11341-1-1.html#pid532445489
+S0421,4,设想,205,2cd2747ea0b69f4c299c0f8fe259b69a8ea527d9b47617489618574cb7f213e4,https://lgqmonline.top/thread-11341-1-1.html#pid532445492
+S0032,1,一楼祭旗,93,e605c1af31904ec479355aa13273ab65bcde429a5d65ce6607bf69df126ecfa0,https://lgqmonline.top/thread-22304-1-1.html#pid532657696
+S0079,1,一楼祭旗,194,89cc8da8990c4cabe1385f1f0d6df868a404eb23d97f313ec22ec0e2c26d4f8c,https://lgqmonline.top/thread-21976-1-1.html#pid532649582
+S0079,2,注意：如果未经本人同意，请勿转载。,88,5c526a91fce73952644ef25b69de19b0b5c11126ab0e724788fb83c439c179ae,https://lgqmonline.top/thread-21976-1-1.html#pid532650073
+S0079,3,第六章：前传,977,ec9cbb149f0347e0df7f3e6980ef09461c41946fe7fde2a12860d32644d05122,https://lgqmonline.top/thread-21976-1-1.html#pid532649810
+S0079,4,不想写了，感觉好累，没什么意思,29,f6cc58da6d5abafa3bdbf9f8386ece3121d78094f8a7bf74300177cb776c1f95,https://lgqmonline.top/thread-21976-1-1.html#pid532649984
+S0400,1,作者说明及目录,126,afb5e438d80204986207d9530edf25e7a0dedcb177f5317bfcd4ea4e60870bb5,https://lgqmonline.top/thread-11570-1-1.html#pid532449805
+S0400,2,投稿与改版说明,27,47d1f785a98204ac6aba3ed53ef860d47d868bb3c21e40f870526e6e5383cd7a,https://lgqmonline.top/thread-11570-1-1.html#pid532449814
+S0400,3,作者说明人物方向,22,e073356bd1f05a4a5de40ccf4293e4d28cff8c7e5438f4477701a5b7134469ce,https://lgqmonline.top/thread-11570-1-1.html#pid532449878
+S0400,4,资料出处,72,cb98ec289f1ed193eeb8cc051868892d92a05557483cc80ce1915662631f9906,https://lgqmonline.top/thread-11570-1-1.html#pid532450646

@@ -106,6 +106,11 @@ def main():
         if k in editions:
             require(k in ('N0041','S0551','F15') and editions[k]['整理SHA256']==r['基线SHA256'],k)
         editions[k]=r
+    e38=by_id(read('editions-038.csv'))
+    require(set(e38)=={'2158','S0451'},'038校订项')
+    for k,r in e38.items():
+        require(editions[k]['整理SHA256']==r['基线SHA256'] and editions[k]['整理字符']==r['基线字符'],k)
+        editions[k]=r
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -651,7 +656,7 @@ def main():
         more=[q for q in aux15 if q['编号']==k]
         require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
         require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
-        require(x['存本SHA256']==(new27[k]['基线SHA256'] if k=='S0474' else catalog[k]['存本SHA256']) and x['署名']==catalog[k]['署名'],k)
+        require(x['存本SHA256']==(new27[k]['基线SHA256'] if k=='S0474' else catalog[k]['存本SHA256']) and x['署名']==('茶溪老妖' if k=='2491' else catalog[k]['署名']),k)
         start=1
         for group in (sub,more):
             for i,q in enumerate(group,1):
@@ -813,7 +818,7 @@ def main():
         more=[q for q in aux18 if q['编号']==k]
         require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
         require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
-        require(x['存本SHA256']==catalog[k]['存本SHA256'] and x['署名']==catalog[k]['署名'],k)
+        require(x['存本SHA256']==(editions[k]['基线SHA256'] if k=='S0451' else catalog[k]['存本SHA256']) and x['署名']==catalog[k]['署名'],k)
         start=1
         for group in (sub,more):
             for i,q in enumerate(group,1):
@@ -1182,7 +1187,7 @@ def main():
         more=[q for q in aux26 if q['编号']==k]
         require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
         require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
-        require(x['存本SHA256']==catalog[k]['存本SHA256'] and x['署名']==catalog[k]['署名'],k)
+        require(x['存本SHA256']==(editions[k]['基线SHA256'] if k=='2158' else catalog[k]['存本SHA256']) and x['署名']==catalog[k]['署名'],k)
         start=1
         for group in (sub,more):
             for i,q in enumerate(group,1):
@@ -1791,6 +1796,52 @@ def main():
     require([x['选本分件SHA256']for x in read('release-037.csv')]==[x['SHA256']for x in read('chapters-025.csv')if x['编号']=='2136'] and len(read('release-037.csv'))==37,'037署名')
     released37=by_id(read('release-additions-037.csv'))
     require(set(released37)=={k for k,r in batch.items()if r['分类']=='A'} and all(x['选本SHA256']==batch[k]['存本SHA256'] and x['公开范围']=='仅公开书目'for k,x in released37.items()),'037书目')
+    batch=by_id(read('review-038.csv'))
+    parts38=read('chapters-038.csv')
+    aux38=read('annex-038.csv')
+    require((len(batch),len(parts38),len(aux38))==(22,82,28),'038篇目')
+    require(sum(r['分类']=='A' for r in batch.values())==9,'038开工')
+    for k,x in batch.items():
+        sub=[q for q in parts38 if q['编号']==k]
+        more=[q for q in aux38 if q['编号']==k]
+        require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
+        require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
+        require(x['存本SHA256']==catalog[k]['存本SHA256'] and x['署名']==catalog[k]['署名'],k)
+        start=1
+        for group in (sub,more):
+            for i,q in enumerate(group,1):
+                require(int(q['顺序'])==i and re.fullmatch('[a-f0-9]{64}',q['SHA256']) and q['来源'].startswith('https://'),k)
+                if group is sub:
+                    require(int(q['起行'])==start<=int(q['止行']),k)
+                    start=int(q['止行'])+1
+    e38=by_id(read('editions-038.csv'))
+    require(len(e38)==2 and len(read('edits-038.csv'))==2,'038校记')
+    for k,x in e38.items():
+        previous=(e26 if k=='2158' else e18)[k]
+        require(x['基线SHA256']==previous['整理SHA256'] and x['基线字符']==previous['整理字符'],k)
+        require(x['整理SHA256']==batch[k]['存本SHA256'],k)
+    require(set(by_id(read('project-038.csv')))==set(batch),'038制作核查')
+    require(len(read('witnesses-038.csv'))==57,'038来源')
+    require(sum(int(x['非空白字符'])for x in batch.values()if x['分类']=='A' and x['编号'] not in {'2108','2491','2591','2879'})==33233,'038开工字数')
+    require(Counter(x['分类']for x in batch.values())=={'A':9,'B':3,'D':4,'H':6},'038分类')
+    queue=by_id(read('queue-038.csv'))
+    require(set(queue)=={x['编号']for x in read('queue-037.csv')if x['037批末']=='待核'},'038期初')
+    require(len(queue)==170 and Counter(x['038批末']for x in queue.values())=={'是':5,'否':10,'待核':155},'038变更')
+    require(sum(x['指定快照待核']=='是' and x['038批末']=='待核' for x in queue.values())==140,'038快照')
+    require(len(set(queue)&set(batch))==18 and sum(x['本批处理']=='本批实核'for x in queue.values())==20,'038待核')
+    require(all(queue[k]['038批末']==x['可开始制作'] and queue[k]['版本指纹']==x['存本SHA256'][:12] for k,x in batch.items()if k in queue),'038核准')
+    for k in ('S0094','S0730'):
+        require(queue[k]['038批末']=='否' and not queue[k]['版本指纹'] and catalog[k]['云端存档']=='仅线索',k)
+    require({(r['编号'],r['对照']):r['对照SHA256']for r in read('parallel-038.csv')}=={(r['编号'],r['版本']):r['SHA256']for r in read('witnesses-038.csv')},'038异本')
+    releases=read('release-038.csv')
+    signed={'2108','2491','2591','2879'}
+    require({x['编号']for x in releases}==signed and len(releases)==15,'038署名')
+    for k in signed:
+        require(released33[k]['选本SHA256']==batch[k]['存本SHA256'],k)
+        require([x['分段SHA256']for x in releases if x['编号']==k]==[x['SHA256']for x in parts38 if x['编号']==k],k)
+        require(all(x['该段署名'] in batch[k]['署名'] for x in releases if x['编号']==k),k)
+    released38=by_id(read('release-additions-038.csv'))
+    require(set(released38)=={k for k,r in batch.items()if r['分类']=='A'}-signed and all(x['选本SHA256']==batch[k]['存本SHA256'] and x['公开范围']=='仅公开书目'for k,x in released38.items()),'038书目')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
