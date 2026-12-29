@@ -1,0 +1,10 @@
+﻿编号,顺序,分件名,非空白字符,SHA256,来源
+2066,1,文内题署,10,13b4fbfb4af6512e4800e49b35b843c75fe2c0e84e6333ef92a1316381682c87,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%89%E5%8F%89%E6%88%9F%E4%BA%8B%E4%BB%B6%E8%A7%A3%E5%AF%86.txt#L37-L37
+2066,2,图注,16,37c2cfd158f0a0a48d0da025e9e2f9c4424a8957744fa6e6c29d540f7c86ecac,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%89%E5%8F%89%E6%88%9F%E4%BA%8B%E4%BB%B6%E8%A7%A3%E5%AF%86.txt#L70-L70
+2246,1,附录,221,c8e30862a888cfe6b2afaa2e1a49cab9ca2f54144ba001b43587029da3aabd36,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%8F%91%E5%8A%A8%E6%9C%BA%E8%A1%8C%E5%8A%A8%E6%95%85%E4%BA%8B%E4%B8%80%E5%88%99.txt
+F06,1,记者署名,18,78ece48e176dc63c3b6c46a74a4425a86a4521350c2fc1880bba5989d501b7f4,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%90%AF%E6%98%8E%E7%A4%BE.txt#L611-L611
+F13,1,作者说明 · 1056,40,443def6e4ee8bdf0fc17d7aed483e71f567eefeaaa4abb843d2800c8722043d1,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/537331.md#L1056
+F13,2,作者说明 · 1792,41,838a21719e714657efa8207d4ad71bcc421a49959710f38f98e5103ac4d83c10,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/537331.md#L1792
+F17,1,路编社署名及电头,23,4f81144675e411d5c049c4a918521f8c952f1d081868e6d9516bbcae5e55ae41,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%B7%AF%E8%BE%B9%E7%A4%BE.txt#L545-L546
+F18,1,第一节作者、原站题录和连载状态,143,398d9d0b6415dfee0ba1206b1055954090ac29a9da64c28cc7714302fcacab2f,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%BE%B3%E5%AE%8B%E5%AE%A3%E4%BC%A0%E5%8F%A3.txt#L16-L26
+S0800,1,声明所附前篇索引,75,9499c9717c140da6cf973d53eb963a200e99da24a25f304fde8298573d434a7c,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%B7%AF%E8%BE%B9%E7%A4%BE.txt#L1191-L1193

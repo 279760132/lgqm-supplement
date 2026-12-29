@@ -1,0 +1,8 @@
+﻿编号,校前位置,校后处理,依据,来源
+2066,1、33、35,题署与图注分别另存，35去两份相同图注,旧70图注在72开头复现，其后调查叙事保留,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%89%E5%8F%89%E6%88%9F%E4%BA%8B%E4%BB%B6%E8%A7%A3%E5%AF%86.txt#L70-L74
+2066,39至61,模板参数及另框引文仅记原位,正文结束后另起引用框,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%89%E5%8F%89%E6%88%9F%E4%BA%8B%E4%BB%B6%E8%A7%A3%E5%AF%86.txt#L76-L102
+2246,109第177至208字符,仅留原指针，演唱动作后收句,含母子的想象从第209字符起保留,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%8F%91%E5%8A%A8%E6%9C%BA%E8%A1%8C%E5%8A%A8%E6%95%85%E4%BA%8B%E4%B8%80%E5%88%99.txt#L150-L150
+F06,27首个闭引及以前,引唱位置单记，闭引后叙事完整保留,保留巡矿归来、齐唱动作及曲名,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%90%AF%E6%98%8E%E7%A4%BE.txt#L610-L610
+F18,卷首,补题辞和文内署名,原题辞模板,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%BE%B3%E5%AE%8B%E5%AE%A3%E4%BC%A0%E5%8F%A3.txt#L41-L45
+F18,旧选25后,接七段，存31至43,原页85至97，含正篇对照与广播记录,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%BE%B3%E5%AE%8B%E5%AE%A3%E4%BC%A0%E5%8F%A3.txt#L85-L97
+S0800,11,叠出的第二个昨夜去重，链接改留题名,原声明链接正是前一件号外，题名不改,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%8A%92%E6%9E%9C%E6%97%A5%E6%8A%A5%E2%80%94%E2%80%94%E4%BD%A0%E7%9A%84%E4%B8%B4%E9%AB%98%E6%96%B0%E8%B5%84%E8%AE%AF.txt#L314-L314
