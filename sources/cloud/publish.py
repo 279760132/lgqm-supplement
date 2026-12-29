@@ -40,6 +40,8 @@ def section(k, entry, book, tag, parts, extras):
     suffix = book['底稿依据'].rstrip('。')
     if suffix and note.rstrip('。').endswith(suffix):
         note = re.sub(r'\s*\d{3}复核。$', '', note.rstrip('。')[:-len(suffix)]).strip()
+    if tag in ('035','036') and note:
+        note = '历史记录，现行判定见核准依据。' + note
     lines = [f'## {k}', '', f"**{clean(entry['作品'])}**　{clean(entry['署名'])}", '',
              f"[作品来源]({entry['来源']}) · [第{tag}批](../review-{tag}.md) · [版本对照](../versions.csv) · [返回书目](README.md)", '',
              f"选本范围　{clean(entry['选用范围'])}　{count:,} 字　核稿日 {book['底稿核查日']}", '',
@@ -50,6 +52,10 @@ def section(k, entry, book, tag, parts, extras):
         lines.extend(['[核对作者旧名与转载范围](../release-034.md)', ''])
     if k == '2041':
         lines.extend(['[附录中YYYYY补写另归S0716](035.md#S0716)，本篇只读从天降鹰原作。', ''])
+    if tag == '036':
+        lines.extend(['[本批转载核查](../release-additions-036.csv) · [校订依据](../review-036.md)', ''])
+    if k == 'N0055':
+        lines.extend(['[与重开版第二部第五章对照](../address-036.csv)，同一讲话只排一次。', ''])
     if tag == '035':
         lines.extend(['[转载核查](../release-additions-035.csv) · [选本和分章依据](../review-035.md)', ''])
     if tag == '034':
@@ -109,7 +115,7 @@ def render():
              f'{len(records)} 项 · {n:,} 个正文分件 · {m:,} 件附录 · 选本共 {total:,} 个非空白字符', '',
              '按原编号打开条目，可查选本、署名、校记、分章、附录、来源和完整 SHA-256。分件按校读目录计，可能是跨楼的一部分或合并的几章。附录不计入选本总字数。', '',
              '公开库维护全部达标书目。[下载书目](../ready.csv) · [校订说明](../notes.md) · [制作状态](../../../production/list.csv)', '',
-             '本页只列底稿达标作品。排期请按制作总表过滤已制和待核范围。存档栏说明正文所在位置。[《弘光笔记》七题全文](../text/2390/README.md) · [逐号转载核查](../release-033.md) · [034 增补](../release-034.md) · [035 增补](../release-035.md)。', '',
+             '本页只列底稿达标作品。排期请按制作总表过滤已制和待核范围。存档栏说明正文所在位置。[《弘光笔记》七题全文](../text/2390/README.md) · [逐号转载核查](../release-033.md) · [034 增补](../release-034.md) · [035 增补](../release-035.md) · [036 增补](../release-036.md)。', '',
              '| 编号 | 作品 | 署名 | 分件 | 附录 | 字数 |', '|---|---|---|---:|---:|---:|']
     pages = {'README.md': intro + links}
     for tag, lines in by_batch.items():
