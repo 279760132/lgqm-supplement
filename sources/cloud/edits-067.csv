@@ -1,0 +1,5 @@
+﻿编号,原行,依据,来源
+N0096,7,第72行中文左引号对应的句末英文双引号统一为中文右引号，镜像66同原样,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/704196.md#L72-L72
+N0097,1,清除行尾空白，不改行内空格与原字,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/600308.md#L48-L48
+N0097,3,清除行尾空白，不改行内空格与原字,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/600308.md#L50-L50
+N0097,7,清除行尾空白，不改行内空格与原字,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/600308.md#L54-L54
