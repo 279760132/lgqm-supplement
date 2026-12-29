@@ -85,6 +85,10 @@ def main():
     for k,r in new32.items():
         require(k not in editions,k)
         editions[k]=r
+    new33=by_id(read('editions-033.csv'))
+    for k,r in new33.items():
+        require(k not in editions,k)
+        editions[k]=r
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -1511,6 +1515,66 @@ def main():
     for x in joins:
         require(int(x['合计归一字'])==int(x['归一字'])+int(x['衔接归一字']),'032跨楼字数')
         if x['衔接位置']:require(('2343',x['衔接SHA256']) in {(i,d) for (i,_),d in refs.items()},'032衔接')
+    batch=by_id(read('review-033.csv'))
+    parts33=read('chapters-033.csv')
+    aux33=read('annex-033.csv')
+    require((len(batch),len(parts33),len(aux33))==(14,56,18),'033篇目')
+    require(sum(r['分类']=='A' for r in batch.values())==6,'033开工')
+    for k,x in batch.items():
+        sub=[q for q in parts33 if q['编号']==k]
+        more=[q for q in aux33 if q['编号']==k]
+        require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
+        require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
+        require(x['存本SHA256']==catalog[k]['存本SHA256'] and x['署名']==catalog[k]['署名'],k)
+        start=1
+        for group in (sub,more):
+            for i,q in enumerate(group,1):
+                require(int(q['顺序'])==i and re.fullmatch('[a-f0-9]{64}',q['SHA256']) and q['来源'].startswith('https://'),k)
+                if group is sub:
+                    require(int(q['起行'])==start<=int(q['止行']),k)
+                    start=int(q['止行'])+1
+    e33=by_id(read('editions-033.csv'))
+    require(len(e33)==5 and len(read('edits-033.csv'))==85,'033校记')
+    for k,x in e33.items():
+        require(x['基线SHA256']==checks[k]['原存本SHA256'] and x['归一SHA256']==checks[k]['归一SHA256'],k)
+        require(x['整理SHA256']==batch[k]['存本SHA256'],k)
+    require(set(by_id(read('project-033.csv')))==set(batch),'033制作核查')
+    require(len(read('witnesses-033.csv'))==38,'033来源')
+    require(sum(int(x['非空白字符'])for x in batch.values()if x['分类']=='A')==98281,'033开工字数')
+    require(Counter(x['分类']for x in batch.values())=={'A':6,'B':3,'G':2,'D':3},'033类目')
+    queue=by_id(read('queue-033.csv'))
+    require(set(queue)=={x['编号'] for x in read('queue-032.csv') if x['032批末']=='待核'},'033期初')
+    require(len(queue)==202 and Counter(x['033批末']for x in queue.values())=={'是':3,'待核':199},'033变更')
+    require(sum(x['指定快照待核']=='是' and x['033批末']=='待核' for x in queue.values())==187,'033指定版本')
+    require(set(queue)&set(batch)=={'2637','2875','2869'},'033旧待核')
+    require(all(queue[k]['033批末']==r['可开始制作'] and queue[k]['版本指纹']==r['存本SHA256'][:12] for k,r in batch.items() if k in queue),'033待核判定')
+    located=by_id(read('pending-033.csv'))
+    require(set(located)=={'2643','2666'} and all(x['既有存本SHA256'][:12]==queue[k]['版本指纹'] and queue[k]['033批末']=='待核'for k,x in located.items()),'033另核')
+    w33={(x['编号'],x['版本']):x['SHA256']for x in read('witnesses-033.csv')}
+    lim33=read('limits-033.csv')
+    require(len(lim33)==28 and {(x['编号'],x['章序'],x['起行'],x['章节SHA256'])for x in lim33}=={(x['编号'],x['顺序'],x['起行'],x['SHA256']) for x in parts33 if x['编号']in queue},'033章节')
+    loc33=read('locations-033.csv')
+    require(len(loc33)==49 and all(re.fullmatch('[a-f0-9]{64}',x['行文SHA256'])for x in loc33),'033选行')
+    posts33=read('posts-033.csv')
+    require(len(posts33)==14 and all(x['发文SHA256']in w33.values()for x in posts33),'033发文')
+    par33=read('parallel-033.csv')
+    require({(x['编号'],x['对照']):x['对照SHA256']for x in par33}==w33,'033异本')
+    require(any(x['编号']=='S0793' and x['对照'].startswith('北朝') and x['最长连续']=='638'for x in par33),'首班车')
+    released33=by_id(read('release-033.csv'))
+    source33=base/'text'/'2390'
+    book33=released33['2390']
+    require({k for k,r in released33.items() if r['公开范围']=='正文及分章'}=={'2390'},'033全文范围')
+    require(book33['证据位置'].endswith('33847.md#L1564-L1572'),'2390授权依据')
+    require('http://bbs.northdy.com/thread-33847-1-1.html' in (source33/'README.md').read_text(),'2390原帖')
+    pieces33=sorted((source33/'chapters').glob('*.txt'))
+    expected33=[x for x in read('chapters-024.csv') if x['编号']=='2390']
+    require(len(pieces33)==len(expected33)==7,'2390分章数量')
+    for i,(path,row) in enumerate(zip(pieces33,expected33),1):
+        require(path.name==f'{i:03}.txt' and hashlib.sha256(path.read_bytes()).hexdigest()==row['SHA256'],'2390分章')
+    manuscript33=(source33/'manuscript.txt').read_bytes()
+    require(manuscript33==b''.join(p.read_bytes()for p in pieces33),'2390重组')
+    require(hashlib.sha256(manuscript33).hexdigest()==book33['选本SHA256']=='ee3f2f1785162c96c9187b3a1bc324318be9b4e90ba3fd4e6a4cddf5a73965e6','2390整本')
+    require(len(''.join(manuscript33.decode().split()))==4213,'2390字数')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))

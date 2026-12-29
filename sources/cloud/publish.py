@@ -46,6 +46,8 @@ def section(k, entry, book, tag, parts, extras):
              f"核准依据　{clean(book['底稿依据'])}", '',
              *([f"校记　{clean(note)}", ''] if note and note != "原帖见 sources-019.csv。" else []),
              f"选本 SHA-256　`{digest}`", '']
+    if k == '2390':
+        lines.extend(['[完整选本及七个分章](../text/2390/README.md) · [原帖](http://bbs.northdy.com/thread-33847-1-1.html) · [转载许可](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/33847.md#L1564-L1572)', ''])
     if tag == '019' and k in group('sources-019.csv'):
         source, = group('sources-019.csv')[k]
         lines.extend([f"[原帖入口]({source['原始入口']}) · [存档定位](../sources-019.csv)", ''])
@@ -99,7 +101,7 @@ def render():
              f'{len(records)} 项 · {n:,} 个正文分件 · {m:,} 件附录 · 选本共 {total:,} 个非空白字符', '',
              '按原编号打开条目，可查选本、署名、校记、分章、附录、来源和完整 SHA-256。分件按校读目录计，可能是跨楼的一部分或合并的几章。附录不计入选本总字数。', '',
              '公开库维护全部达标书目。[下载书目](../ready.csv) · [校订说明](../notes.md) · [制作状态](../../../production/list.csv)', '',
-             '本页只列底稿达标作品。排期请按制作总表过滤已制和待核范围。公开全文须有相应转载依据，目前仅发布书目与校核信息。存档栏说明正文所在位置。', '',
+             '本页只列底稿达标作品。排期请按制作总表过滤已制和待核范围。存档栏说明正文所在位置。[《弘光笔记》七题全文](../text/2390/README.md) · [逐号转载核查](../release-033.md)。', '',
              '| 编号 | 作品 | 署名 | 分件 | 附录 | 字数 |', '|---|---|---|---:|---:|---:|']
     pages = {'README.md': intro + links}
     for tag, lines in by_batch.items():

@@ -146,3 +146,7 @@ N0045、N0047、N0052保留改写范围疑问。未查得可公开整篇转载�
 核对原书库历史分支，2557的旧页在hugo分支仍出自a4f7b338，不能用相同存本补字。按书名和遮字附近词组检索GitHub，未取得不同的正文。2395的[推荐帖](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/712662.md#L286)回链旧页，[投票行](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/753128.md#L416)仅列题名票数。北朝备份未收11424、39137、39953三个路径，分别对应2092、2677、2927。沿用已记录的原站访问限制。
 
 本轮核对北朝、资料库、分章库和公众号备份的远端HEAD，与现有d8efbfb、d739be8、2df8c88、9b48763相符。2226[作者同意转发北朝](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/721989.md#L12)，未推定为公开库全文转载授权。2081作者自称开源同人，现有说明未具体列明全文转载条件。
+
+## 033 · 旧页、北朝和转载条件
+
+用[旧页行号](locations-033.csv)与北朝存档复核三篇报刊稿。S0794第十幅图注与文件名不合，未据图名改文。三部连载的[14条发文](posts-033.csv)只证明存档范围，未见后文不能认定完结。旧有限制继续记录。检索同人备份的未核命中不计收稿。2390有作者明确答复，按原帖地址[随文标注](text/2390/README.md)。其他达标稿见[转载核查](release-033.md)。
