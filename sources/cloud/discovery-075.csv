@@ -1,0 +1,4 @@
+﻿编号,项目,来源,SHA256,指纹口径
+S0831,北朝预赛第二组第37题,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/753128.md#L216-L216,36ed603f8f37f22eccc0718406af2d844a39496db164d573e26210c432a9617f,按UTF-8单行含尾换行
+S0831,投票同源镜像,https://github.com/lzjluzijie/lgqm-sjk/blob/d739be8b7104ac65f39880cc9f0e01a2737dcb7a/content/9025/753128.md#L200-L200,e3c16a324578bb5f3e8942463bb5a40e934c70f168e013edb95cccb926c2c05a,按UTF-8单行含尾换行
+S0831,官坛备份目录第14页,https://lgqmonline.top/thread-974-1-1.html,9842ed236ec387c7f6f496b623d1e97f795d53bc741c5ebf637eea9634717f0c,主题号、题名、链接、列表页四列，以制表符分隔，含尾换行
