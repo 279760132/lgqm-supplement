@@ -1,0 +1,59 @@
+﻿编号,顺序,分件名,非空白字符,SHA256,来源
+2394,1,分隔另存,14,ef594f2ee32828de7c58f68de31f85717f65cc53419512878415d060cd60e1eb,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%BC%A0%E5%BA%94%E5%AE%B8%E7%9A%84%E6%97%A5%E8%AE%B0%E6%91%98%E8%A6%81.txt#L27
+2394,2,第三题前分隔,16,ae74c6ec75fc433da25a1da8bfcdf3f7d71a13fcc5fbb65a9a31b3e36b8aa830,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%BC%A0%E5%BA%94%E5%AE%B8%E7%9A%84%E6%97%A5%E8%AE%B0%E6%91%98%E8%A6%81.txt#L125-L125
+S0003,1,第一章原发布标记,23,3585c6f52af77e561be7531dc87aaeeff67e1cb1e693e101faf3d734421514ef,https://lgqmonline.top/thread-22310-1-1.html#pid532657906
+S0003,2,作者开篇说明,364,8bb2c24b7a245cb8e604feca20dd032c60255d6003aeb8b542671195a27a88ab,https://lgqmonline.top/thread-22310-1-1.html#pid532657905
+S0003,3,作者另站发布说明,33,437b9ad600f8fbfa821d8e356d1451c137ea865160e7cd4b21d2febe91d9e02c,https://lgqmonline.top/thread-22310-2-1.html#pid532658656
+S0003,4,后记,507,b41d5ff95ea766dad737d24583029bf2cff68a9a37f3b26acdcc49073c7b9bd6,https://lgqmonline.top/thread-22310-4-1.html#pid532665186
+S0238,1,作者说明和原目录,718,44e7ec71c9bbcbd821906bfc57e5ecde77cc961918a70a92b39b8c4374f5ae47,https://lgqmonline.top/thread-9838-1-1.html#pid532405326
+S0238,2,引子 不速之客 · 注释,76,6d869ed5945ec8b60c2719cc1b53d8e9da0787832c00042f7195b02994e139dc,https://lgqmonline.top/thread-9838-1-1.html#pid532405327
+S0238,3,第一章 西洋画作 · 注释,77,94df3119601e9ab9a6537816904ee9151f4a756f627b0eef6cacdb629a93144a,https://lgqmonline.top/thread-9838-1-1.html#pid532405329
+S0238,4,第二章 可疑之人 · 注释,288,4cc028bc3cb6677ee6ac05155d6ed0a9d804decd2ee3c89dc6705e1db8352482,https://lgqmonline.top/thread-9838-1-1.html#pid532405670
+S0238,5,第三章 举目无家 · 注释,189,be6071654e3c2a190c2dd1d83b8eac1c21441edae239c0a9ea73bbf4bfb14f57,https://lgqmonline.top/thread-9838-2-1.html#pid532406357
+S0238,6,第四章 戒严前夕 · 注释,81,2b0bdc461afb9eb5d9a53ff7d14ba6725cb46a2fffa567041ed0d5a24ac69db0,https://lgqmonline.top/thread-9838-2-1.html#pid532407271
+S0238,7,第五章附言,12,d8222b1477b7d9b5c311f0714c6d4b7aab05883164130d4bbe787c6f4eaf916d,https://lgqmonline.top/thread-9838-3-1.html#pid532407994
+S0238,8,第六章 山穷水尽 · 注释,172,0f140961087b6aedba19ded525636e79dbefd748e9ccc3f95fdf2e40f63901f1,https://lgqmonline.top/thread-9838-3-1.html#pid532409370
+S0238,9,第七章 文山会海 · 注释,176,8f38dfd37f3f1bead69c32793c5aeac8a179c220c15b1a40ad37a53b442c1659,https://lgqmonline.top/thread-9838-3-1.html#pid532409504
+S0238,10,第九章 作何答复 · 注释,217,9b6d1d9f99b6140c74d65dfc5fce3d9c7be80e319098569d68e0e8ffae38f47a,https://lgqmonline.top/thread-9838-3-1.html#pid532410164
+S0238,11,第十章 变故陡生 · 注释,43,8addd1e0e4cc599cd27334c62dacdac3e2513660f66470b92b004baf1edeb75d,https://lgqmonline.top/thread-9838-4-1.html#pid532410840
+S0238,12,第十一章 爱别离苦 · 注释,815,73ba8eb6d7c0c6c21bed7faf9859476fa68bd0b61ce34a18ca8e09b585ab2df9,https://lgqmonline.top/thread-9838-4-1.html#pid532412438
+S0238,13,第十二章 买舟东下 · 注释,51,b13744c65790e01aa29dd514863d433e46335e5e7a74155cc31968627a3403e5,https://lgqmonline.top/thread-9838-5-1.html#pid532413476
+S0238,14,第十三章 君知命否 · 注释,258,145e31e691887c6c4fd81bf3d1715b66d4e85278ae4428e59815739ca1171b8c,https://lgqmonline.top/thread-9838-5-1.html#pid532413836
+S0238,15,第十四章 冤冤相报 · 注释,368,fc532600000fcb687b5c2fc3e719796a30a224b9e787a6c89bc7e9a7e50c8042,https://lgqmonline.top/thread-9838-5-1.html#pid532414799
+S0238,16,第十五章 最后致意 · 注释,334,5789a39fcb4394e924c495027f58516599cf61fb46ecbcaa9bea94e8d0aa71c1,https://lgqmonline.top/thread-9838-6-1.html#pid532415929
+S0238,17,第十六章 分道扬镳 · 注释,148,00538c26ca0c4b7cbabf5541f87f4cb1fb410c12db5beea05b71e5a42b744a38,https://lgqmonline.top/thread-9838-6-1.html#pid532418273
+S0238,18,终章 东岳山下 · 注释,389,8ad0734b7510919b1f5441be687199fdae8740b3a0383db8b4eaa8519bd263c4,https://lgqmonline.top/thread-9838-6-1.html#pid532418274
+S0238,19,终章附言,15,862663f6962d07ab44e1aafb89c37ab4a4a30e4a74ae2f72fc842821ed7e168b,https://lgqmonline.top/thread-9838-6-1.html#pid532418274
+S0238,20,作者附地图说明 · 仅文字,203,feeaffca6bba1f96ac3a60ce7c13dc67b4ae850bf89d3efbc0f4183d616fa985,https://lgqmonline.top/thread-9838-5-1.html#pid532413568
+S0238,21,阵营九宫格,187,0ae29456bf0eb1c92415002fa9dc1aa4818a16e03c6d6778e6db25cb1c6213af,https://lgqmonline.top/thread-9838-4-1.html#pid532410848
+S0238,22,小剧场之二末注,15,e553e0b4fd0dd84ec5bfd4d98679abec2a5b2d39b6bd09be11838b8796cdf7d4,https://lgqmonline.top/thread-9838-4-1.html#pid532411176
+S0254,1,末篇原注1至3,69,888477ee9f5d71af883f50333dc521e12265511006eebe354c188f862f2058da,https://lgqmonline.top/thread-16156-1-1.html#pid532560585
+S0254,2,原稿独立引唱占位,5,729ade4ebf4f709b74d93d59c1fdfbb190b2da5fccff1fed3b47f5d429b78234,https://lgqmonline.top/thread-16156-1-1.html#pid532553046
+S0254,3,原目录,119,9e36fe26d8ffc16ef94e7710b2631bd1f1fa1ca5234609c11ca28ce52c903f4b,https://lgqmonline.top/thread-16156-1-1.html#pid532550865
+S0254,4,关于1637式步枪 · 作者注,46,e64e0de8f49020f4807d5eca79101c3ca320c1025f5b0af19a72f86bee3e33df,https://lgqmonline.top/thread-16156-1-1.html#pid532551955
+S0254,5,关于和亲 · 作者注,24,3a2f35702db456212cc2bdaa37c01cbb3f60281ffc19ad8f6d466f378b86dcaa,https://lgqmonline.top/thread-16156-1-1.html#pid532553046
+S0254,6,关于辽东战局 · 作者注,169,9876b89b4775dda43848a260eba206ee2786acc70895007b4015d998063559c7,https://lgqmonline.top/thread-16156-2-1.html#pid532554572
+S0254,7,主攻方向【完结】 · 作者注,38,a56ba145d6f83944eb9a83393afb7d64a05809c11aa30169835125d786a25878,https://lgqmonline.top/thread-16156-3-1.html#pid532560585
+S0254,8,作者补充说明,298,bdabdd9de3d37edf16dee5e306a718eb42d4711abe5165181ce335216b0206e0,https://lgqmonline.top/thread-16156-3-1.html#pid532560674
+2385,1,都城与寿命说明,54,cc27ca21b7e383e586826600f13d4103efde142b767cee97a10e4eedbc4e3ae2,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%BB%BA%E7%AD%91%E5%A4%A7%E5%B8%88%E5%9B%9E%E5%BF%86%E5%BD%95.txt#L194-L197
+2594,1,第12题对照2258,37,b0131cb96de2a2b16fe5ed7ae2a69e86cf1c63a11dfb969e3dafe75c6bce2245,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%BE%B3%E5%AE%8B%E9%87%8E%E5%8F%B2%E7%B3%BB%E5%88%97.txt#L151-L153
+2594,2,第25题对照2597,181,14bab434655e7f0d6629ae63afaf7f40d04aec888a1c4a36cb7122f09bf03e44,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%BE%B3%E5%AE%8B%E9%87%8E%E5%8F%B2%E7%B3%BB%E5%88%97.txt#L280-L289
+2594,3,第26题前半对照2258,55,f232d0ec59a3691ae258d5a1c5ebd85ed524186802029dd72c67e70331ab1ed4,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%BE%B3%E5%AE%8B%E9%87%8E%E5%8F%B2%E7%B3%BB%E5%88%97.txt#L293-L295
+2594,4,第29题双星待补，整题单存,127,5d81051a1ebd77fe1ce0cac8fabba856c2eed0d7cf5d7e33a62110058cd15750,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%BE%B3%E5%AE%8B%E9%87%8E%E5%8F%B2%E7%B3%BB%E5%88%97.txt#L316-L318
+2898,1,戏拟简介,110,c847f599c8486067a61d33e49d4d4bbe9eb38b5931b35ea88f630cf94c1c9df3,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%BB%91%E9%87%91.txt#L168-L169
+2898,2,议决与预告,148,1413c8bbc05b7454fba880d5455d38f6f11e9dba2e76587a62e8e81c8ac6cc8f,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%BB%91%E9%87%91.txt#L171-L176
+2898,3,另一议决,128,1e0e6b25e344dcf7d425d78830b48288bd3e9ae8c50d6b1f2f9e669aae9ace1c,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%BB%91%E9%87%91.txt#L178-L178
+2898,4,末则,101,267326638fd685226c25c9b6caaf0f85b8fbffb49702c677bcbcdb6c4b4072e8,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%BB%91%E9%87%91.txt#L179-L179
+2899,1,二版作者提示,63,97868e1f87d4b0dd22973c68c94cfe1c57d3eb588762bad33d3a2d3ec516a4c1,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%BB%91%E9%87%91%EF%BC%88%E9%9D%9E%E6%8A%80%E6%9C%AF%E5%90%91%E7%9F%B3%E6%B2%B9%E5%BC%80%E5%8F%91%EF%BC%89.txt#L631-L631
+2899,2,作者提示及插图位置,356,2d69b11ef74fb08196ca84eb4cfa5be8c244b37cc768ba7ea5596f83cef3fa8d,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%BB%91%E9%87%91%EF%BC%88%E9%9D%9E%E6%8A%80%E6%9C%AF%E5%90%91%E7%9F%B3%E6%B2%B9%E5%BC%80%E5%8F%91%EF%BC%89.txt#L35-L40
+2899,3,一版第一章 出发,3061,077102594129bb6d3402af4f5f83f40b8472c09099c2c2fd63b5678ce0a0a3a3,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%BB%91%E9%87%91%EF%BC%88%E9%9D%9E%E6%8A%80%E6%9C%AF%E5%90%91%E7%9F%B3%E6%B2%B9%E5%BC%80%E5%8F%91%EF%BC%89.txt#L44-L85
+2899,4,一版第二章 加里曼丹岛的海岸,7391,81a053c52260b9e6710c8127c6296e3ef432f853659b1aaaa3199859d37d3070,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%BB%91%E9%87%91%EF%BC%88%E9%9D%9E%E6%8A%80%E6%9C%AF%E5%90%91%E7%9F%B3%E6%B2%B9%E5%BC%80%E5%8F%91%EF%BC%89.txt#L88-L300
+2899,5,一版第三章 荷兰人的商馆,5761,795d3fce12de8827028f4965318f698743e04597516e4b31080f36dc645cf4ab,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%BB%91%E9%87%91%EF%BC%88%E9%9D%9E%E6%8A%80%E6%9C%AF%E5%90%91%E7%9F%B3%E6%B2%B9%E5%BC%80%E5%8F%91%EF%BC%89.txt#L302-L477
+2899,6,一版第四章 林老五,2222,9fbf30e9207800969fee7956640323fc4079d9fa817feac90a2ae2c4207cda5c,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%BB%91%E9%87%91%EF%BC%88%E9%9D%9E%E6%8A%80%E6%9C%AF%E5%90%91%E7%9F%B3%E6%B2%B9%E5%BC%80%E5%8F%91%EF%BC%89.txt#L479-L513
+2899,7,一版第五章 诗里亚,3052,c373b2751a76d1f1755bd533cf130ac5fc65403dac9e0c9e6fb9b7323f89759b,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%BB%91%E9%87%91%EF%BC%88%E9%9D%9E%E6%8A%80%E6%9C%AF%E5%90%91%E7%9F%B3%E6%B2%B9%E5%BC%80%E5%8F%91%EF%BC%89.txt#L515-L613
+2899,8,一版图说,182,6b93275d73272156ce78b83248b73aa08ef5bf476031b5ac4ed669548a35760b,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%BB%91%E9%87%91%EF%BC%88%E9%9D%9E%E6%8A%80%E6%9C%AF%E5%90%91%E7%9F%B3%E6%B2%B9%E5%BC%80%E5%8F%91%EF%BC%89.txt#L615-L619
+2899,9,二版梗概,92,735376d8b6d1efecf31f44582a4442c3928c114341574b97b373dcc0d409e357,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%BB%91%E9%87%91%EF%BC%88%E9%9D%9E%E6%8A%80%E6%9C%AF%E5%90%91%E7%9F%B3%E6%B2%B9%E5%BC%80%E5%8F%91%EF%BC%89.txt#L621-L626
+2899,10,同楼错位复段,782,d95e7e7a6c9a1bdebfd926c6a676dd565c6e4fc00662125f6866aa33b5b92303,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%BB%91%E9%87%91%EF%BC%88%E9%9D%9E%E6%8A%80%E6%9C%AF%E5%90%91%E7%9F%B3%E6%B2%B9%E5%BC%80%E5%8F%91%EF%BC%89.txt#L1375-L1381
+2899,11,连续重句,25,a91dd46f1b959e6285723887f48110792209d07d66c320f97de4781afa3d499a,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%BB%91%E9%87%91%EF%BC%88%E9%9D%9E%E6%8A%80%E6%9C%AF%E5%90%91%E7%9F%B3%E6%B2%B9%E5%BC%80%E5%8F%91%EF%BC%89.txt#L1413-L1413
+2899,12,作者答后续1834,25,4a203efd31b148d7a92cb79347a1a1c77d786cb6940fbd34aba75822ceb527c4,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/675376.md#L1834
+2899,13,作者答后续1850,16,dc4ef40786b879ffaa671b1d5f8cc35aeb09de6d4ad297b2b953770d9a30d43d,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/675376.md#L1850
