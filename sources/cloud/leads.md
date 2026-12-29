@@ -2,6 +2,8 @@
 
 原 506 条逐号列示。505 条未归档对应正文。S0631 已定位旧版三篇，转到[已制表](excluded.csv)，仍需核官坛增量。原始标题、18 组目录和题注见[十四辑线索](../remaining-leads-14.md)。本批比对私库题录、制作表、补遗及北朝 5,400 条标题。单站限制只记站级，未逐帖访问。位置数含题注，不等同章数。
 
+073 共520条。新增[多铆蒸刚协会题录](discovery-073.csv)，未收正文。
+
 071 共519条。新增[常晓夫报告的题录与投票](discovery-071.csv)，未收正文。
 
 052 共518条。新增一条前作，原506条尚待取得对应正文505条。
@@ -11,6 +13,7 @@
 | 编号 | 作品 | 署名 | 平台 | 已知章数 | 完结情况 | 已采取操作与原记录 | 障碍 | 下一步 |
 |---|---|---|---|---|---|---|---|---|
 | S0826 | [常晓夫在元老院二十大上的秘密报告](https://lgqmonline.top/thread-875-1-1.html) | 一坛蒸馏水 | 官坛、灰机旧目录 | 未知 | 未知 | [北朝题录](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/707639.md#L376-L376)与[投票](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/753128.md#L502-L502)，备份目录第19页，核项目别名 | 仅有题录，官坛限制自动取帖 | 追作者公开异本或获准的原帖导出，核全篇边界 |
+| S0828 | [临高有意义的一天——在多铆蒸刚协会](https://lgqmonline.top/thread-894-1-1.html) | ziming zhang | 官坛、北朝目录 | 未知 | 未知 | [北朝题录](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/707639.md#L402-L402)与[投票](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/753128.md#L598-L598)，备份目录第18页，核项目别名 | 仅有题录，官坛限制自动取帖 | 追作者公开异本或获准的原帖导出，核全篇边界 |
 | S0816 | [高山岭气象中心](https://tieba.baidu.com/p/5008643478?pid=104909061105&cid=0#104909061105) | 哈哈哈plpo | 贴吧 | 未知 | 未知 | 2422卷首固定发文104909061105，北朝707639两处著录及753128投票。核2310与1010，均另作。见[核查](release-052.md) | 未取得独立正文，贴吧同站曾有验证 | 查作者旧备份、获准访问的原帖及历史修订 |
 | S0782 | [空中浩劫下期·海南航空256号班机](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%A9%BA%E4%B8%AD%E6%B5%A9%E5%8A%AB%E7%AC%AC1%E6%9C%9F%E2%80%94%E2%80%94%E6%8A%98%E6%96%AD%E7%9A%84%E4%B8%89%E5%8F%89%E6%88%9F.txt#L127) | tzx666 | 灰机旧页 | 未知 | 未证实发表 | 核卷2685末行、历史目录及公开备份 | 只有预告，没有单发稿 | 按作者、班机号及异题查后续原帖 |
 
