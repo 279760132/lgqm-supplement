@@ -1,0 +1,10 @@
+﻿编号,原行,依据,来源
+S0805,37,独立问句，75行答话自有引号，补问号和闭引,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%BC%AA%E6%98%8E%E6%94%BF%E6%B2%BB%E7%AC%91%E8%AF%9D.txt#L73-L73
+S0805,49,第三个说之后为同一人后半句，改开引,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%BC%AA%E6%98%8E%E6%94%BF%E6%B2%BB%E7%AC%91%E8%AF%9D.txt#L84-L84
+S0808,117,被打断的问话闭引方向,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E3%80%8A%E4%B8%B4%E9%AB%98%E5%90%AF%E6%98%8E%E3%80%8B%E5%8E%9F%E5%88%9B%E7%AC%91%E8%AF%9D.txt#L139-L139
+S0808,119,下一段独立拟声开引方向,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E3%80%8A%E4%B8%B4%E9%AB%98%E5%90%AF%E6%98%8E%E3%80%8B%E5%8E%9F%E5%88%9B%E7%AC%91%E8%AF%9D.txt#L141-L141
+S0808,669,本则末句补闭引，694另起第17则,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E3%80%8A%E4%B8%B4%E9%AB%98%E5%90%AF%E6%98%8E%E3%80%8B%E5%8E%9F%E5%88%9B%E7%AC%91%E8%AF%9D.txt#L690-L690
+S0807,55,对白内部引语或专名用单引,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%BC%AA%E6%98%8E%E6%94%BF%E6%B2%BB%E7%AC%91%E8%AF%9D.txt#L321-L321
+S0808,123,对白内部引语或专名用单引,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E3%80%8A%E4%B8%B4%E9%AB%98%E5%90%AF%E6%98%8E%E3%80%8B%E5%8E%9F%E5%88%9B%E7%AC%91%E8%AF%9D.txt#L144-L144
+S0808,339,对白内部引语或专名用单引,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E3%80%8A%E4%B8%B4%E9%AB%98%E5%90%AF%E6%98%8E%E3%80%8B%E5%8E%9F%E5%88%9B%E7%AC%91%E8%AF%9D.txt#L338-L338
+2450,95,旧130对存95第77字，秀琴发问，补正开引方向。,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%96%87%E4%B8%BB%E5%B8%AD%E8%A7%86%E5%AF%9F%E7%90%BC%E6%B6%AF%E5%8E%BF.txt#L130-L130

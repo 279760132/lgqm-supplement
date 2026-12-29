@@ -40,7 +40,7 @@ def section(k, entry, book, tag, parts, extras):
     suffix = book['底稿依据'].rstrip('。')
     if suffix and note.rstrip('。').endswith(suffix):
         note = re.sub(r'\s*\d{3}复核。$', '', note.rstrip('。')[:-len(suffix)]).strip()
-    if tag in ('035','036','037','038','039','040','041','042','043','044','045','046','047','048','049') and note:
+    if tag in ('035','036','037','038','039','040','041','042','043','044','045','046','047','048','049','050') and note:
         note = '历史记录，现行判定见核准依据。' + note
     lines = [f'## {k}', '', f"**{clean(entry['作品'])}**　{clean(entry['署名'])}", '',
              f"[作品来源]({entry['来源']}) · [第{tag}批](../review-{tag}.md) · [版本对照](../versions.csv) · [返回书目](README.md)", '',
@@ -72,6 +72,10 @@ def section(k, entry, book, tag, parts, extras):
         lines.extend(['[作者回帖与异本](../release-048.md) · [行段依据](../release-048.csv)', ''])
     if k in group('release-049.csv'):
         lines.extend(['[回帖与分章](../release-049.md) · [行段依据](../release-049.csv)', ''])
+    if k in group('release-050.csv'):
+        lines.extend(['[原稿补证](../release-050.md) · [行段依据](../release-050.csv)', ''])
+    if tag == '050':
+        lines.extend(['[转载核查](../release-additions-050.csv) · [核稿与分署](../review-050.md) · [分段](../boundaries-050.csv)', ''])
     if tag == '049':
         lines.extend(['[转载核查](../release-additions-049.csv) · [选本与分署](../review-049.md) · [附录边界](../boundaries-049.csv)', ''])
     if tag == '048':
@@ -168,7 +172,7 @@ def render():
              f'{len(records)} 项 · {n:,} 个正文分件 · {m:,} 件附录 · 选本共 {total:,} 个非空白字符', '',
              '按原编号打开条目，可查选本、署名、校记、分章、附录、来源和完整 SHA-256。分件按校读目录计，可能是跨楼的一部分或合并的几章。附录不计入选本总字数。', '',
              '公开库维护全部达标书目。[下载书目](../ready.csv) · [校订说明](../notes.md) · [制作状态](../../../production/list.csv)', '',
-             '本页只列底稿达标作品。排期请按制作总表过滤已制和待核范围。存档栏说明正文所在位置。[《弘光笔记》七题全文](../text/2390/README.md) · [逐号转载核查](../release-033.md) · [034 增补](../release-034.md) · [035 增补](../release-035.md) · [036 增补](../release-036.md) · [037 增补](../release-037.md) · [038 增补](../release-038.md) · [039 增补](../release-039.md) · [040 增补](../release-040.md) · [041 增补](../release-041.md) · [042 补署](../release-042.md) · [043 来源](../release-043.md) · [044 余差复验](../release-044.md) · [045 旧附编](../release-045.md) · [046 补署与异版](../release-046.md) · [047 续稿](../release-047.md) · [048 异本](../release-048.md) · [049 分署](../release-049.md)。', '',
+             '本页只列底稿达标作品。排期请按制作总表过滤已制和待核范围。存档栏说明正文所在位置。[《弘光笔记》七题全文](../text/2390/README.md) · [逐号转载核查](../release-033.md) · [034 增补](../release-034.md) · [035 增补](../release-035.md) · [036 增补](../release-036.md) · [037 增补](../release-037.md) · [038 增补](../release-038.md) · [039 增补](../release-039.md) · [040 增补](../release-040.md) · [041 增补](../release-041.md) · [042 补署](../release-042.md) · [043 来源](../release-043.md) · [044 余差复验](../release-044.md) · [045 旧附编](../release-045.md) · [046 补署与异版](../release-046.md) · [047 续稿](../release-047.md) · [048 异本](../release-048.md) · [049 分署](../release-049.md) · [050 补文](../release-050.md)。', '',
              '| 编号 | 作品 | 署名 | 分件 | 附录 | 字数 |', '|---|---|---|---:|---:|---:|']
     # 旧目录迁移。给第033批历史表保留可访问的目标，不增加选本数。
     for old, ids in [('013', ('2108','2591','2879')), ('015', ('2491',))]:
