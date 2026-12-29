@@ -43,8 +43,27 @@ def audit(cloud, archive):
     refs = re.findall(r'^\| \[([\w-]+)\]\((\d+)\.md#([\w-]+)\)', sections(cloud/'ready/README.md'), re.M)
     books = {k:tag for k,tag,anchor in refs if k.lower() == anchor.lower()}
     check(len(books) == len(refs) and books.keys() == ready.keys() == prod.keys(), '制作总表、达标表或编号链接不一致')
-    statements = indexed(rows(cloud/'release-033.csv') +
-                         [r for p in sorted(cloud.glob('release-additions-*.csv')) for r in rows(p)])
+    # 同一批必须唯一。后续批次的重校须能追溯到上一个选本。
+    statements = indexed(rows(cloud/'release-033.csv'))
+    for path in sorted(cloud.glob('release-additions-*.csv')):
+        tag = path.stem.split('-')[-1]
+        review = indexed(rows(cloud/f'review-{tag}.csv'))
+        changes = indexed(rows(cloud/f'editions-{tag}.csv'))
+        for k, item in indexed(rows(path)).items():
+            check(item['核稿批次'] == tag and review[k]['分类'] == 'A', k+' 核准批次')
+            check(item['选本SHA256'] == review[k]['存本SHA256'], k+' 选本与核稿不同')
+            if k in statements and statements[k]['选本SHA256'] != item['选本SHA256']:
+                check(changes[k]['基线SHA256'] == statements[k]['选本SHA256'] and
+                      changes[k]['整理SHA256'] == item['选本SHA256'], k+' 异版未衔接')
+            statements[k] = item
+        for k in review.keys() & statements.keys():
+            if review[k]['分类'] != 'A':
+                check(review[k]['可开始制作'] == '否' and
+                      statements[k]['公开范围'] == '仅公开书目', k+' 退出开工凭据')
+                check(changes[k]['基线SHA256'] == statements[k]['选本SHA256'] and
+                      changes[k]['整理SHA256'] == review[k]['存本SHA256'], k+' 退出前后版本')
+                del statements[k]
+    check(statements.keys() == books.keys(), '公开范围与达标清单不一致')
     public = {p.name for p in (cloud/'text').iterdir() if p.is_dir()}
     check(public == {k for k,v in statements.items() if v['公开范围'] == '正文及分章'}, '公开正文目录')
     stats = Counter()

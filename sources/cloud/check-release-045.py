@@ -45,7 +45,20 @@ def main():
         extra=rows(f'release-additions-{b:03}.csv')
         prior.extend(extra)
     base={r['编号']:r['选本SHA256'] for r in prior}
-    ready={r['编号']:r for r in rows('ready.csv')}
+    # 固定第044批末的目录，避免后续分件变化、版本更新和改列资料影响复验。
+    batch={r['编号']:r['核稿批次'] for r in prior}
+    ready={r['编号']:r for r in rows('project-013.csv')
+           if r['核查'] in ('首轮复核','新增通过')}
+    for b in range(14,45):
+        tag=f'{b:03}'
+        for row in rows(f'review-{tag}.csv'):
+            k=row['编号']
+            if row['分类']=='A':
+                ready[k]=row
+                batch[k]=tag
+            else:
+                ready.pop(k,None)
+    need(ready.keys()==base.keys(),'批前核准编号')
     need(len(prior)==len(base)==649 and not old_ids.intersection(base),'批前基线')
     need(all(k in ready and ready[k]['存本SHA256']==v for k,v in base.items()),'批前指纹')
     need({r['编号'] for r in prior if r['公开范围']=='正文及分章'}=={'2390'},'公开范围')
@@ -117,8 +130,6 @@ def main():
         def compare(raw,k):
             z=norm(raw.decode('utf-8-sig'))
             need(not any(z[i:i+15] in words for i in range(len(z)-14)),k+' 有待核同文')
-        directory=(root/'ready/README.md').read_text(encoding='utf-8')
-        batch=dict(re.findall(r'^\| \[([\w-]+)\]\((\d+)\.md#',directory,re.M))
         annexes={}
         count=0
         for k,h in base.items():
