@@ -1,0 +1,55 @@
+﻿编号,顺序,分件名,起行,止行,非空白字符,SHA256,来源
+2493,1,末路,1,143,7820,c8483fe63510a70948aaf791695a772cad877ead80aca546c83cdc0b90eddaff,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%9C%AB%E8%B7%AF.txt#L25
+2802,1,宴会厅,1,46,1696,5906a6bd8bd2fe51e2027ae7a3d5f9eb4e92c95863715dbbf4ed207b845ce5a7,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%B5%A4%E5%86%9B%E9%BB%91%E5%B0%94%E7%9A%84%E5%8F%AF%E8%80%BB%E4%B8%8B%E5%9C%BA%EF%BC%8C%E6%88%98%E4%BA%89%E5%BC%80%E5%A7%8B%EF%BC%81.txt#L28
+2802,2,攻城与抓捕,47,122,3471,c9e0f821737ab5d1da306ccffd52c3385491630b4f91fde8230fea110295ebcc,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%B5%A4%E5%86%9B%E9%BB%91%E5%B0%94%E7%9A%84%E5%8F%AF%E8%80%BB%E4%B8%8B%E5%9C%BA%EF%BC%8C%E6%88%98%E4%BA%89%E5%BC%80%E5%A7%8B%EF%BC%81.txt#L76
+2802,3,黑尔前身,123,181,2288,d099b520e1fcda24eb8869117b64c1167715e4f6afa05bbd08b3d43b5943636c,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%B5%A4%E5%86%9B%E9%BB%91%E5%B0%94%E7%9A%84%E5%8F%AF%E8%80%BB%E4%B8%8B%E5%9C%BA%EF%BC%8C%E6%88%98%E4%BA%89%E5%BC%80%E5%A7%8B%EF%BC%81.txt#L244
+S0081,1,愚人节,1,285,6327,f249e198c3b0b3c3edae4dc1cc19a898bdc5b898d831aa683c375287acfa59ee,https://lgqmonline.top/thread-22014-1-1.html#pid532650367
+S0615,1,绝密审讯记录一份（节选）,1,97,2368,79bb87bfb85b9b49c39e3221d8d5c831f9bf2b668f7fd7d8810c4eddc8298bb6,https://lgqmonline.top/thread-3415-1-1.html#pid532222487
+S0196,1,第一节,1,28,3197,25fde265965fe2d3e122f768be4f240d39cb024e802a865535b9df80339aabc7,https://lgqmonline.top/thread-20096-1-1.html#pid532611129
+S0196,2,第二节,29,60,4208,481e3e9c2ff2a8542fe50124e7701fd5e584ecc48d748544492fdf3d4fb78323,https://lgqmonline.top/thread-20096-1-1.html#pid532611149
+S0196,3,第三节,61,84,2738,eab5e7fc84c2607b09240d9b49647372c5f56cea98b3d4a84b3a2ad04eab5b91,https://lgqmonline.top/thread-20096-1-1.html#pid532611617
+S0196,4,第五节,85,126,4067,5e8c42736476b48fb7fb90acceafebb0e4ff72662526bf45f80a9af4af54f9a3,https://lgqmonline.top/thread-20096-1-1.html#pid532611993
+S0196,5,第六节,127,153,3317,aa98d5b42fd0733284a3d0aa1457683eb776fe0c0be6bb8ff05f3197e029526e,https://lgqmonline.top/thread-20096-2-1.html#pid532612216
+S0467,1,核工业的末路,1,80,2840,5bc8fdf12ada99b8b0eefec134618e92e46f339730ff23ca775679ace698bfac,https://lgqmonline.top/thread-10031-1-1.html#pid532411385
+S0467,2,虫洞辐射影响测量报告,81,144,1798,13628d79801f9885f49e2aa795c011b34728dfdddc8d968bba732bc1ab803424,https://lgqmonline.top/thread-10031-1-1.html#pid532412455
+S0467,3,研讨会,145,199,2931,8c5787fde58ef995e12a0e2bdda5ce59ca99540845ccf3da55846e43d96b5b29,https://lgqmonline.top/thread-10031-1-1.html#pid532412457
+S0604,1,段重武的经历,1,16,1968,0b850850fad4550d127f4a6b429a56d4385a5e0de856682ae7385c1f069f6b9e,https://lgqmonline.top/thread-3932-1-1.html#pid532240003
+S0604,2,第6楼,17,18,277,fa9904ba0e776b363036483ef338dbfde673c6d35fab5bbc562c0c9371b5f469,https://lgqmonline.top/thread-3932-1-1.html#pid532240857
+S0604,3,第7楼,19,20,347,25e68c96b7d98b41430595fd9f056df10d6c04f7f3e267e09fa1e70f8c947938,https://lgqmonline.top/thread-3932-1-1.html#pid532240860
+S0604,4,第8楼,21,24,326,88aa2f6bd155412a669e3e17486735373930d23a4fd03d58d7206a7efdde08f1,https://lgqmonline.top/thread-3932-1-1.html#pid532240861
+S0604,5,第11楼,25,36,1660,1542d03039ca2b3ef1f1859ed7a44c958f7214278bf7b646f203cea34c7f2a4c,https://lgqmonline.top/thread-3932-1-1.html#pid532241135
+S0604,6,第17楼,37,42,921,0af7984a5d081430d99fc42872b0a54cb8ba670529736a7276e6764aa94b5451,https://lgqmonline.top/thread-3932-1-1.html#pid532241433
+S0604,7,第19楼,43,43,748,4c1780ac0fae1944d1f95efbb1a660dbacb467e1bb11b498df1232819b2a477d,https://lgqmonline.top/thread-3932-1-1.html#pid532241443
+S0385,1,01 · 联勤案之洪璜楠番外,1,8,977,23c117ac6f03158263c3db5de33a17c7825329e651b185e60a0ef47e51979b8e,https://lgqmonline.top/thread-12408-1-1.html#pid532468277
+S0385,2,02,9,18,1188,11a59396b232b0892304a62fc33950286dfbec45d4e7e4ec82c327e5373d21d9,https://lgqmonline.top/thread-12408-1-1.html#pid532468311
+S0385,3,03,19,30,1111,3d713e873f495a8bed4596c95c58886315a168924535a196b705430c53dbee26,https://lgqmonline.top/thread-12408-1-1.html#pid532468378
+S0385,4,04,31,40,1310,632b609d3f8b18edfcf70ee976b82f37668f968c1333662263bcd38bc4abff34,https://lgqmonline.top/thread-12408-1-1.html#pid532468551
+S0385,5,05,41,55,2074,05bb1ae7d01853847213438401565ff204267934010f27191b0e449e5a6c2bfd,https://lgqmonline.top/thread-12408-2-1.html#pid532468973
+S0737,1,仪表车间,1,70,3242,ba1f5aa2b39aeb56ee1c59416ad346cd2df6fad654ff671cd7f564805d0bfc82,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/733296.md#L34-L38
+S0737,2,小小梦想,71,158,3619,10eac0e589ad12fc728453de4c3614e09da1cd4b524af4e7fd668574f8fd356e,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/733296.md#L44-L130
+S0737,3,金相报告,159,237,2728,f893e3e8d92e0eae820a6e59280f526aa45acdae6ca5a62535ba4c288b5ac11b,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/733296.md#L136-L214
+2057,1,一只竹蜻蜓,1,13,543,10d656e3c9717aa6713ab40df155171ffe5a41c368ec3b19eee7b40f08cf2c6e,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/770208.md#L10-L30
+2191,1,重制版 · 写在前面,1,10,355,ce8e3845b18f691d65c3fc70bde4358d321490d63b2be40d7771cb2d7437633f,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%86%85%E7%87%83%E6%9C%BA%E7%9A%84%E5%85%88%E5%A3%B0.txt#L39
+2191,2,第一章 引子,11,34,1534,fca4284c71b2e9574390b67cf9791ac3b8231835b601cdac60f64165850d4711,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%86%85%E7%87%83%E6%9C%BA%E7%9A%84%E5%85%88%E5%A3%B0.txt#L49
+2191,3,第二章 出发,35,50,1515,11132cfedc598e3efc89ed0f7b4694a1df83c8ba9eec813934586882085b02bf,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%86%85%E7%87%83%E6%9C%BA%E7%9A%84%E5%85%88%E5%A3%B0.txt#L73
+2191,4,第三章 三轮车手老罗,51,66,1319,a4a065c065f3cfb37484556d09780df1c0c6a44f24b2566b8d959401ff596307,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%86%85%E7%87%83%E6%9C%BA%E7%9A%84%E5%85%88%E5%A3%B0.txt#L89
+2191,5,第四章 李赤骑的自行式平车,67,79,1050,f0d1c26c37a09bc8ad159514516d74a727c66776881a87d353547753be2997f6,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%86%85%E7%87%83%E6%9C%BA%E7%9A%84%E5%85%88%E5%A3%B0.txt#L103
+S0732,1,临高DNA实验室,1,7,569,eaf013ceee9f0f3f031e8f22591f57aaafecf9c59c824078da80382929bffda2,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/562469.md#L10-L22
+S0735,1,谁说女子不如男,1,47,1225,0882a32aefe9ffb6754dcd2de4aa68d21c00e3f8e970d6db64bcfb825771f7d7,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/715761.md#L10-L56
+S0749,1,陆海军技术本部的诞生 · 续帖组1,1,2,526,fb47eebf4189dc1900c9caa0569e0f0da8f5737ce4486c75e3ad4a42968c3e3f,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/788577.md#L10-L14
+S0749,2,陆海军技术本部的诞生 · 续帖组2,3,4,239,8e3a3814478234961c7636b68aac699e767258ef4dd1ed5a12bebd38f28c7d8e,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/788577.md#L18-L22
+S0749,3,陆海军技术本部的诞生 · 续帖组3,5,11,513,f30ef78827ae7487602ab4cabf587127fe913fbfb775fd331943d513a8253eb5,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/788577.md#L56-L64
+S0750,1,一分钟的爱情,1,9,615,84d7669bd2b1f5e596cc7913996c94912297544bd7b773695a06884ac1de5079,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/794293.md#L16-L26
+S0751,1,穿越女在临高,1,9,617,fc03f3596c291e47f117fa8a8025b07abcff188c43d245157363669e9920849d,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/796354.md#L56-L68
+S0756,1,祗园日记,1,13,921,4e006c577d00ceebc4d2f990f279e5cfa0205ddd0830a9bfd5af1ff6fff9217d,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/710141.md#L10-L26
+S0760,1,血色1636，临高梦魇——反澳势力的反扑 · 续帖组1,1,26,1915,913c405eaee64090c1449b8db63aafb8689819f82774bb1f6fd6f8514c0db9d2,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/713159.md#L10-L38
+S0760,2,血色1636，临高梦魇——反澳势力的反扑 · 续帖组2,27,88,4496,476547784ce20e20fbf40ed7725409593e4d0ed087c40f22ec58f422b8352647,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/713159.md#L106-L166
+S0760,3,血色1636，临高梦魇——反澳势力的反扑 · 续帖组3,89,165,3740,c6972744075d4d24769355bcec00b803f25e7aaf01e53e400c499a8dd5529946,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/713159.md#L366-L402
+N0021,1,陆辉天的野望,1,4,350,f2ea2adbce1f2d6b7f759f8e53ba5315b8fc5b897532d64a3a685353e963eb66,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/39277.md#L4474
+N0021,2,海军坑爹办的年轻人,5,10,210,006f2df6252a4e6c44efe44f5a9ba8013c0d76020672c847ddb1296e5fafe950,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/39277.md#L4478
+N0021,3,我终于明白海陆之争是怎么来的了,11,14,455,9c11ae01fe68e5e6196b90f8a7742333716b13cc95407308f5dfc58d00dd47e4,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/39277.md#L4484
+N0021,4,陆辉天的风筝和海军陆战队的长弓阿帕奇,15,18,459,7da901236e5a26d545eafaccbc159fabe0a0685d9e6151409c641a74e0011fc6,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/39277.md#L4488
+N0021,5,放手去干吧,19,22,273,f8a3b677e86a8646d97b0ea67eea83401489557af8040ad7ee377c710a218205,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/39277.md#L4492
+N0021,6,长崎试飞,23,25,186,f30ed957355d8c76644f906b8f5f20746c321bcaa440e29db665f69c465ca5d6,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/39277.md#L4496
+N0054,1,元老办公室的秘书们（回帖拟题）,1,89,1406,ecd5cb7090c9772454bd44b93086cd2bd3ad807c3dd8c91396cfe5b6bb8cdecd,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/44271.md#L356-L444
+S0716,1,YYYYY补写,1,25,247,5a1ca8eb7f453d41738938b1f48a0d4d214f68f25ae58d650d0549c03eddf4f7,https://github.com/lpi/illuminelingao2/blob/8fefab13e37d8d71dcb0ee9e3fb4ee2b615937a0/chapters/00-extras-fanworks/002-%E7%AC%AC2%E7%AB%A0-%E8%8B%A5%E5%B9%B2%E5%A4%A7%E7%BB%93%E5%B1%80.md#L45-L64

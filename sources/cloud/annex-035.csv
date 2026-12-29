@@ -1,0 +1,32 @@
+﻿编号,顺序,分件名,非空白字符,SHA256,来源
+2493,1,作者自述,204,6a132865f41b9e6b0c05811a209820e38d499dad56f98abee413a18ede267959,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%9C%AB%E8%B7%AF.txt#L183
+2802,1,重复引句与解释,57,a300ddd3a4e14e8e547d9bff6ee7876beab1449ca79abbc079e915af517995fd,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%B5%A4%E5%86%9B%E9%BB%91%E5%B0%94%E7%9A%84%E5%8F%AF%E8%80%BB%E4%B8%8B%E5%9C%BA%EF%BC%8C%E6%88%98%E4%BA%89%E5%BC%80%E5%A7%8B%EF%BC%81.txt#L110-L112
+2802,2,左武卫将军回帖版,1082,2151794034eac0715fb06e73e163d65c1666ccd7dbfd50c61ef0be950c5e6cf7,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%B5%A4%E5%86%9B%E9%BB%91%E5%B0%94%E7%9A%84%E5%8F%AF%E8%80%BB%E4%B8%8B%E5%9C%BA%EF%BC%8C%E6%88%98%E4%BA%89%E5%BC%80%E5%A7%8B%EF%BC%81.txt#L309-L346
+S0081,1,作者发帖说明,35,6e28e444151cac0919cfd50ca3599b7e65cd93f2bacfb4c51e9befd0b88a79f1,https://lgqmonline.top/thread-22014-1-1.html#pid532650367
+S0615,1,作者说明与原链接,144,c59ac22c05c0c41631d5c69dddc7ceb00e333a34baa19112b32da0fc5022f17b,https://lgqmonline.top/thread-3415-1-1.html#pid532222487
+S0196,1,作废说明及重排目录,30,18ffa7fdae2fa481838d25049e301ad2f90cd5d427eeb1ac8bf8c176160d8160,https://lgqmonline.top/thread-20096-1-1.html#pid532611129
+S0196,2,第 12 楼作废声明,17,f02b934a91d26b239df50a67f085a401dfc91294f35d01c6c40d1711fe123084,https://lgqmonline.top/thread-20096-1-1.html#pid532611479
+S0196,3,第四节 · 附件一,787,7497e9da600eacd36d0532c814cee6702e387c7e83519f174dd000effd981e34,https://lgqmonline.top/thread-20096-1-1.html#pid532611772
+S0196,4,第四节 · 附件二,2485,7c7a015974ab14af98cd3484b9f143605c7447930a72f9de15cf62cadbf5495b,https://lgqmonline.top/thread-20096-1-1.html#pid532611772
+S0467,1,作者前言与目录,144,9b9774beddf66b4b103b86d2eee9d74ab2efb862ce6281c2d17a7a6aef7f82a6,https://lgqmonline.top/thread-10031-1-1.html#pid532411384
+S0467,2,作者设定说明,167,ec1a75a5fcb6b41fc2c1445286948ce52c2544b6a1db75838b61f333dfbdd5ee,https://lgqmonline.top/thread-10031-1-1.html#pid532412455
+S0604,1,开帖语,5,48b2374069725092be6354387bd2250da285eaa800f62d484306ec52b10ca7df,https://lgqmonline.top/thread-3932-1-1.html#pid532240003
+S0604,2,人物构想,174,237d5703fa39c06a56047b4c517f143dd8b7d4271efc7d60073be091ba43e471,https://lgqmonline.top/thread-3932-1-1.html#pid532241440
+S0604,3,补存素材,1098,b25e7ad328d32ab7f76319e9aed5d0afb5b9814983f8121889a49eb20b9fd725,https://lgqmonline.top/thread-3932-1-1.html#pid532242729
+S0604,4,进度说明,14,f6eb0d9c2a43c9a4af5a50f9a4390050537f97e5cb43b5013233dadbb5f7ea6a,https://lgqmonline.top/thread-3932-1-1.html#pid532256466
+S0385,1,作者说明,46,6f0c4c968bc855623c389caf1ecfce3af91ccd5dc134ae180793f6ca7edf7230,https://lgqmonline.top/thread-12408-1-1.html#pid532468277
+S0385,2,更新说明,32,8fe915a0138120ffdd228fe846140344124db15b132e879c8a5244576b4bbbe6,https://lgqmonline.top/thread-12408-1-1.html#pid532468380
+S0737,1,人物介绍,178,c341b77b30f352e467228497fdacb36e745dc48c6c7c9de14414d35d75631af9,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/733296.md#L10-L32
+2057,1,拟续说明,13,62900aa7fd9598d7a70006087f7f30707fbfc22fe2087aa2b3634698f101334e,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/770208.md#L68
+2191,1,初版 · 第一章 引子,1053,7f8e425f36de4860b18a598244a9ecd7582a7453e299f917c7bbf5b968a63c49,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%86%85%E7%87%83%E6%9C%BA%E7%9A%84%E5%85%88%E5%A3%B0.txt#L128
+2191,2,初版 · 第二章 老好人老罗,1042,5a44366ebbb5d00462bd43a2459fbb0872b268ed966f0f3a8bacbd3fc8c919ac,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%86%85%E7%87%83%E6%9C%BA%E7%9A%84%E5%85%88%E5%A3%B0.txt#L143
+2191,3,初版 · 第三章 从零开始的1马力,1028,f2977fd4fa451880afe9a8f3e60d73d83b87666efc976319175f0d2c236eb86f,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%86%85%E7%87%83%E6%9C%BA%E7%9A%84%E5%85%88%E5%A3%B0.txt#L161
+2191,4,初版 · 第四章　四轮自动车,1052,e395962b335b4a871002785feb7d7cfa7dd39cde2aa7503b81a29247d0980909,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%86%85%E7%87%83%E6%9C%BA%E7%9A%84%E5%85%88%E5%A3%B0.txt#L187
+S0732,1,附记,34,e912a900afadfaabc139b53e4983acf289a4171652664074a0fb55824486b913,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/562469.md#L22
+S0735,1,附记,136,72616c52b576ee62d0470fe3038cd72b095256877d05266fc286af979fc49d6d,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/715761.md#L62-L64
+S0750,1,卷首,41,7a20b4da2f8c474fa5f6f230ee54a696d0ebea0b66d0c41586b001981f86ed56,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/794293.md#L12
+S0751,1,后续说明,38,1df5ca6f480b608ef19939a0d87df0f1adb5c26821a0ca4e34329dc430ad1f99,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/796354.md#L260
+S0751,2,卷首,89,fc1c13c3927825799aeb8349ad887cdd22dae50f11e90d2a04ff12ac48d2790d,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/796354.md#L12-L16
+S0751,3,附记,60,e365960962add40351a8809295f4a4f017356280aa29fb76d4ce587bd78fc919,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/796354.md#L12-L16
+S0760,1,作者回应,332,f66758d31b8651cd9dd6067ee024b59c8e3f278b41148aed63f692b18550549d,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/713159.md#L322-L328
+N0021,1,作者说明,4,609968ea0bb89693a9b20d04983a1aa97fd18147dc66e7dd080f4fa698aab605,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/39277.md#L4472

@@ -156,3 +156,7 @@ N0045、N0047、N0052保留改写范围疑问。未查得可公开整篇转载�
 交叉检索北朝、资料库、公众号备份、分章库和同人仓库。2619《玻璃剑》[北朝目录第135项](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/613300.md#L282)仍指向贴吧3544534851。[旧目录](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/652460.md#L1144)报75.3千字，不能据此补第十节断句和十四节末段。[596826](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/596826.md#L10-L12)明示另作设定。2638《白发魔女·追忆篇》[第一回到第四回](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/594426.md#L100-L122)之间只有念力回帖，[旧目录](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/652460.md#L1506)报1.4千字，未提供二、三回。前者保持缺文，后者保持跳号待核。资料库同帖不作独立版本。
 
 《澳宋笑话数则》[旧页](<https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%BE%B3%E5%AE%8B%E7%AC%91%E8%AF%9D%E6%95%B0%E5%88%99.txt#L10-L26>)标注贴吧5583586506，未对有验证限制的站点重复取帖。只核旧页可见十六则。2618的[首帖与作者说明](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/136640.md#L4-L48)和旧页可交叉定位。六种署名的[转载依据](release-034.md)另列。
+
+## 035 · 检查镜像与旧帖
+
+北朝备份同源镜像不作独立版本。770684第7366行是作者谈及《新安惊变》，第7408行是引用，未补出第二十一节。753128为票选，不能补S0671。S0754未定位第八回，S0796未取得贴吧5583586506新分件。官坛按旧存固定发文号复核，未重新请求受限入口。[九项旧来源](source-only-035.csv)据历史题录、分段及异本记录复查，仅S0716补写经公开合本复验入选。
