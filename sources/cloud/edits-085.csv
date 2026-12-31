@@ -1,0 +1,10 @@
+﻿编号,校前行,依据,来源
+2288,23,刘翔话末补句号，闭引位置不变,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%A4%96%E5%8A%A1%E7%9C%81%E7%9A%84%E6%8F%92%E6%9B%B2.txt#L67-L67
+2288,65,淡出句末保留省略号，去其后重复句号,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%A4%96%E5%8A%A1%E7%9C%81%E7%9A%84%E6%8F%92%E6%9B%B2.txt#L111-L111
+2355,17,宣判后转当晚叙事，段末收引,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%B7%AB%E7%9B%85%E5%AE%A3%E5%88%A4.txt#L58-L60
+2355,31,更正命令的引号方向和句界,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%B7%AB%E7%9B%85%E5%AE%A3%E5%88%A4.txt#L74-L74
+2355,75,此段为叙述，删除无开引的闭引,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%B7%AB%E7%9B%85%E5%AE%A3%E5%88%A4.txt#L122-L122
+2355,77,交代来访对象后叙述转场，补闭引,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%B7%AB%E7%9B%85%E5%AE%A3%E5%88%A4.txt#L124-L128
+2902,11,句末逗号和两个句号归为一个句号，保留未完待续,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%BE%99%E5%B0%8F%E4%B8%83%EF%BC%88%E9%BE%99%E6%99%93%E7%90%A6%EF%BC%89%E6%97%A5%E8%AE%B0.txt#L52-L52
+S0845,1,首行征求意见另存，保留题签、日期占位和序言，去加粗标记,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/768146.md#L18-L18
+S0846,19,原帖30、32、34行同一句，接回断行，未补字,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/714685.md#L30-L34
