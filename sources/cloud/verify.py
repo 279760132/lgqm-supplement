@@ -377,6 +377,12 @@ def main():
         require(k not in editions and r['基线SHA256']==checks[k]['原存本SHA256'] and r['归一SHA256']==checks[k]['归一SHA256'],k)
         require(r['整理SHA256']==catalog[k]['存本SHA256'],k)
         editions[k]=r
+    e78=by_id(read('editions-078.csv'))
+    require(set(e78)=={'N0004-55','S0639','S0834','S0835'},'078选本')
+    for k,r in e78.items():
+        require(k not in editions and r['基线SHA256']==checks[k]['原存本SHA256'] and r['归一SHA256']==checks[k]['归一SHA256'],k)
+        require(r['整理SHA256']==catalog[k]['存本SHA256'],k)
+        editions[k]=r
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -4138,6 +4144,52 @@ def main():
     require(len(read('relay-077.csv'))==19 and len(read('f19-tables-077.csv'))==44 and len(read('figures-077.csv'))==5,'077核查')
     released=by_id(read('release-additions-077.csv'))
     require(set(released)=={k for k,x in batch.items()if x['分类']=='A'},'077公开范围')
+    for k,x in released.items():
+        require(x['选本SHA256']==batch[k]['存本SHA256'] and x['公开范围']=='仅公开书目' and x['分章复验数']==batch[k]['分件数'] and x['附录复验数']==batch[k]['附录数'],k)
+    batch=by_id(read('review-078.csv'))
+    parts78=read('chapters-078.csv')
+    aux78=read('annex-078.csv')
+    require((len(batch),len(parts78),len(aux78))==(4,12,6),'078篇目')
+    require(sum(r['分类']=='A' for r in batch.values())==2,'078开工')
+    for k,x in batch.items():
+        sub=[q for q in parts78 if q['编号']==k]
+        more=[q for q in aux78 if q['编号']==k]
+        require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
+        require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
+        require(x['存本SHA256']==catalog[k]['存本SHA256'] and x['署名']==catalog[k]['署名'],k)
+        start=1
+        for group in (sub,more):
+            for i,q in enumerate(group,1):
+                require(int(q['顺序'])==i and re.fullmatch('[a-f0-9]{64}',q['SHA256']) and q['来源'].startswith('https://'),k)
+                if group is sub:
+                    require(int(q['起行'])==start<=int(q['止行']),k)
+                    start=int(q['止行'])+1
+    e78=by_id(read('editions-078.csv'))
+    require(len(e78)==4 and len(read('edits-078.csv'))==28,'078校记')
+    for k,x in e78.items():
+        require(x['整理字符']==batch[k]['非空白字符'],k)
+        require(x['整理SHA256']==batch[k]['存本SHA256'],k)
+    require(set(by_id(read('project-078.csv')))==set(batch),'078制作核查')
+    require(len(read('witnesses-078.csv'))==21,'078来源')
+    require(sum(int(x['非空白字符'])for x in batch.values()if x['分类']=='A')==10708,'078开工字数')
+
+
+    queue=by_id(read('queue-078.csv'))
+    require(set(queue)=={x['编号']for x in read('queue-077.csv')if x['077批末']=='待核'},'078承接')
+    require(len(queue)==63 and all(x['078批末']=='待核'for x in queue.values()),'078待核')
+    require(sum(x['指定快照待核']=='是' for x in queue.values())==58,'078快照')
+    require(Counter(x['编号']for x in read('names-078.csv'))=={k:11 for k in batch},'078项目核查')
+    require(set(batch)==set(e78),'078编号')
+    require({k:r['分类'] for k,r in batch.items()}=={'N0004-55':'A','S0639':'B','S0834':'A','S0835':'G'},'078分级')
+    arc=read('jiangnan-078.csv')
+    require([int(x['章次'])for x in arc]==list(range(55,60)),'078章序')
+    require([int(x['发文头'])for x in arc]==[5278,5340,5378,5522,5554],'078楼序')
+    require([(int(x['旧稿起'])-4862,int(x['旧稿止'])-4862)for x in arc]==[(int(x['起行']),int(x['止行']))for x in parts78 if x['编号']=='N0004-55'],'078章界')
+    require([int(x['字位']) for x in read('forum-changes-078.csv')]==[86,90,158,163,225,230],'078第三回')
+    require([int(x['原序']) for x in read('forum-index-078.csv')]==list(range(1,42)),'078目录')
+    require(len(read('forum-endings-078.csv'))==17 and len(read('search-078.csv'))==8,'078查源')
+    released=by_id(read('release-additions-078.csv'))
+    require(set(released)=={k for k,x in batch.items()if x['分类']=='A'},'078公开范围')
     for k,x in released.items():
         require(x['选本SHA256']==batch[k]['存本SHA256'] and x['公开范围']=='仅公开书目' and x['分章复验数']==batch[k]['分件数'] and x['附录复验数']==batch[k]['附录数'],k)
     import publish
