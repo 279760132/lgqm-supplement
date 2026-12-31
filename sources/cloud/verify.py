@@ -416,6 +416,12 @@ def main():
         require(k not in editions and r['基线SHA256']==checks[k]['原存本SHA256'] and r['归一SHA256']==checks[k]['归一SHA256'],k)
         require(r['整理SHA256']==catalog[k]['存本SHA256'],k)
         editions[k]=r
+    e83=by_id(read('editions-083.csv'))
+    require(set(e83)==set('2208 2283 2325 2369 2507 2511 2576 2756 2783 S0842 S0843'.split()),'083选本')
+    for k,r in e83.items():
+        require(k not in editions and r['基线SHA256']==checks[k]['原存本SHA256'] and r['归一SHA256']==checks[k]['归一SHA256'],k)
+        require(r['整理SHA256']==catalog[k]['存本SHA256'],k)
+        editions[k]=r
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -4401,6 +4407,54 @@ def main():
     require({x['编号'] for x in queue.values() if x['本批处理']!='沿用旧记录'}=={x['编号']for x in read('early-082.csv')}|{'2846','2625'},'082实核待核项')
     released=by_id(read('release-additions-082.csv'))
     require(set(released)=={k for k,x in batch.items()if x['分类']=='A'},'082公开范围')
+    for k,x in released.items():
+        require(x['选本SHA256']==batch[k]['存本SHA256'] and x['公开范围']=='仅公开书目' and x['分章复验数']==batch[k]['分件数'] and x['附录复验数']==batch[k]['附录数'],k)
+    batch=by_id(read('review-083.csv'))
+    parts83=read('chapters-083.csv')
+    aux83=read('annex-083.csv')
+    require((len(batch),len(parts83),len(aux83))==(11,37,29),'083篇目')
+    require(sum(r['分类']=='A' for r in batch.values())==1,'083开工')
+    for k,x in batch.items():
+        sub=[q for q in parts83 if q['编号']==k]
+        more=[q for q in aux83 if q['编号']==k]
+        require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
+        require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
+        require(x['存本SHA256']==catalog[k]['存本SHA256'] and x['署名']==catalog[k]['署名'],k)
+        start=1
+        for group in (sub,more):
+            for i,q in enumerate(group,1):
+                require(int(q['顺序'])==i and re.fullmatch('[a-f0-9]{64}',q['SHA256']) and q['来源'].startswith('https://'),k)
+                if group is sub:
+                    require(int(q['起行'])==start<=int(q['止行']),k)
+                    start=int(q['止行'])+1
+    e83=by_id(read('editions-083.csv'))
+    require(len(e83)==11 and len(read('edits-083.csv'))==27,'083校记')
+    for k,x in e83.items():
+        require(x['整理字符']==batch[k]['非空白字符'],k)
+        require(x['整理SHA256']==batch[k]['存本SHA256'],k)
+    require(set(by_id(read('project-083.csv')))==set(batch),'083制作核查')
+    require(len(read('witnesses-083.csv'))==24,'083来源')
+    require(sum(int(x['非空白字符'])for x in batch.values()if x['分类']=='A')==680,'083开工字数')
+
+
+    queue=by_id(read('queue-083.csv'))
+    require(set(queue)=={x['编号']for x in read('queue-082.csv')if x['082批末']=='待核'},'083承接')
+    require(len(queue)==64 and all(x['083批末']=='待核'for x in queue.values()),'083待核')
+    require(sum(x['指定快照待核']=='是' for x in queue.values())==58,'083快照')
+    require(Counter(x['编号']for x in read('names-083.csv'))=={k:11 for k in batch},'083项目核查')
+    require(set(batch)==set(e83),'083编号')
+
+
+    require({k:r['分类'] for k,r in batch.items()}=={'2369':'A','2507':'C','2511':'G','S0842':'G','S0843':'G',**dict.fromkeys('2208 2283 2325 2576 2756 2783'.split(),'D')},'083分级')
+    require([len(read(n+'-083.csv')) for n in ['sequence','history','witness','search','joins','inventory','table','corrections','suez-edits','suez-english','suez-mask','suez-sources','stairs']]==[38,9,30,10,6,51,4,37,23,3,6,17,28],'083证据')
+    for x in read('history-083.csv'):
+        require(x['续校SHA256']==e83[x['编号']]['基线SHA256'],x['编号'])
+    for k in ['2325','2756']:
+        require([(x['原题'],x['续校起'],x['续校止']) for x in read('sequence-083.csv') if x['编号']==k and x['选本']=='主稿']==[(x['分件名'],x['起行'],x['止行'])for x in parts83 if x['编号']==k],k)
+    require({x['编号'] for x in queue.values() if x['本批处理']!='沿用旧记录'}=={'S0215','S0228','S0224','2294'},'083实核待核项')
+    require(catalog['S0844']['来源'].endswith('/3831879838') and catalog['S0844']['署名']=='三俗皇帝','083题录')
+    released=by_id(read('release-additions-083.csv'))
+    require(set(released)=={k for k,x in batch.items()if x['分类']=='A'},'083公开范围')
     for k,x in released.items():
         require(x['选本SHA256']==batch[k]['存本SHA256'] and x['公开范围']=='仅公开书目' and x['分章复验数']==batch[k]['分件数'] and x['附录复验数']==batch[k]['附录数'],k)
     import publish
