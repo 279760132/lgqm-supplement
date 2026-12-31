@@ -455,6 +455,12 @@ def main():
         require(k not in editions and r['基线SHA256']==checks[k]['原存本SHA256'] and r['归一SHA256']==checks[k]['归一SHA256'],k)
         require(r['整理SHA256']==catalog[k]['存本SHA256'],k)
         editions[k]=r
+    e88=by_id(read('editions-088.csv'))
+    require(set(e88)==set('2712 2823 2805 2332 2490 2544 2885 S0683-01 2804 2324'.split()),'088新增存稿')
+    for k,r in e88.items():
+        require(k not in editions and r['基线SHA256']==checks[k]['原存本SHA256'] and r['归一SHA256']==checks[k]['归一SHA256'],k)
+        require(r['整理SHA256']==catalog[k]['存本SHA256'],k)
+        editions[k]=r
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -4698,6 +4704,58 @@ def main():
     require(set(released)=={k for k,x in batch.items()if x['分类']=='A'},'087公开范围')
     for k,x in released.items():
         require(x['选本SHA256']==batch[k]['存本SHA256'] and x['公开范围']=='仅公开书目' and x['分章复验数']==batch[k]['分件数'] and x['附录复验数']==batch[k]['附录数'],k)
+    batch=by_id(read('review-088.csv'))
+    parts88=read('chapters-088.csv')
+    aux88=read('annex-088.csv')
+    require((len(batch),len(parts88),len(aux88))==(10,50,20),'088篇目')
+    require(sum(r['分类']=='A' for r in batch.values())==0,'088开工')
+    for k,x in batch.items():
+        sub=[q for q in parts88 if q['编号']==k]
+        more=[q for q in aux88 if q['编号']==k]
+        require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
+        require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
+        require(x['存本SHA256']==catalog[k]['存本SHA256'] and x['署名']==catalog[k]['署名'],k)
+        start=1
+        for group in (sub,more):
+            for i,q in enumerate(group,1):
+                require(int(q['顺序'])==i and re.fullmatch('[a-f0-9]{64}',q['SHA256']) and q['来源'].startswith('https://'),k)
+                if group is sub:
+                    require(int(q['起行'])==start<=int(q['止行']),k)
+                    start=int(q['止行'])+1
+    e88=by_id(read('editions-088.csv'))
+    require(len(e88)==10 and len(read('edits-088.csv'))==19,'088校记')
+    for k,x in e88.items():
+        require(x['整理字符']==batch[k]['非空白字符'],k)
+        require(x['整理SHA256']==batch[k]['存本SHA256'],k)
+    require(set(by_id(read('project-088.csv')))==set(batch),'088制作核查')
+    require(len(read('witnesses-088.csv'))==80,'088来源')
+    require(sum(int(x['非空白字符'])for x in batch.values()if x['分类']=='A')==0,'088开工字数')
+
+
+    queue=by_id(read('queue-088.csv'))
+    require(set(queue)=={x['编号']for x in read('queue-087.csv')if x['087批末']=='待核'},'088承接')
+    require(len(queue)==59 and all(x['088批末']=='待核'for x in queue.values()),'088待核')
+    require(sum(x['指定快照待核']=='是' for x in queue.values())==53,'088快照')
+    require(Counter(x['编号']for x in read('names-088.csv'))=={k:11 for k in batch},'088项目核查')
+    require(set(batch)==set(e88),'088编号')
+
+
+
+
+
+
+    require({k:r['分类'] for k,r in batch.items()}=={**dict.fromkeys('2712 2823 2805 2332 2490 2544 2885 S0683-01'.split(),'D'),'2804':'B','2324':'B'},'088分级')
+    require([len(read(n+'-088.csv'))for n in ('history','ranges','search','rights','aliases','notices','pending-images2804','pending-parts2804','pending-passages2804','pending-sources2632','pending-receipts','pending-blocknotes')]==[7,60,24,12,16,31,27,2,14,12,44,18],'088证据')
+    require({x['编号'] for x in queue.values() if x['本批处理']!='沿用旧记录'}==set('2804 2324 2795 2632 2144 2625 2654'.split()),'088实核待核项')
+    for x in read('history-088.csv'):
+        require(x['续校SHA256']==e88[x['编号']]['基线SHA256'],x['编号'])
+    blood=read('blood-088.csv')
+    require([int(r['次序'])for r in blood]==list(range(1,19)) and blood[-1]['原帖止']=='2778','088北朝十八段')
+    require(blood[12]['归一字符']=='1439' and blood[12]['归一SHA256']==checks['S0683']['归一SHA256'],'088选段')
+    require(len({(r['编号'],r['版本'])for r in read('witnesses-088.csv')})==80,'088对照件名')
+    require(sum(x['编号']=='2332' and x['归一命中并集']=='5084' and x['处理']=='正篇同文全留' for x in read('overlap-088.csv'))==1,'088同文')
+    require([r['来源'].split('#')[0] for r in parts88 if r['编号']=='2804']==[r['来源'].split('#')[0]for r in read('pending-parts2804-088.csv')],'088两季出处')
+    require(len({x['编号'] for x in read('search-088.csv')if x['编号']in original})==14,'088旧线索')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
