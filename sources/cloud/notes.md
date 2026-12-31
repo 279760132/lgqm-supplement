@@ -1135,3 +1135,11 @@ S0261第七件重段首遍另存，后续旧行号减16。旧稿与原分件未�
 - S0683-01　`287eefc99d0e0db586f30fcce916cad097da6039357845bff87607145dd9adfc`
 - 2804　`a060008e666ea55f441bd476c377517a8ff8730fe1d318255726a9396faeff32`
 - 2324　`5b1dafac5405b82270225c23282d408fe8f9a00ded9bd94b776bb4bb591bac1f`
+
+## 089 · [乙亥纪略与津廊案](review-089.md)
+
+[逐行校记](edits-089.csv)以089存本为准。2053沿027选本作一字编辑校读。第七案原注号保留在[位置表](cites-089.csv)，完整案注单列。瞭望校引号三处。
+
+- 2053　6149d6a5e84c025e338dbe6ce36d26af2c457bd6fbf8ffc946fdfe913e15b6ea
+- S0537-01　0f23e9e9f872472a1fffeddd6cd0ac2cde7a438967eec5cc00485ea7784abe54
+- 2579-07　da9cb36bfbcfe22c631b1784c26b917012bc0a5c93fd58e2f784aac79937ec34
