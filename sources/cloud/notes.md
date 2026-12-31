@@ -1019,3 +1019,12 @@ S0639第95行以第三件第21行为据，校三对内引号，原件及五回�
 - S0416　`304113fa0c5da9cc07cd2e69190e3c7def060e9008135435fe191d3ceb043bb7`
 - S0443　`5ecc453610107d64949e50bfc12f733d83cda0863b86c48f3f4d13d148a07d1b`
 - S0738　`a72dc805f250f51a6bbf9e6c3d7777116af20e92a0de77a277f93dbed198c18e`
+
+## 第080批
+
+S0836按两帖复核，2890留第四节及待续。2460-25校079选本第155、555行，旧版及十九件附录可核。S0358校五行八处。见[逐行校记](edits-080.csv)、[章段来源](chapters-080.csv)、[引号与分隔](changes-080.csv)、[两版四处](edition-080.csv)及[版本指纹](editions-080.csv)。
+
+- S0836　`a1fe630da01a304cc3a9c144ffd187fa230e34cb3c84657c8bbd1eedb17bbde6`
+- 2890　`18e546a4fbcfe5b182c7e2905bfe69f69f47d030ff9c92114eb41b0b562aaf31`
+- S0358　`14dbdc77e9c821f95bd504bbce6eb49f85aaac290726dd4b1c694cb173b5467a`
+- 2460-25　`3bfe4e0853e8dee965046cd84d9ca16aa35c41804d5fefffd08ba7acd426d960`
