@@ -1063,3 +1063,10 @@ S0796沿用034全文，S0768只改段界，2460-30保留无号小题与歌段定
 - 2756　`9ec5c77c8eb16592967423eac63e5203cbd90541b9f4e69afa04b0278771ede3`
 - S0842　`d298ff63ba1ee2bfb179bbb9dd3cb2ff1245c28c94823e8059800ea9928586cf`
 - S0843　`ff3bbeaada3b1adbdfdbcaa82152b2df160e2a8e65e975f47eff69dce517f8b5`
+
+## 084 · [旧选段与存卷](review-084.md)
+
+两卷校订均按原序分件，依据见[逐项对照](expansion-084.csv)。另存作者资料和早发重复段，未改题号或推补遮字。
+
+- 2557　`042d441e42fbe5d9ca7c8e85020b49d139bd9aeaa65adf3cb057c5a5d357959b`
+- 2512　`b81f8b749e2f60e53123410d8856ffaf53d91e7bf447d8175968f3c117e69e20`
