@@ -1,5 +1,7 @@
 # 临高启明 · 同人补遗书库
 
+**[阅读 760 项同人选本](sources/cloud/text/README.md)**　·　[全文与分章索引](sources/cloud/text/index.csv)　·　第 076 批，3,302 个正文分件
+
 [同人有声书制作进度总表](production/list.csv)　·　[分工与更新方法](production/README.md)
 
 云端收稿每批维护可开始制作、底稿版本及依据，制作端在完成音频、视频和 B 站投稿时分阶段回填。排重仅查本项目，外部音频不计入。运行 `python3 production/check.py` 核对编号及进度。

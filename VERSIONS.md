@@ -2,6 +2,14 @@
 
 [返回总目录](README.md)
 
+## 2026 年 12 月 31 日 · 第 076 批达标选本
+
+[连续阅读和分章目录](sources/cloud/text/README.md)按云端编号收录 760 项。沿用 2390 原有文件，新增 759 项。选本按第 076 批截止时的 [ready.csv](sources/cloud/ready.csv) 确定，字节和分件顺序以各批公开校验值为准。正文不含单独编目的附录、草稿及内部记录。原有卷号索引、各批核查结论及制作状态保留。已公开选本与分章的实际范围见[正文索引](sources/cloud/text/index.csv)，历史转载核查记录不作改写。
+
+运行 python3 -B sources/cloud/check_text.py 核验正文、分章与拼接结果。
+
+## 既有书库与历史对照
+
 - 基准为[公开图书馆主分支的固定版本](https://github.com/lzjluzijie/lgqm/tree/d0792c9149e555cbb346868e5d5db5d8b63b2bad/content)和[2020 年历史原稿](https://github.com/lzjluzijie/lgqm/tree/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext)。原书卷号沿用图书馆目录，新增卷号只用于本书库。
 - 23 卷合订本按原有纯文本提取规则从 958 个 Markdown 章节重建，比对章序、标题、正文和合订本字节。图片、脚注等排版差异请以原库为准。
 - 历史合订本按 Git 文件指纹核对。分章稿仅在正文完整匹配时外链。比较时忽略排版空白、零宽分隔、Wiki 链接及粗体标记，保留字词和标点。分章在合订本中连续出现时，链接定位到对应行段。

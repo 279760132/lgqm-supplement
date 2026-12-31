@@ -1,0 +1,15 @@
+# 北方特遣队在行动
+
+**ykmars**　·　2222　·　2,820 字　·　1 件
+
+[阅读完整正文](manuscript.txt)　·　[作品来源](<https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%8C%97%E6%96%B9%E7%89%B9%E9%81%A3%E9%98%9F%E5%9C%A8%E8%A1%8C%E5%8A%A8.txt>)　·　[校记与附录索引](../../ready/027.md#2222)　·　[全部作品](../README.md)
+
+选本范围　首篇 · 塞北调查与报告
+
+| 序 | 分件 | 字数 | 出处 |
+|---:|---|---:|---|
+| 1 | [塞北调查及报告](chapters/001.txt) | 2,820 | [原文](<https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%8C%97%E6%96%B9%E7%89%B9%E9%81%A3%E9%98%9F%E5%9C%A8%E8%A1%8C%E5%8A%A8.txt#L40-L78>) |
+
+分件按校读目录排序，依次拼接可还原完整正文。字数按非空白字符统计。
+
+[SHA-256 校验清单](SHA256SUMS)　·　[返回达标书目](../../ready/README.md)
