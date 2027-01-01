@@ -6993,6 +6993,9 @@ def main():
     require(set(by_id(read('queue-292.csv')))==set(by_id(read('queue-291.csv'))),'292待核')
     require(set(by_id(read('queue-293.csv')))==set(by_id(read('queue-292.csv'))),'293待核')
     require(len(read('nodes-293.csv'))==6 and len(read('node-places-293.csv'))==13,'293原文及校记')
+    require(len(read('chapters-294.csv'))==5 and sum(int(r['非空白字符'])for r in read('chapters-294.csv'))==1080,'294五件资料')
+    require(set(by_id(read('crosslinks-294.csv')))=={'S0471','S0506'},'294回帖')
+    require(set(by_id(read('queue-294.csv')))==set(by_id(read('queue-293.csv'))),'294待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
@@ -7051,6 +7054,7 @@ def main():
     for k in {x['编号']for x in r259}&original:refs[k].append('receipts-259.csv')
     for k in {x['编号']for x in r281}&original:refs[k].append('receipts-281.csv')
     for k in {x['编号']for x in r285}&original:refs[k].append('receipts-285.csv')
+    for k in {x['编号']for x in read('crosslinks-294.csv')}&original:refs[k].append('crosslinks-294.csv')
     for k,x in progress.items():
         require(x['类别']==catalog[k]['分类'] and x['作品']==catalog[k]['作品'],k)
         require(x['证据表']==('、'.join(refs[k]) or 'leads.md'),k)
