@@ -6727,6 +6727,9 @@ def main():
     r221=read('receipts-221.csv')
     require(len(r221)==25 and len({x['编号']for x in r221})==24 and sum(x['结果']=='已取公开快照'for x in r221)==1,'221线索')
     require(set(by_id(read('queue-221.csv')))==set(by_id(read('queue-220.csv'))),'221待核')
+    e222,=read('editions-222.csv')
+    require(e222['编号']=='S0060' and e222['整理SHA256']==catalog['S0060']['存本SHA256']==by_id(read('editions-211.csv'))['S0060']['整理SHA256'] and catalog['S0060']['分类']=='A','222选本')
+    require(set(by_id(read('queue-222.csv')))==set(by_id(read('queue-221.csv'))) - {'S0060'},'222待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
@@ -6766,10 +6769,11 @@ def main():
     for k in {x['编号']for x in r219}&original:refs[k].append('receipts-219.csv')
     for k in {x['编号']for x in r221}&original:refs[k].append('receipts-221.csv')
     refs['S0214'].append('review-221.csv')
+    refs['S0060'].append('review-222.csv')
     for k,x in progress.items():
         require(x['类别']==catalog[k]['分类'] and x['作品']==catalog[k]['作品'],k)
         require(x['证据表']==('、'.join(refs[k]) or 'leads.md'),k)
-        state='已取部分缺章' if k=='S0052' else '已取旧页连载' if k in ('S0095','S0157','S0214') or k in e122 or k in e138 or k in e142 or k=='S0555' or k in e148 or k in ('S0465','S0005') else '已取完篇待校' if k in ['S0724','S0054','S0060'] else '已取完篇并核准' if k=='S0722' else '已取连载两版' if k=='S0033' else '仅取得已制旧版' if k=='S0631' else '有专项核查记录' if refs[k] else '题录初筛'
+        state='已取部分缺章' if k=='S0052' else '已取旧页连载' if k in ('S0095','S0157','S0214') or k in e122 or k in e138 or k in e142 or k=='S0555' or k in e148 or k in ('S0465','S0005') else '已取完篇待校' if k in ['S0724','S0054'] else '已取完篇并核准' if k in ('S0722','S0060') else '已取连载两版' if k=='S0033' else '仅取得已制旧版' if k=='S0631' else '有专项核查记录' if refs[k] else '题录初筛'
         require(x['进度']==state,k)
     print(len(catalog), Counter(x['分类'] for x in catalog.values()), '未取',len(pending))
 
