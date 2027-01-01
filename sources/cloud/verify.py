@@ -6578,6 +6578,13 @@ def main():
     m197=by_id(read('transfer-197.csv'))
     require(set(m197)==set(by_id(read('scope-194.csv'))) and len(m197)==134 and not read('scope-197.csv'),'197迁移')
     require(sum(int(x['正文分件'])for x in m197.values())==337 and sum(int(x['非空白字符'])for x in m197.values())==397610,'197数量')
+    e198=by_id(read('editions-198.csv'))
+    require(set(e198)=={'2773','2748','2432','2582'} and all(r['整理SHA256']==checks[k]['原存本SHA256']for k,r in e198.items()),'198旧卷')
+    for name,n in [('chapters',4),('annex',2),('links',4),('edits',17),('ranges',8),('nodes',140),('credits',67),('cebu',11)]:
+        require(len(read(name+'-198.csv'))==n,'198'+name)
+    require(sum(int(r['非空白字符'])for r in read('chapters-198.csv'))==12277 and checks['2773']['正篇覆盖']=='914','198正文')
+    q198=by_id(read('queue-198.csv'))
+    require(set(q198)==set(q195) and {k for k in q198 if q198[k]['底稿依据']!=q195[k]['底稿依据']}=={'S0585'},'198复查')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
