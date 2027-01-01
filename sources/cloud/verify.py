@@ -6329,6 +6329,9 @@ def main():
     require(set(by_id(read('scope-153.csv')))==set(by_id(read('scope-152.csv')))|{'S0905','S0906'},'153转载范围')
     q153=by_id(read('queue-153.csv'))
     require(set(q153)==set(q151)|{'S0907-02'},'153待核')
+    q154=by_id(read('queue-154.csv'))
+    require(set(q154)==set(q153) and {k for k,x in q154.items() if x['底稿依据']!=q153[k]['底稿依据']}=={'S0049','S0897','S0768','S0907-02'},'154待核依据')
+    require(all(q154[k]['版本指纹']==q153[k]['版本指纹'] for k in q154) and len(read('orange-edits-154.csv'))==4 and len(read('crosspages-154.csv'))==112,'154指纹与对照')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
