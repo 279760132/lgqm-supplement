@@ -6848,6 +6848,10 @@ def main():
     require(set(by_id(read('queue-251.csv')))==set(by_id(read('queue-250.csv'))),'251待核')
     require(set(by_id(read('queue-252.csv')))==set(by_id(read('queue-251.csv'))),'252待核')
     require(len(read('prefaces-252.csv'))==25 and len(read('followup-252.csv'))==4,'252作者说明')
+    e253,=read('editions-253.csv')
+    require(catalog['2523']['分类']=='D' and e253['整理SHA256']==catalog['2523']['存本SHA256'] and len(read('serial-map-253.csv'))==31,'253连载')
+    require(len(read('chapters-253.csv'))==27 and sum(int(x['非空白字符'])for x in read('chapters-253.csv'))==39744 and len(read('annex-253.csv'))==24,'253目录')
+    require(set(by_id(read('queue-253.csv')))==set(by_id(read('queue-252.csv'))),'253待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
