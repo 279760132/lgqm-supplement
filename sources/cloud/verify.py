@@ -6412,6 +6412,13 @@ def main():
     fol172=read('three-coverage-172.csv')
     require(len(fol172)==95 and sum(bool(r['选本'])for r in fol172)==41 and {int(r['原序位'])for r in fol172 if r['选本']=='2178-11'}=={11,12,20,28,48},'172题序')
     require(len(read('chapters-172.csv'))==5 and len(read('annex-172.csv'))==1 and len(read('three-overlap-172.csv'))==28,'172分件')
+    q173=by_id(read('queue-173.csv'))
+    s173=by_id(read('slots-173.csv'))
+    require(set(q173)==set(q172) and {k for k in q173 if q173[k]['底稿依据']!=q172[k]['底稿依据']}==set(s173),'173原位')
+    require(len(s173)==23 and sum(int(r['原正文分件数'])for r in s173.values())==345 and all(r['未唯一对齐行数']=='0'for r in s173.values()),'173分件')
+    p173=read('places-173.csv')
+    require(len(p173)==113 and len({r['固定阅读位置']for r in p173})==56 and sum(r['比较']=='逐字同'for r in p173)==104,'173定位')
+    require(sum(x['回执批次']=='173'for x in read('receipts-173.csv'))==17 and len(read('title-173.csv'))==10,'173查档')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
