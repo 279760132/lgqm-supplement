@@ -1,6 +1,6 @@
 # 临高启明同人 · 达标选本
 
-第 302 批　·　941 项　·　3,798 个正文分件　·　7,664,639 个非空白字符
+第 304 批　·　943 项　·　3,807 个正文分件　·　7,684,361 个非空白字符
 
 选书名打开分章目录，选「全文」连续阅读。单篇、分卷和合集按原编号排列。各书保留原作者署名、出处和校记。
 
@@ -651,6 +651,8 @@
 | S0003 | [怒海争锋](S0003/README.md) | wudaixing | 277,692 | [全文](S0003/manuscript.txt) |
 | S0006 | [文德嗣羽化登仙记](S0006/README.md) | basicer007 | 5,256 | [全文](S0006/manuscript.txt) |
 | S0007 | [辽河行动](S0007/README.md) | nqstvqefcp | 54,402 | [全文](S0007/manuscript.txt) |
+| S0009-05 | [临高铁路二三事·修路风波](S0009-05/README.md) | 宁芜NingWu | 13,191 | [全文](S0009-05/manuscript.txt) |
+| S0009-11 | [临高铁路二三事·通勤改善计划](S0009-11/README.md) | 宁芜NingWu | 6,531 | [全文](S0009-11/manuscript.txt) |
 | S0009-SP | [越岭列车](S0009-SP/README.md) | 宁芜NingWu | 4,002 | [全文](S0009-SP/manuscript.txt) |
 | S0010 | [江南攻略之四——渗透](S0010/README.md) | school7 | 54,706 | [全文](S0010/manuscript.txt) |
 | S0011 | [岗上之云](S0011/README.md) | 邓子睿 | 44,256 | [全文](S0011/manuscript.txt) |
