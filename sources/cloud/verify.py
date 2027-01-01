@@ -6175,6 +6175,10 @@ def main():
     require([int(x['顺序'])for x in ch]==list(range(1,24)) and sum(int(x['非空白字符'])for x in ch)==38504,'123分章')
     require(len(read('annex-123.csv'))==7 and sum(int(x['非空白字符'])for x in read('annex-123.csv'))==2157,'123附录')
     require([len(read(z+'-123.csv')) for z in ('petn','petn22','petnimg')]==[23,20,7],'123定位')
+    q124=by_id(read('queue-124.csv'))
+    require(set(q124)==set(q123) and all(q124[k]['版本指纹']==x['版本指纹'] and q124[k]['124批末']=='待核' for k,x in q123.items()),'124待核')
+    require({k for k,x in q124.items() if x['底稿依据']!=q123[k]['底稿依据']}=={'2804','2846','2889','2818','2324','2665','2318'},'124七篇')
+    require([len(read(n+'-124.csv'))for n in ('huijipages','zhaogui','agui','masked')]==[8,27,87,17],'124图位与遮字')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
