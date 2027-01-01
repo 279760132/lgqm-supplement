@@ -6947,6 +6947,10 @@ def main():
     require(set(by_id(read('queue-276.csv')))==set(by_id(read('queue-275.csv'))),'276待核')
     require(set(by_id(read('queue-277.csv')))==set(by_id(read('queue-276.csv'))),'277待核')
     require(len(read('agui-277.csv'))==32 and [int(x['归一字数']) for x in read('agui-matches-277.csv')]==[18,74,26,38],'277对文')
+    e278,=read('editions-278.csv')
+    require(e278['编号']=='2530-02' and e278['整理SHA256']==catalog['2530-02']['存本SHA256'],'278李华梅的爱情')
+    require(len(read('chapters-278.csv'))==1 and len(read('painting-lines-278.csv'))==38 and len(read('painting-project-278.csv'))==14,'278李华梅的爱情分件')
+    require(set(by_id(read('queue-278.csv')))==set(by_id(read('queue-277.csv'))),'278待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
