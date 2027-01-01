@@ -6481,6 +6481,11 @@ def main():
     q182=by_id(read('queue-182.csv'))
     require(set(q182)==set(q180) and {k for k in q182 if q182[k]['底稿依据']!=q180[k]['底稿依据']}=={'2460-25'},'182问号')
     require(len(read('dialogue-182.csv'))==7 and len(read('figures-182.csv'))==107 and len(read('meeting-182.csv'))==16,'182出处')
+    e183=by_id(read('editions-183.csv'))
+    require(set(e183)=={'2239','2436','2856','2429','2900','2819'} and all(r['整理SHA256']==checks[k]['原存本SHA256'] for k,r in e183.items()),'183选本')
+    for name,n in [('edits',23),('annex',7),('chapters',33),('ranges',13),('nodes',624),('origins',19),('transfer',82)]:
+        require(len(read(name+'-183.csv'))==n,'183'+name)
+    require(sum(int(r['非空白字符']) for r in read('chapters-183.csv'))==59090 and checks['2239']['正篇覆盖']=='2456' and checks['2819']['正篇覆盖']=='149','183正文与同文')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
