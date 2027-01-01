@@ -113,6 +113,8 @@ def section(k, entry, book, tag, parts, extras):
         lines.extend(['[附篇及署名](../release-054.md) · [附篇分段](../boundaries-054.csv)', ''])
     if tag == '127':
         lines.extend(['[核稿依据](../review-127.md) · [转载范围](../release-additions-127.csv)', ''])
+    if tag == '128':
+        lines.extend(['[核稿依据](../review-128.md) · [转载范围](../release-additions-128.csv)', ''])
     if tag == '125':
         lines.extend(['[原帖与异文](../replies-125.md) · [转载范围](../release-additions-125.csv)', ''])
     if tag == '120':

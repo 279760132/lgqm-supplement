@@ -686,6 +686,11 @@ def main():
     require(e127['编号']=='2278-06-02' and e127['基线字符']==e114['2278-06-02']['整理字符']=='4025','127校前')
     require(e127['整理字符']=='4026' and e127['整理SHA256']=='949c2cadb5a507dcf5c602274945574deceb515a853ef810d86af75bdf63dd1d','127校后')
     editions['2278-06-02']=e127
+    e128=by_id(read('editions-128.csv'))
+    require(set(e128)=={'S0892','S0893'},'128新增')
+    for k,x in e128.items():
+        require(k not in editions and x['整理SHA256']==checks[k]['原存本SHA256']==catalog[k]['存本SHA256'] and x['归一SHA256']==checks[k]['归一SHA256'],k)
+        editions[k]=x
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -6214,6 +6219,10 @@ def main():
     r127,=read('review-127.csv')
     require(r127['分类']=='A' and r127['存本SHA256']==e127['整理SHA256']==read('chapters-127.csv')[0]['SHA256'],'127选本')
     require([len(read(n+'-127.csv'))for n in ('chapters','annex','mahjong','boundaries','names')]==[1,0,5,18,12],'127校记')
+    require(set(by_id(read('scope-128.csv')))==set(by_id(read('scope-127.csv')))|set(e128),'128转载范围')
+    require(set(by_id(read('release-additions-128.csv')))==set(e128)==set(by_id(read('review-128.csv'))),'128核准')
+    require([len(read(n+'-128.csv'))for n in ('chapters','annex','witnesses','names')]==[2,6,2,24],'128分件')
+    require([int(x['非空白字符'])for x in read('chapters-128.csv')]==[637,195] and sum(int(x['非空白字符'])for x in read('annex-128.csv'))==278,'128字数')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
