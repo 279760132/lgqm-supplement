@@ -6140,6 +6140,12 @@ def main():
     q120=by_id(read('queue-120.csv'))
     require(set(q120)==set(q118)|{'S0724'} and all(x['120批末']=='待核' for x in q120.values()),'120队列')
     require(set(by_id(read('scope-120.csv')))==set(scope119)|{'S0888'} and set(by_id(read('release-additions-120.csv')))=={'S0888'},'120转载')
+    q121=by_id(read('queue-121.csv'))
+    touched={k for k,x in q121.items()if x['本批处理']!='沿用旧记录'}
+    require(set(q121)==set(q120) and len(touched)==24 and all(r['121批末']=='待核'for r in q121.values()),'121待核')
+    require(touched=={x['编号']for x in read('wayback-121.csv')+read('snapshot-121.csv')},'121覆盖')
+    require(all(x['版本指纹']==q120[k]['版本指纹'] and x['底稿范围']==q120[k]['底稿范围'] for k,x in q121.items()),'121保留选本')
+    require(sum('HTTP 404' in x['结论'] for x in read('snapshot-121.csv'))==4,'121缺图')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
