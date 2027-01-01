@@ -6304,6 +6304,10 @@ def main():
     require(set(e148)=={'S0675','S0677','S0678','S0831'} and all(x['整理SHA256']==checks[k]['原存本SHA256']for k,x in e148.items()),'148指纹')
     require(Counter(x['编号']for x in read('chapters-148.csv'))=={'S0675':6,'S0677':3,'S0678':1,'S0831':2} and len(read('annex-148.csv'))==2 and sum(int(z['非空白字符'])for z in read('chapters-148.csv'))==15732,'148分件')
     require(int(e148['S0675']['基线字符'])-int(e148['S0675']['整理字符'])==156 and len(read('cheng-pairs-148.csv'))==11,'148重段与异署')
+    q149=by_id(read('queue-149.csv'))
+    require(set(q149)==set(q146)-{'S0883'} and len(q149)==55,'149待核')
+    require(set(by_id(read('scope-149.csv')))==set(by_id(read('scope-147.csv')))|{'S0883'},'149转载范围')
+    require(read('editions-149.csv')==[e110['S0883']] and len(read('bird-149.csv'))==7 and read('review-149.csv')[0]['分类']=='A','149原字')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))

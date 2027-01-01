@@ -145,7 +145,9 @@ def section(k, entry, book, tag, parts, extras):
         lines.extend(['[选本与校记](../review-112.md) · [分帖定位](../nanyang-112.csv) · [署名与许可](../rights-112.md)', ''])
     if tag == '111':
         lines.extend(['[选本与校记](../review-111.md) · [三版对照](../rights-111.md) · [转载范围](../release-additions-111.csv)', ''])
-    if tag == '110':
+    if tag == '110' and k == 'S0883':
+        lines.extend(['[开工依据](../review-149.md) · [原字核对](../bird-149.md) · [转载范围](../release-additions-149.csv)', ''])
+    elif tag == '110':
         lines.extend(['[选本与校记](../review-110.md) · [三版对照](../rights-110.md) · [转载范围](../release-additions-110.csv)', ''])
     if tag == '109':
         info = '[末联校读](../s0880-109.md)' if k == 'S0880' else '[末段校记](../lighter-109.csv)'
