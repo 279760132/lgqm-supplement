@@ -1,12 +1,12 @@
 # 临高启明同人 · 达标选本
 
-第 076 批　·　760 项　·　3,302 个正文分件　·　6,953,928 个非空白字符
+第 197 批　·　894 项　·　3,639 个正文分件　·　7,351,538 个非空白字符
 
 选书名打开分章目录，选「全文」连续阅读。单篇、分卷和合集按原编号排列。各书保留原作者署名、出处和校记。
 
 [下载索引](index.csv)　·　[核稿记录](../ready/README.md)　·　[制作进度](../../../production/list.csv)　·　[书库首页](../../../README.md)
 
-作品归原作者所有。本页记录收录范围，不代表作者授予其他用途的许可。历史版本与来源说明见各书校记。
+作品归原作者所有。本页记录收录范围，不代表作者授予其他用途的许可。历史版本与来源说明见各书校记。　[第197批转载范围与校验](../review-197.md)
 
 | 编号 | 作品 | 署名 | 字数 | 阅读 |
 |---|---|---|---:|---|
@@ -21,22 +21,27 @@
 | 2042 | [《初晴传》大结局：南海之死](2042/README.md) | 赵学浩 | 1,312 | [全文](2042/manuscript.txt) |
 | 2043 | [《新生活》周刊创刊](2043/README.md) | bonex / ziming zhang | 1,998 | [全文](2043/manuscript.txt) |
 | 2044 | [《澳宋春秋》4月号，肇庆解放专辑选文](2044/README.md) | 狂热祭司 | 11,282 | [全文](2044/manuscript.txt) |
+| 2050 | [分权](2050/README.md) | 从不搅局约翰牛 | 1,195 | [全文](2050/manuscript.txt) |
 | 2051 | [尚羽元老寄给萧子山关于土地改革的信](2051/README.md) | bart / 举个栗子 | 1,002 | [全文](2051/manuscript.txt) |
 | 2052 | [【娱乐向】对外情报局情报员回忆审判熊文灿](2052/README.md) | 翔龙 | 2,137 | [全文](2052/manuscript.txt) |
+| 2053 | [【明】乙亥粤海髡变纪略](2053/README.md) | filo2001 | 2,690 | [全文](2053/manuscript.txt) |
 | 2054 | [一个关于临高启明的梦](2054/README.md) | 王铁蛋不加儿话音 | 812 | [全文](2054/manuscript.txt) |
 | 2056 | [一个幸福美满的故事----柳小正总督强抢民女记](2056/README.md) | tr19821201 | 2,007 | [全文](2056/manuscript.txt) |
 | 2058 | [一场由临八股引发的血案](2058/README.md) | 十二月夜空 / 沉默夜空之歌 | 9,892 | [全文](2058/manuscript.txt) |
 | 2060 | [一天系列](2060/README.md) | adol | 38,661 | [全文](2060/manuscript.txt) |
 | 2063 | [七爷和七索](2063/README.md) | 骑马与打昏 | 880 | [全文](2063/manuscript.txt) |
+| 2064 | [万年龙套王启年的幸福生活](2064/README.md) | 高级西点 | 12,800 | [全文](2064/manuscript.txt) |
 | 2066 | [三叉戟事件解密](2066/README.md) | 薛定谔的猫DoA | 1,059 | [全文](2066/manuscript.txt) |
 | 2067 | [三打苟家寨](2067/README.md) | 纪事本末 | 4,624 | [全文](2067/manuscript.txt) |
 | 2069 | [不是我们怕反动派，而是反动派怕我们](2069/README.md) | 愚蠢的注册 | 2,367 | [全文](2069/manuscript.txt) |
+| 2070 | [不知道刘大府关于张岱的同人还写不写，不写的话我就胡编了](2070/README.md) | 曾经扫大街 | 4,101 | [全文](2070/manuscript.txt) |
 | 2072 | [不起眼的主父](2072/README.md) | wzx500623 | 24,716 | [全文](2072/manuscript.txt) |
 | 2074 | [专利拍卖](2074/README.md) | 南海一派 | 10,237 | [全文](2074/manuscript.txt) |
 | 2075 | [且尽杯中酒](2075/README.md) | 盗泉子 | 608 | [全文](2075/manuscript.txt) |
 | 2079 | [东方恪的意外发现](2079/README.md) | Clock-Sonata | 19,981 | [全文](2079/manuscript.txt) |
 | 2081 | [东海岸之风](2081/README.md) | 布丁之主 | 2,355 | [全文](2081/manuscript.txt) |
 | 2084 | [两朝髡事录1——闽海丹忠](2084/README.md) | 生化体 | 2,797 | [全文](2084/manuscript.txt) |
+| 2087 | [中文系的事还得中文系来解决，女人的事还得女人](2087/README.md) | 楼顶放烟花 | 7,079 | [全文](2087/manuscript.txt) |
 | 2088 | [中秋夜，听听文主席的“家常话”](2088/README.md) | BuLR | 1,765 | [全文](2088/manuscript.txt) |
 | 2090 | [临时调查行动组](2090/README.md) | scnyct | 6,284 | [全文](2090/manuscript.txt) |
 | 2091 | [临高世纪大审判](2091/README.md) | 高级西点 | 1,677 | [全文](2091/manuscript.txt) |
@@ -49,6 +54,7 @@
 | 2108 | [临高帝国传奇人物巡礼之----苟循礼](2108/README.md) | tr19821201 / 家有布熊（侧记） | 1,266 | [全文](2108/manuscript.txt) |
 | 2109 | [临高广播影视集团的成立与发展](2109/README.md) | bart / Bart尚2 / 举个栗子 | 2,108 | [全文](2109/manuscript.txt) |
 | 2111 | [临高无最](2111/README.md) | 戴锷 | 10,700 | [全文](2111/manuscript.txt) |
+| 2112 | [临高旧世界机械维修记录](2112/README.md) | 老烟吹灯 | 812 | [全文](2112/manuscript.txt) |
 | 2114 | [临高时期案件回溯——临高情杀枪击案](2114/README.md) | always红领巾 | 5,486 | [全文](2114/manuscript.txt) |
 | 2115 | [临高棋人棋事](2115/README.md) | springwood1987 | 856 | [全文](2115/manuscript.txt) |
 | 2116 | [临高版：包身工](2116/README.md) | 666666 | 6,755 | [全文](2116/manuscript.txt) |
@@ -61,7 +67,9 @@
 | 2122-04 | [临高的时间与钟表·布谷鸟的歌声](2122-04/README.md) | 钟利时 | 4,330 | [全文](2122-04/manuscript.txt) |
 | 2125 | [临高硬币的制造](2125/README.md) | Avo17000 | 2,005 | [全文](2125/manuscript.txt) |
 | 2127 | [临高第一化肥厂](2127/README.md) | cqduoluo | 2,021 | [全文](2127/manuscript.txt) |
+| 2128 | [临高第二建筑公司](2128/README.md) | feiqqfei1 | 3,513 | [全文](2128/manuscript.txt) |
 | 2132 | [临高英雄记](2132/README.md) | 汉家天子使 | 1,952 | [全文](2132/manuscript.txt) |
+| 2134 | [临高计划生育的黑历史](2134/README.md) | MAOPI | 1,603 | [全文](2134/manuscript.txt) |
 | 2135 | [临高靶场情报员老刘](2135/README.md) | 繁华烬燃 | 3,187 | [全文](2135/manuscript.txt) |
 | 2136 | [临高鬼故事](2136/README.md) | 心慈手软谢列平 等 | 11,906 | [全文](2136/manuscript.txt) |
 | 2137 | [临高麻醉医事](2137/README.md) | 逃亡的北海子 | 7,089 | [全文](2137/manuscript.txt) |
@@ -69,6 +77,8 @@
 | 2140 | [二十年后](2140/README.md) | 大主教黎塞留 | 12,266 | [全文](2140/manuscript.txt) |
 | 2141 | [云中真人东游记](2141/README.md) | Cinematanto | 26,687 | [全文](2141/manuscript.txt) |
 | 2142 | [云升观的课、张道士的书](2142/README.md) | 盗泉子 | 2,271 | [全文](2142/manuscript.txt) |
+| 2143 | [云笈别录](2143/README.md) | 盗泉子 | 1,456 | [全文](2143/manuscript.txt) |
+| 2144 | [五百废的末日](2144/README.md) | 命运选中的人 | 11,123 | [全文](2144/manuscript.txt) |
 | 2145 | [五道口俱乐部的一次聚会](2145/README.md) | Eroica | 1,640 | [全文](2145/manuscript.txt) |
 | 2149 | [人肉重案侦破记](2149/README.md) | 珠江夜游 / 钢弹斯莫克 | 12,404 | [全文](2149/manuscript.txt) |
 | 2150 | [人选](2150/README.md) | 穷途老爸 | 2,440 | [全文](2150/manuscript.txt) |
@@ -79,12 +89,22 @@
 | 2160 | [众侠闹临高续](2160/README.md) | aiucangjingkong / 红的领巾 / always红领巾 | 5,448 | [全文](2160/manuscript.txt) |
 | 2162 | [何如宾与火器](2162/README.md) | 如水般飞舞 | 3,675 | [全文](2162/manuscript.txt) |
 | 2163 | [信封上的战争](2163/README.md) | 周围 / 澳宋殖民部部部长 | 5,517 | [全文](2163/manuscript.txt) |
+| 2164 | [倪元老的故事](2164/README.md) | 瘟狐狸呆呆 | 3,043 | [全文](2164/manuscript.txt) |
 | 2165 | [倭奴澳宋国渡种传奇](2165/README.md) | 龙城飞将MK | 489 | [全文](2165/manuscript.txt) |
 | 2167 | [傍晚的物理课](2167/README.md) | Avo17000 | 2,933 | [全文](2167/manuscript.txt) |
 | 2170 | [元老李富贵](2170/README.md) | 左右互撸李富贵 | 2,844 | [全文](2170/manuscript.txt) |
 | 2172 | [元老院橄榄球队集体退赛事件](2172/README.md) | 扎姆 / 元老院青年团 | 681 | [全文](2172/manuscript.txt) |
 | 2175 | [元老院的爪牙——海上的书记官](2175/README.md) | knifers | 1,075 | [全文](2175/manuscript.txt) |
+| 2178-02 | [元老院的黑历史·十七则](2178-02/README.md) | 1452696488 | 1,956 | [全文](2178-02/manuscript.txt) |
+| 2178-06 | [元老院的黑历史·一场战斗的弹药账](2178-06/README.md) | 1452696488 | 147 | [全文](2178-06/manuscript.txt) |
+| 2178-07 | [元老院的黑历史·军粮、抛石机、海盗与铁甲舰](2178-07/README.md) | 1452696488 | 624 | [全文](2178-07/manuscript.txt) |
+| 2178-10 | [元老院的黑历史·秘密交易与国债](2178-10/README.md) | 1452696488 | 305 | [全文](2178-10/manuscript.txt) |
+| 2178-11 | [元老院的黑历史·整鱼、工兵与瘟疫调查](2178-11/README.md) | 1452696488 | 524 | [全文](2178-11/manuscript.txt) |
+| 2178-45 | [元老院的黑历史·广州战役的广播与地图](2178-45/README.md) | 1452696488 | 199 | [全文](2178-45/manuscript.txt) |
+| 2178-64 | [元老院的黑历史·契卡的三项计划](2178-64/README.md) | 1452696488 | 376 | [全文](2178-64/manuscript.txt) |
 | 2178-81 | [元老院的黑历史 · 八十一至八十三](2178-81/README.md) | 花样作死冠军0 | 370 | [全文](2178-81/manuscript.txt) |
+| 2178-89 | [元老院的黑历史·动员与退役](2178-89/README.md) | 1452696488 | 346 | [全文](2178-89/manuscript.txt) |
+| 2178-90 | [元老院的黑历史·打老虎与军功](2178-90/README.md) | 1452696488 | 906 | [全文](2178-90/manuscript.txt) |
 | 2178-95 | [元老院的黑历史 · 外篇之一、之二](2178-95/README.md) | 乔伊西奥多拉 | 247 | [全文](2178-95/manuscript.txt) |
 | 2180 | [元老院第一次环球航行及大西洋破交作战](2180/README.md) | 汉家天子使(战列熊猫) | 3,328 | [全文](2180/manuscript.txt) |
 | 2181 | [元老院里](2181/README.md) | 北镇抚司(东辑事厂) | 64,726 | [全文](2181/manuscript.txt) |
@@ -100,7 +120,9 @@
 | 2201 | [凤凰山庄下的难民营](2201/README.md) | knifers | 8,088 | [全文](2201/manuscript.txt) |
 | 2203 | [凶残的临高众，以及更凶残的苟二](2203/README.md) | Hrdley / 马前卒 | 2,075 | [全文](2203/manuscript.txt) |
 | 2204 | [出发之前](2204/README.md) | 短毛老爷 | 1,074 | [全文](2204/manuscript.txt) |
+| 2205 | [刘主任升官记](2205/README.md) | 琼府县办刘主任 | 49,925 | [全文](2205/manuscript.txt) |
 | 2206 | [刘市长的早餐（临高秘闻录节选）](2206/README.md) | periodista | 1,346 | [全文](2206/manuscript.txt) |
+| 2207 | [刘氏财团的黑历史](2207/README.md) | 潘菲诺夫师1 | 675 | [全文](2207/manuscript.txt) |
 | 2210 | [刘美兰省亲](2210/README.md) | 气持样 | 8,102 | [全文](2210/manuscript.txt) |
 | 2215 | [别把鸡蛋放在一个篮子里](2215/README.md) | 雷牙 | 6,807 | [全文](2215/manuscript.txt) |
 | 2219 | [削足适履是最大的蠢——别拿元老不当干部](2219/README.md) | 最多四两 | 2,000 | [全文](2219/manuscript.txt) |
@@ -115,6 +137,7 @@
 | 2236 | [南海的工作日](2236/README.md) | 南海 | 13,542 | [全文](2236/manuscript.txt) |
 | 2240 | [卢员外的结局之二](2240/README.md) | 潘菲诺夫师1 | 712 | [全文](2240/manuscript.txt) |
 | 2241 | [卢员外的若干结局之一](2241/README.md) | 珠江夜游 | 4,106 | [全文](2241/manuscript.txt) |
+| 2242 | [参考了别人的小说 算是个小同人吧](2242/README.md) | 游泳减肥 | 2,735 | [全文](2242/manuscript.txt) |
 | 2243 | [反髡军](2243/README.md) | 赵学浩 | 5,371 | [全文](2243/manuscript.txt) |
 | 2245 | [发动机行动前的众生相](2245/README.md) | scatfish | 10,293 | [全文](2245/manuscript.txt) |
 | 2246 | [发动机行动故事一则](2246/README.md) | 忧国骑士 / 伊格德拉修 | 5,320 | [全文](2246/manuscript.txt) |
@@ -134,13 +157,21 @@
 | 2272 | [四次元代会前的二三事](2272/README.md) | ziming zhang | 2,534 | [全文](2272/manuscript.txt) |
 | 2273 | [回忆郝元同志的一生](2273/README.md) | 谦虚低调魔力鸟 | 809 | [全文](2273/manuscript.txt) |
 | 2274 | [国民兄弟连](2274/README.md) | LWE001 | 74,460 | [全文](2274/manuscript.txt) |
+| 2275 | [土著军工的努力，郑家篇](2275/README.md) | 真红骑士 | 2,709 | [全文](2275/manuscript.txt) |
 | 2277 | [圣诞特别篇](2277/README.md) | zltts1 | 3,146 | [全文](2277/manuscript.txt) |
 | 2278 | [在临高启明同人系列](2278/README.md) | 纪事本末 / 书友090822170836354 | 2,779 | [全文](2278/manuscript.txt) |
+| 2278-02 | [大会之前开小会、小会之后小小会](2278-02/README.md) | 纪事本末 / 书友090822170836354 | 8,053 | [全文](2278-02/manuscript.txt) |
+| 2278-04 | [夜审符不二、人，又少了一个](2278-04/README.md) | 纪事本末 / 书友090822170836354 | 3,853 | [全文](2278-04/manuscript.txt) |
+| 2278-06 | [穿越不怕死，怕死不穿越](2278-06/README.md) | 纪事本末 / 书友090822170836354 | 1,528 | [全文](2278-06/manuscript.txt) |
+| 2278-06-02 | [哥们几个打得不是麻将](2278-06-02/README.md) | 纪事本末 / 书友090822170836354 | 4,026 | [全文](2278-06-02/manuscript.txt) |
 | 2279 | [在企划院的阴霾下偷窥第二次工业革命](2279/README.md) | 你得反三俗（贴吧） / szq136597810（北朝） | 16,547 | [全文](2279/manuscript.txt) |
 | 2280 | [在新世界，我的青春恋爱物语还是有问题](2280/README.md) | Kakushi Shuu | 3,237 | [全文](2280/manuscript.txt) |
+| 2281 | [在旧世界](2281/README.md) | 鹏翼行空 | 1,655 | [全文](2281/manuscript.txt) |
 | 2285 | [壮志千里](2285/README.md) | 贾华京 | 4,345 | [全文](2285/manuscript.txt) |
 | 2286 | [备战：木器厂的一天](2286/README.md) | 老宅 | 2,784 | [全文](2286/manuscript.txt) |
 | 2287 | [夏日纪事](2287/README.md) | 7swords | 5,575 | [全文](2287/manuscript.txt) |
+| 2288 | [外务省的插曲](2288/README.md) | 夏秋 | 3,749 | [全文](2288/manuscript.txt) |
+| 2289 | [外星人的小礼物](2289/README.md) | 芒果叔蒋明 | 1,632 | [全文](2289/manuscript.txt) |
 | 2291 | [大世界的照相馆](2291/README.md) | 圣天使高达 | 7,109 | [全文](2291/manuscript.txt) |
 | 2295 | [大图书馆袭击事件](2295/README.md) | 聂义峰 | 5,416 | [全文](2295/manuscript.txt) |
 | 2296 | [大宋司法实践案例摘要及评论](2296/README.md) | 黑屋里的粗胚 | 2,507 | [全文](2296/manuscript.txt) |
@@ -164,6 +195,7 @@
 | 2330 | [审判熊文灿](2330/README.md) | bart / 举个栗子 | 22,196 | [全文](2330/manuscript.txt) |
 | 2333 | [对髡贼的最后一战](2333/README.md) | 渣渣（主文及答复） / 团长炮弹剩两发（对答） | 924 | [全文](2333/manuscript.txt) |
 | 2335 | [小元老的一天](2335/README.md) | bart / 举个栗子 | 4,237 | [全文](2335/manuscript.txt) |
+| 2340 | [少年中国说](2340/README.md) | 圣天使高达380 | 2,531 | [全文](2340/manuscript.txt) |
 | 2343 | [山东的那点事](2343/README.md) | 紫樱花灬沫兮 | 5,980 | [全文](2343/manuscript.txt) |
 | 2346 | [崇祯的镇国利器---大髡铳](2346/README.md) | 左武卫将军 | 918 | [全文](2346/manuscript.txt) |
 | 2347 | [崇祯髡艘闻见录+（恶搞）D日警戒哨Cos照](2347/README.md) | filo2001 | 5,917 | [全文](2347/manuscript.txt) |
@@ -176,11 +208,13 @@
 | 2362 | [平髡秘事](2362/README.md) | 轻松JDG小站 | 1,475 | [全文](2362/manuscript.txt) |
 | 2364 | [广东攻略—初始—来自广州的报告](2364/README.md) | knifers | 20,676 | [全文](2364/manuscript.txt) |
 | 2367 | [广州商馆馆长致巴达维亚总督报告](2367/README.md) | xiaoxindehua | 2,025 | [全文](2367/manuscript.txt) |
+| 2369 | [广州大捷](2369/README.md) | 三俗皇帝 | 680 | [全文](2369/manuscript.txt) |
 | 2371 | [广州开城](2371/README.md) | zltts1 | 773 | [全文](2371/manuscript.txt) |
 | 2372 | [广州攻略就是一场后勤体系的战争](2372/README.md) | 洪璜楠 / periodista / 鹰从天降 / 南海 | 454 | [全文](2372/manuscript.txt) |
 | 2373 | [广州灵异故事](2373/README.md) | 肥仔曙 | 996 | [全文](2373/manuscript.txt) |
 | 2374 | [广州特别市第一实验小学](2374/README.md) | 原子光谱 | 7,587 | [全文](2374/manuscript.txt) |
 | 2375 | [广州的冰文化](2375/README.md) | d1ad1a | 3,657 | [全文](2375/manuscript.txt) |
+| 2376 | [广州的新生活运动](2376/README.md) | zltts1 | 3,319 | [全文](2376/manuscript.txt) |
 | 2377 | [广州的舆论宣传 （火葬同人）](2377/README.md) | 表情生动泰瑞尔 / 千里之眼伊利丹 | 16,991 | [全文](2377/manuscript.txt) |
 | 2379 | [广府纪事](2379/README.md) | 琼府县办刘主任 | 78,769 | [全文](2379/manuscript.txt) |
 | 2384 | [库页纪事](2384/README.md) | 周围 / 大金法 | 33,376 | [全文](2384/manuscript.txt) |
@@ -192,6 +226,7 @@
 | 2392 | [张岱夜读《哈三篇》](2392/README.md) | ldj517 | 3,233 | [全文](2392/manuscript.txt) |
 | 2393 | [张岱游临高](2393/README.md) | AE86涡轮增压型 | 24,469 | [全文](2393/manuscript.txt) |
 | 2394 | [张应宸的日记摘要](2394/README.md) | 盗泉子 | 3,606 | [全文](2394/manuscript.txt) |
+| 2395-01 | [张计谋小传（拟题）](2395-01/README.md) | 革命球 | 216 | [全文](2395-01/manuscript.txt) |
 | 2397 | [归化民中以讹传讹的典故](2397/README.md) | J大元帅 | 2,684 | [全文](2397/manuscript.txt) |
 | 2398 | [当清穿女遇到穿越集团](2398/README.md) | 西部猛士 | 5,824 | [全文](2398/manuscript.txt) |
 | 2399 | [当王洛宾主席忘记拉裤子拉链](2399/README.md) | bart / 举个栗子 | 3,422 | [全文](2399/manuscript.txt) |
@@ -220,6 +255,7 @@
 | 2440 | [挣扎的一生](2440/README.md) | 举个栗子 | 2,524 | [全文](2440/manuscript.txt) |
 | 2441 | [捕鲸船上的日子](2441/README.md) | baoyuzhiwang | 14,103 | [全文](2441/manuscript.txt) |
 | 2442 | [放榜](2442/README.md) | czylcm | 6,804 | [全文](2442/manuscript.txt) |
+| 2443 | [政保局二三事之传教士报告](2443/README.md) | 变形万物 | 4,240 | [全文](2443/manuscript.txt) |
 | 2444 | [救命的方砖——临高救济口粮系列](2444/README.md) | knifers | 1,319 | [全文](2444/manuscript.txt) |
 | 2445 | [教育](2445/README.md) | 翔飞 | 300 | [全文](2445/manuscript.txt) |
 | 2446 | [文主席和卫兵--第三届元老院全体大会的插曲](2446/README.md) | 7swords | 894 | [全文](2446/manuscript.txt) |
@@ -235,6 +271,7 @@
 | 2460 | [新任的文宣相秦元老](2460/README.md) | 表情生动泰瑞尔 | 6,959 | [全文](2460/manuscript.txt) |
 | 2462 | [新手第一次写，大家轻拍](2462/README.md) | 宋君行 | 3,176 | [全文](2462/manuscript.txt) |
 | 2463 | [新文化运动](2463/README.md) | 黄汉民 / 最丑的男主角 | 43,381 | [全文](2463/manuscript.txt) |
+| 2465 | [无言](2465/README.md) | wzx500623 | 1,574 | [全文](2465/manuscript.txt) |
 | 2466 | [无间道](2466/README.md) | zltts1 | 414 | [全文](2466/manuscript.txt) |
 | 2467 | [无题，瞎写的，大家轻拍](2467/README.md) | 我是大黑丝 | 5,079 | [全文](2467/manuscript.txt) |
 | 2468 | [旧世界的一些余音](2468/README.md) | 夜的巡礼者 | 17,308 | [全文](2468/manuscript.txt) |
@@ -246,8 +283,11 @@
 | 2475 | [明末对琼山大祭的文字记录](2475/README.md) | 盗泉子 | 605 | [全文](2475/manuscript.txt) |
 | 2477 | [昔日芳草地肆业生贾乐：凄风苦雨忆当年历数髡贼三大罪](2477/README.md) | huang20831 | 1,138 | [全文](2477/manuscript.txt) |
 | 2479 | [星拳旗下的12个瞬间](2479/README.md) | kangzhan5 | 11,139 | [全文](2479/manuscript.txt) |
+| 2479-02 | [星拳旗下的12个瞬间·南洋 血案](2479-02/README.md) | kangzhan5 | 3,156 | [全文](2479-02/manuscript.txt) |
+| 2479-03 | [星拳旗下的12个瞬间·南洋 正午](2479-03/README.md) | kangzhan5 | 10,085 | [全文](2479-03/manuscript.txt) |
 | 2481 | [星星的距离](2481/README.md) | gdragonflyj / 魔鬼慈善家 | 43,726 | [全文](2481/manuscript.txt) |
 | 2483 | [春江水暖](2483/README.md) | h754321 | 4,065 | [全文](2483/manuscript.txt) |
+| 2488 | [最近一章和浪客剑心真人版的混合反应](2488/README.md) | 笑看风云淡 | 976 | [全文](2488/manuscript.txt) |
 | 2489 | [最近看的郁闷，写个关于度量衡的同人吧](2489/README.md) | netmousexhxh | 3,344 | [全文](2489/manuscript.txt) |
 | 2491 | [望海楼笔记之髡贼暴行录](2491/README.md) | 茶溪老妖 / 鹰从天降（第三则） | 817 | [全文](2491/manuscript.txt) |
 | 2493 | [末路](2493/README.md) | 浪不静 | 7,820 | [全文](2493/manuscript.txt) |
@@ -292,6 +332,8 @@
 | 2577 | [澳宋小误会——我选吴南海](2577/README.md) | 潘建龙 | 3,248 | [全文](2577/manuscript.txt) |
 | 2578 | [澳宋尽是马来人！——澳宋公知纪实vol.2](2578/README.md) | MSIUG | 2,045 | [全文](2578/manuscript.txt) |
 | 2579 | [澳宋帝国大案要案纪实](2579/README.md) | bart / 举个栗子 | 16,252 | [全文](2579/manuscript.txt) |
+| 2579-02 | [澳宋帝国大案要案纪实·邯郸事件——邪教组织作乱](2579-02/README.md) | bart / 举个栗子 | 5,219 | [全文](2579-02/manuscript.txt) |
+| 2579-07 | [澳宋帝国大案要案纪实·津廊案——和平的幻灭](2579-07/README.md) | bart / 举个栗子 | 6,213 | [全文](2579-07/manuscript.txt) |
 | 2580 | [澳宋帝国棋院的成立](2580/README.md) | springwood1987 | 10,199 | [全文](2580/manuscript.txt) |
 | 2585 | [澳宋欧洲商船队](2585/README.md) | 肥仔曙 | 3,555 | [全文](2585/manuscript.txt) |
 | 2586 | [澳宋特案纪实——女教师策反离间元老案](2586/README.md) | 潘建龙 | 5,907 | [全文](2586/manuscript.txt) |
@@ -299,6 +341,7 @@
 | 2592 | [澳宋豪杰传略](2592/README.md) | i1j 发起，表情生动泰瑞尔合撰 | 851 | [全文](2592/manuscript.txt) |
 | 2594 | [澳宋野史系列](2594/README.md) | 扎姆 | 3,186 | [全文](2594/manuscript.txt) |
 | 2595 | [银币英雄传](2595/README.md) | 三体-海人,mrroseaxe | 20,469 | [全文](2595/manuscript.txt) |
+| 2596 | [澳洲人征服天空的第一天](2596/README.md) | dhunter221 | 2,027 | [全文](2596/manuscript.txt) |
 | 2597 | [澳髡暴行录](2597/README.md) | 翔龙 / I是翔龙 | 2,444 | [全文](2597/manuscript.txt) |
 | 2598 | [火烧大明门](2598/README.md) | 526226412 | 1,172 | [全文](2598/manuscript.txt) |
 | 2600 | [灵珊寺](2600/README.md) | h754321 | 3,928 | [全文](2600/manuscript.txt) |
@@ -311,10 +354,12 @@
 | 2611 | [独墨在行动](2611/README.md) | 独自缄默 | 6,551 | [全文](2611/manuscript.txt) |
 | 2617 | [王教谕之死](2617/README.md) | filo2001 | 1,937 | [全文](2617/manuscript.txt) |
 | 2622 | [琼山五君子墓碑记](2622/README.md) | 盗泉子 | 561 | [全文](2622/manuscript.txt) |
+| 2622-02 | [戴鄂回复](2622-02/README.md) | 下水道里的鳄鱼 | 669 | [全文](2622-02/manuscript.txt) |
 | 2623 | [琼山故事汇](2623/README.md) | diaalphisto | 11,609 | [全文](2623/manuscript.txt) |
 | 2626 | [田达的最期](2626/README.md) | 真红骑士 | 517 | [全文](2626/manuscript.txt) |
 | 2630 | [电子管诞生记](2630/README.md) | 修语轩 | 8,257 | [全文](2630/manuscript.txt) |
 | 2633 | [瘟疫战争](2633/README.md) | 默问苍天 | 23,449 | [全文](2633/manuscript.txt) |
+| 2634 | [登基大业](2634/README.md) | 清源 | 1,381 | [全文](2634/manuscript.txt) |
 | 2635 | [登陆十六年后的故事](2635/README.md) | 命运选中的人 | 486 | [全文](2635/manuscript.txt) |
 | 2637 | [白厅里的澳宋女人](2637/README.md) | 气持样 | 30,915 | [全文](2637/manuscript.txt) |
 | 2638 | [白发魔女·追忆篇](2638/README.md) | 约瑟夫一世 | 1,420 | [全文](2638/manuscript.txt) |
@@ -330,10 +375,13 @@
 | 2659 | [真理部工作笔记](2659/README.md) | Smokey_Days | 2,907 | [全文](2659/manuscript.txt) |
 | 2660 | [真理部长的一天](2660/README.md) | 鹰从天降 | 4,935 | [全文](2660/manuscript.txt) |
 | 2662 | [真相只有一个](2662/README.md) | 清源 | 1,976 | [全文](2662/manuscript.txt) |
+| 2664 | [督工的陨落 之 女神的温柔刀，刀刀割人命](2664/README.md) | 阿卜杜拉 | 3,607 | [全文](2664/manuscript.txt) |
+| 2667 | [石轨计划](2667/README.md) | 革命球 | 5,822 | [全文](2667/manuscript.txt) |
 | 2668 | [研讨日](2668/README.md) | 太府寺卿蓝 | 4,170 | [全文](2668/manuscript.txt) |
 | 2670 | [破日——日本列岛分治计划](2670/README.md) | 倚山观河 | 1,696 | [全文](2670/manuscript.txt) |
 | 2676 | [祖父悖论](2676/README.md) | 无定河 | 1,580 | [全文](2676/manuscript.txt) |
 | 2677 | [神圣澳宋帝国史，咱是真理部旗下正经学术著作](2677/README.md) | dby250（选篇） / tr19821201（发帖） | 1,320 | [全文](2677/manuscript.txt) |
+| 2678 | [神秘的82号门牌](2678/README.md) | 洪璜楠（希奇虫子） | 16,061 | [全文](2678/manuscript.txt) |
 | 2679 | [神迹行动前传](2679/README.md) | Whisper禹锡 | 7,778 | [全文](2679/manuscript.txt) |
 | 2680 | [秘密档案](2680/README.md) | ss5（阿蒙德） | 9,566 | [全文](2680/manuscript.txt) |
 | 2682 | [移籍的探险家](2682/README.md) | ziming zhang | 1,642 | [全文](2682/manuscript.txt) |
@@ -346,12 +394,17 @@
 | 2693 | [突然而来的脑洞，片断](2693/README.md) | 东门吹雨 | 10,641 | [全文](2693/manuscript.txt) |
 | 2696 | [笛卡尔](2696/README.md) | xiaoxindehua | 1,517 | [全文](2696/manuscript.txt) |
 | 2697 | [符不二——土著同人](2697/README.md) | 峰风乐 | 29,592 | [全文](2697/manuscript.txt) |
+| 2698 | [符喜有人要么，没人要给我好了](2698/README.md) | 原子光谱 | 1,084 | [全文](2698/manuscript.txt) |
 | 2699 | [符地磨的初阵](2699/README.md) | knower | 3,282 | [全文](2699/manuscript.txt) |
+| 2700 | [符老七，工号 9527](2700/README.md) | isdily | 2,688 | [全文](2700/manuscript.txt) |
 | 2701 | [第一远征队登陆记](2701/README.md) | 冲动派大师兄 | 1,837 | [全文](2701/manuscript.txt) |
 | 2702 | [第二十一卷 尾声 第七点五节 旅游与写作](2702/README.md) | h754321 | 3,175 | [全文](2702/manuscript.txt) |
+| 2703-02 | [大明总兵兵败遭农用吉普凌辱到爽死](2703-02/README.md) | 丿寂寞丶行人 | 538 | [全文](2703-02/manuscript.txt) |
 | 2705 | [第二次新式火炮研讨会](2705/README.md) | 左武卫将军 | 7,806 | [全文](2705/manuscript.txt) |
 | 2706 | [第二次澳明战争系列-经济篇](2706/README.md) | Scat | 1,181 | [全文](2706/manuscript.txt) |
 | 2707 | [第六卷 战争 第三百九十六点五节 医学难题](2707/README.md) | h754321 | 3,929 | [全文](2707/manuscript.txt) |
+| 2709 | [第六卷战争 第四百二十四点五节 “张老爷”与“张半仙”](2709/README.md) | h754321 | 3,139 | [全文](2709/manuscript.txt) |
+| 2711 | [第十二卷 东欧的战事 第二百七十九节 特别行动的前奏](2711/README.md) | h754321 | 1,937 | [全文](2711/manuscript.txt) |
 | 2713 | [等得不耐烦了，先发段同人吧](2713/README.md) | 狂热祭司 | 5,256 | [全文](2713/manuscript.txt) |
 | 2714 | [筚达之死](2714/README.md) | 六必治 | 6,139 | [全文](2714/manuscript.txt) |
 | 2715 | [粤北平瑶记](2715/README.md) | 左小乙 | 5,966 | [全文](2715/manuscript.txt) |
@@ -365,9 +418,11 @@
 | 2726 | [结局之外的结局](2726/README.md) | 3jsos | 407 | [全文](2726/manuscript.txt) |
 | 2727 | [给新章节加点料](2727/README.md) | 小北的神经原 | 689 | [全文](2727/manuscript.txt) |
 | 2730 | [编号1639](2730/README.md) | 塞那提斯 | 4,510 | [全文](2730/manuscript.txt) |
+| 2731 | [编号之6313](2731/README.md) | 塞那提斯 | 4,050 | [全文](2731/manuscript.txt) |
 | 2732 | [罪恶之临高](2732/README.md) | 潘菲诺夫师1 | 3,813 | [全文](2732/manuscript.txt) |
 | 2733 | [美洲殖民简史](2733/README.md) | xq77109 / rtsl | 61,312 | [全文](2733/manuscript.txt) |
 | 2734 | [翻案风之：大地主苟循义真相](2734/README.md) | always红领巾 | 7,812 | [全文](2734/manuscript.txt) |
+| 2736 | [考上了科举就要拜座师啊，没毛病。](2736/README.md) | 薛定谔的密封盒 | 1,102 | [全文](2736/manuscript.txt) |
 | 2737 | [聆听吴南海讲故事](2737/README.md) | bonex2 | 1,088 | [全文](2737/manuscript.txt) |
 | 2738 | [聚似一团火](2738/README.md) | 萧尒 | 4,752 | [全文](2738/manuscript.txt) |
 | 2740 | [肇庆整军](2740/README.md) | 下一站42公里 | 11,600 | [全文](2740/manuscript.txt) |
@@ -393,6 +448,7 @@
 | 2765 | [莫道大明无壮士，五百男儿袭临高](2765/README.md) | 死都要过级 | 10,512 | [全文](2765/manuscript.txt) |
 | 2766 | [莱州城事](2766/README.md) | Moe_Dajan  (tgb874 代发) / 田野贝壳 | 12,036 | [全文](2766/manuscript.txt) |
 | 2767 | [菲律宾海风暴](2767/README.md) | rottenweed | 21,426 | [全文](2767/manuscript.txt) |
+| 2769 | [营救七索同人](2769/README.md) | 衣带渐宽黄老邪 | 637 | [全文](2769/manuscript.txt) |
 | 2770 | [萨琳娜外传](2770/README.md) | 纪事本末 | 4,057 | [全文](2770/manuscript.txt) |
 | 2771 | [蓝徽旗下](2771/README.md) | 默问苍天 | 39,340 | [全文](2771/manuscript.txt) |
 | 2777 | [虽然估计牛大后面都想好了，但耐不住还是给活尸续个下文](2777/README.md) | 薛定谔的密封盒 | 1,022 | [全文](2777/manuscript.txt) |
@@ -401,6 +457,7 @@
 | 2782 | [血色的研究](2782/README.md) | 薛定谔的猫DoA | 764 | [全文](2782/manuscript.txt) |
 | 2785-01 | [西加勒比公司·番外篇1至3](2785-01/README.md) | 巴拉莱卡大尉 / 巴拉莱卡 | 6,512 | [全文](2785-01/manuscript.txt) |
 | 2785-02 | [西加勒比公司·番外篇4 明哲保身](2785-02/README.md) | 巴拉莱卡大尉 / 巴拉莱卡 | 6,361 | [全文](2785-02/manuscript.txt) |
+| 2787 | [要不要带血的速度](2787/README.md) | 海盗 | 3,325 | [全文](2787/manuscript.txt) |
 | 2789-02 | [规划民相亲大会·工藤新二（回帖拟题）](2789-02/README.md) | h754321 | 284 | [全文](2789-02/manuscript.txt) |
 | 2789-03 | [规划民相亲大会·魏和清（回帖拟题）](2789-03/README.md) | 很爱潜水 | 213 | [全文](2789-03/manuscript.txt) |
 | 2790 | [警惕一切只为了目标的大跃进行为](2790/README.md) | 韩小二 | 2,116 | [全文](2790/manuscript.txt) |
@@ -451,6 +508,7 @@
 | 2896 | [黑尔的高技术线膛炮援郑和黑尔的迷惘](2896/README.md) | 左武卫将军 | 5,599 | [全文](2896/manuscript.txt) |
 | 2897 | [黑资料：临高的一天](2897/README.md) | ayooyoo | 9,232 | [全文](2897/manuscript.txt) |
 | 2901 | [龙你老母，广州的龙脉传说](2901/README.md) | 肥仔曙 | 5,032 | [全文](2901/manuscript.txt) |
+| 2904 | [故乡的云](2904/README.md) | plhsj | 3,827 | [全文](2904/manuscript.txt) |
 | 2905 | [广州城等十篇（万寿宫考略附篇）](2905/README.md) | 肥仔曙 | 26,573 | [全文](2905/manuscript.txt) |
 | 2906 | [澳宋外传——关于飞艇的故事的梗概](2906/README.md) | 杨静波 | 28,785 | [全文](2906/manuscript.txt) |
 | 2907 | [澳宋的昨天、今天和明天动画宣传片](2907/README.md) | 疯狂的R星 | 697 | [全文](2907/manuscript.txt) |
@@ -460,6 +518,7 @@
 | 2912 | [一点小想法·某个结局](2912/README.md) | ziming zhang | 391 | [全文](2912/manuscript.txt) |
 | 2913 | [明帝逊位诏附记二则](2913/README.md) | 伊格得拉修 | 1,832 | [全文](2913/manuscript.txt) |
 | 2915 | [吴石芒和临高教会](2915/README.md) | mophy519 | 1,801 | [全文](2915/manuscript.txt) |
+| 2916-05 | [甲板、马六甲与三亚医院（作者另复，拟题）](2916-05/README.md) | 盗泉子 | 196 | [全文](2916-05/manuscript.txt) |
 | 2917 | [再晚就跑了！](2917/README.md) | always红领巾 | 614 | [全文](2917/manuscript.txt) |
 | 2918 | [澳宋帝国的兴亡 / 宋帝国事典](2918/README.md) | Clock-Sonata | 4,635 | [全文](2918/manuscript.txt) |
 | 2919 | [荡髡志设定·情节碎片](2919/README.md) | smallfairyv2 | 2,199 | [全文](2919/manuscript.txt) |
@@ -485,16 +544,22 @@
 | F14 | [临高律法剧，影帝出演](F14/README.md) | bingbing305 | 790 | [全文](F14/manuscript.txt) |
 | F15 | [吹牛者有能力驾驶悲剧吗？](F15/README.md) | bingbing305 | 549 | [全文](F15/manuscript.txt) |
 | F17 | [马国务卿视察伏波军某军工厂](F17/README.md) | 路编社记者沈某（文内署名） | 548 | [全文](F17/manuscript.txt) |
+| F19 | [转帖自SC的恶搞 · 五次传话](F19/README.md) | 原作者待核（龙空转帖账号 Hrdley） | 373 | [全文](F19/manuscript.txt) |
 | F20 | [土著闲聊一则](F20/README.md) | 黑岛人 | 343 | [全文](F20/manuscript.txt) |
+| F22-02 | [心系民生，关爱百姓——广州市政府召开“菜篮子工程”推进工作座谈会](F22-02/README.md) | 谢仔不卸载 | 616 | [全文](F22-02/manuscript.txt) |
 | F23 | [林默天的指示（拟题）](F23/README.md) | 默问苍天 | 160 | [全文](F23/manuscript.txt) |
 | F24 | [三亚海滩的滑翔机（拟题）](F24/README.md) | 解放军席卷亚洲 | 117 | [全文](F24/manuscript.txt) |
 | N0001 | [恶搞席亚洲](N0001/README.md) | 何处轻尘 | 2,102 | [全文](N0001/manuscript.txt) |
 | N0004 | [写一个同人 宣传向 平民元老向](N0004/README.md) | 表情生动泰瑞尔 | 3,279 | [全文](N0004/manuscript.txt) |
+| N0004-13 | [写一个同人 宣传向 平民元老向·澄迈战时的舆论工作](N0004-13/README.md) | 表情生动泰瑞尔 | 12,998 | [全文](N0004-13/manuscript.txt) |
+| N0004-24 | [写一个同人 宣传向 平民元老向·初到广州与舆论工作](N0004-24/README.md) | 表情生动泰瑞尔 | 2,978 | [全文](N0004-24/manuscript.txt) |
+| N0004-55 | [写一个同人 宣传向 平民元老向·江南宣传战](N0004-55/README.md) | 表情生动泰瑞尔 | 9,483 | [全文](N0004-55/manuscript.txt) |
 | N0005 | [一个黑尔主义份子的梦想·附临高时报新闻](N0005/README.md) | 赓少 | 779 | [全文](N0005/manuscript.txt) |
 | N0006 | [《十秒》如何死得像个boss](N0006/README.md) | bingbing305 | 742 | [全文](N0006/manuscript.txt) |
 | N0007 | [挨第（回帖拟题）](N0007/README.md) | 悲天怜人瓦里斯 | 3,358 | [全文](N0007/manuscript.txt) |
 | N0008 | [田少尉的结局](N0008/README.md) | 南海 | 309 | [全文](N0008/manuscript.txt) |
 | N0009 | [田少尉的结局·三年后（回帖别篇）](N0009/README.md) | 下水道里的鳄鱼 | 1,330 | [全文](N0009/manuscript.txt) |
+| N0013 | [钱朵朵究竟嫁给谁？](N0013/README.md) | 汉家天子使 | 2,357 | [全文](N0013/manuscript.txt) |
 | N0014 | [X临高：逆转未来](N0014/README.md) | 雄踞舟山鲁监国 | 1,121 | [全文](N0014/manuscript.txt) |
 | N0015 | [明廷反应不好写，不如大家集思广益一下？（附恶搞短文）](N0015/README.md) | 银灰冰霜 | 1,211 | [全文](N0015/manuscript.txt) |
 | N0016 | [石志奇的采访（回帖拟题）](N0016/README.md) | 浪不静 | 985 | [全文](N0016/manuscript.txt) |
@@ -570,6 +635,7 @@
 | S0038 | [空言铸鼎，朽骨沉沙](S0038/README.md) | Explo~sion | 43,216 | [全文](S0038/manuscript.txt) |
 | S0040 | [门槛](S0040/README.md) | 邓子睿 | 6,182 | [全文](S0040/manuscript.txt) |
 | S0043 | [普通归化民工人李成刚一家的小生活](S0043/README.md) | 刘明传123456 | 98,266 | [全文](S0043/manuscript.txt) |
+| S0049-39 | [扬子江战役（镇江－扬州方向）·尾声三篇](S0049-39/README.md) | chensf | 17,977 | [全文](S0049-39/manuscript.txt) |
 | S0050 | [丙子大战](S0050/README.md) | 皇帝PPT | 72,643 | [全文](S0050/manuscript.txt) |
 | S0061 | [信](S0061/README.md) | 邓子睿 | 9,090 | [全文](S0061/manuscript.txt) |
 | S0062 | [琉璃彼岸](S0062/README.md) | 邓子睿 | 19,733 | [全文](S0062/manuscript.txt) |
@@ -643,6 +709,7 @@
 | S0355 | [小额货币硬币化](S0355/README.md) | 李煌先森 | 2,165 | [全文](S0355/manuscript.txt) |
 | S0359 | [神灯计划番外·蒸的好吗](S0359/README.md) | 晚到的约瑟 | 283,315 | [全文](S0359/manuscript.txt) |
 | S0373 | [联勤案](S0373/README.md) | 郑明姜 | 27,874 | [全文](S0373/manuscript.txt) |
+| S0378-01 | [调酒与咖啡与懊恼](S0378-01/README.md) | 四玫瑰波本 | 2,136 | [全文](S0378-01/manuscript.txt) |
 | S0379 | [澳宋药盒的颠沛人生](S0379/README.md) | 摆是一门学问 | 18,132 | [全文](S0379/manuscript.txt) |
 | S0380 | [澳宋第一节审计课](S0380/README.md) | 摆是一门学问 | 4,797 | [全文](S0380/manuscript.txt) |
 | S0385 | [联勤案之洪璜楠番外](S0385/README.md) | xp8210439 | 6,660 | [全文](S0385/manuscript.txt) |
@@ -656,6 +723,8 @@
 | S0412 | [十五年](S0412/README.md) | 果立青 | 1,906 | [全文](S0412/manuscript.txt) |
 | S0413 | [松锦之战](S0413/README.md) | 宇智波渣 | 1,993 | [全文](S0413/manuscript.txt) |
 | S0418 | [临高医事](S0418/README.md) | 薛定谔的猫DoA | 21,673 | [全文](S0418/manuscript.txt) |
+| S0418-01 | [临高医事·百仞城毕业前后](S0418-01/README.md) | 薛定谔的猫DoA | 30,307 | [全文](S0418-01/manuscript.txt) |
+| S0418-14 | [临高医事·吴有性访临高](S0418-14/README.md) | 薛定谔的猫DoA | 19,457 | [全文](S0418-14/manuscript.txt) |
 | S0419 | [饭间闲谈-部门职工的牢骚话](S0419/README.md) | jamesyang | 22,757 | [全文](S0419/manuscript.txt) |
 | S0420 | [御榻](S0420/README.md) | Victoir | 1,113 | [全文](S0420/manuscript.txt) |
 | S0422 | [萧占风的信](S0422/README.md) | 风鸟云z | 1,087 | [全文](S0422/manuscript.txt) |
@@ -692,6 +761,7 @@
 | S0559 | [在元老院统治区的爱情故事](S0559/README.md) | 贝原羊咩咩 | 6,924 | [全文](S0559/manuscript.txt) |
 | S0563 | [契卡楼档案之唐可德](S0563/README.md) | 炼金术士界明程 | 17,590 | [全文](S0563/manuscript.txt) |
 | S0588 | [“8154型高速巡洋舰”趴窝记](S0588/README.md) | 波尔布特 | 3,773 | [全文](S0588/manuscript.txt) |
+| S0594-02 | [五皇之战（回帖拟题）](S0594-02/README.md) | 项天鹰 | 915 | [全文](S0594-02/manuscript.txt) |
 | S0597 | [股市起与落——记临高证券交易所试点](S0597/README.md) | 力大砖飞，文内记者徐才 | 1,001 | [全文](S0597/manuscript.txt) |
 | S0605 | [96学社的作用](S0605/README.md) | 杜易斌 | 24,762 | [全文](S0605/manuscript.txt) |
 | S0615 | [绝密审讯记录一份（节选）](S0615/README.md) | 默问苍天 | 2,368 | [全文](S0615/manuscript.txt) |
@@ -709,8 +779,10 @@
 | S0715 | [常师德对其指控的答辩](S0715/README.md) | 得不偿失（SB众） | 2,419 | [全文](S0715/manuscript.txt) |
 | S0716 | [若干大结局](S0716/README.md) | YYYYY（补写） | 247 | [全文](S0716/manuscript.txt) |
 | S0718 | [从书信看澳宋邮政发展史](S0718/README.md) | softlu | 27,906 | [全文](S0718/manuscript.txt) |
+| S0722 | [一场针对凤凰山庄乃至澳宋国家的黑公关狂欢](S0722/README.md) | 赵学浩 | 3,312 | [全文](S0722/manuscript.txt) |
 | S0728 | [冬夜人声](S0728/README.md) | lispc（发布账号） | 2,972 | [全文](S0728/manuscript.txt) |
 | S0733 | [戴嫣到广州（原题《去广州》）](S0733/README.md) | 不懂装懂 | 6,498 | [全文](S0733/manuscript.txt) |
+| S0733-02 | [戴嫣到广州·接龙二则](S0733-02/README.md) | 单面人03 | 1,112 | [全文](S0733-02/manuscript.txt) |
 | S0734 | [毕业舞会](S0734/README.md) | 不懂装懂 | 4,643 | [全文](S0734/manuscript.txt) |
 | S0737 | [神灯计划（一）·星星之火](S0737/README.md) | 晚到的约瑟 | 9,589 | [全文](S0737/manuscript.txt) |
 | S0742 | [舌尖上的澳宋·L记罗森](S0742/README.md) | 某食肉动物2 | 470 | [全文](S0742/manuscript.txt) |
@@ -743,6 +815,7 @@
 | S0792 | [临交所争议·某元老投稿与回应（编者合题）](S0792/README.md) | 某元老、临高证券交易所（文内署名） | 622 | [全文](S0792/manuscript.txt) |
 | S0793 | [“海南快车”首秀 临高到琼山列车最快只需55分钟](S0793/README.md) | BuLR | 738 | [全文](S0793/manuscript.txt) |
 | S0794 | [1635年度“临高时报潘潘新闻奖”·新闻摄影奖题名照片选集](S0794/README.md) | 火星后继者 | 1,966 | [全文](S0794/manuscript.txt) |
+| S0796 | [澳宋笑话数则](S0796/README.md) | 雪甲午耻等（分署见逐则表） | 1,361 | [全文](S0796/manuscript.txt) |
 | S0799 | [惊天秘闻，合作社内裤甩卖或与首长有关](S0799/README.md) | gwg5201314（日报汇编账号，单篇未署） | 1,047 | [全文](S0799/manuscript.txt) |
 | S0800 | [小月月绯闻与路边社被查（三报合题）](S0800/README.md) | 芒果日报（汇编账号gwg5201314） / 路编社（号外未署） | 1,238 | [全文](S0800/manuscript.txt) |
 | S0801 | [儋化退市与周围补偿记事（编者合题）](S0801/README.md) | 马路边（文内记者）、周围（通告）及未署名稿 | 2,415 | [全文](S0801/manuscript.txt) |
@@ -757,6 +830,7 @@
 | S0810 | [元老院主席王洛宾出国访问](S0810/README.md) | 天枰轻尘 | 435 | [全文](S0810/manuscript.txt) |
 | S0811 | [真理部通稿：集村并屯济州岛，淫民安居又富足](S0811/README.md) | tr19821201 | 802 | [全文](S0811/manuscript.txt) |
 | S0812 | [朝鲜文宣版（济州通稿回帖）](S0812/README.md) | 不食美麦闻一多 | 2,421 | [全文](S0812/manuscript.txt) |
+| S0816 | [高山岭气象中心](S0816/README.md) | 哈哈哈plpo | 4,975 | [全文](S0816/manuscript.txt) |
 | S0817 | [帝国小学课文 纪念夸克琼](S0817/README.md) | 表情生动泰瑞尔（北朝）／大主教黎塞留（贴吧） | 971 | [全文](S0817/manuscript.txt) |
 | S0818 | [在苟村英雄三百年祭纪念大会上的发言](S0818/README.md) | 汉家天子使 | 933 | [全文](S0818/manuscript.txt) |
 | S0819 | [在芳草地欢迎辽东儿童入学仪式上的讲话稿](S0819/README.md) | rottenweed | 948 | [全文](S0819/manuscript.txt) |
@@ -764,9 +838,69 @@
 | S0821 | [圣历76年帝国中央对全国人民的通告](S0821/README.md) | 翔龙 | 613 | [全文](S0821/manuscript.txt) |
 | S0822 | [周天元老的新春主题讲话](S0822/README.md) | 周天（知乎）／mgorange（官坛）／隐光（旧页另署） | 1,535 | [全文](S0822/manuscript.txt) |
 | S0823 | [澳宋广播电台新闻和报纸摘要](S0823/README.md) | 真理部翔龍 | 319 | [全文](S0823/manuscript.txt) |
+| S0826 | [常晓夫在元老院二十大上的秘密报告](S0826/README.md) | 一坛蒸馏水 | 1,361 | [全文](S0826/manuscript.txt) |
 | S0827 | [澳宋髡人起源考](S0827/README.md) | lzlaakkqq | 766 | [全文](S0827/manuscript.txt) |
+| S0828 | [临高有意义的一天——在多铆蒸刚协会](S0828/README.md) | ziming zhang | 1,718 | [全文](S0828/manuscript.txt) |
 | S0829 | [上皇帝陛下琼州髦事折（广东三司联署本）](S0829/README.md) | 汉家天子使 | 1,650 | [全文](S0829/manuscript.txt) |
 | S0830 | [澳宋帝国临高证券交易所大事记](S0830/README.md) | 贸易办科员小楼 | 3,750 | [全文](S0830/manuscript.txt) |
 | S0832 | [福建巡抚邹维琏奏报髡贼入寇](S0832/README.md) | lmx1982 发起，mariner、刘梦龙、下水道里的鳄鱼 分撰异稿 | 239 | [全文](S0832/manuscript.txt) |
 | S0833 | [澳宋史知识点](S0833/README.md) | 真红骑士 | 2,032 | [全文](S0833/manuscript.txt) |
+| S0834 | [尚羽元老致萧子山元老关于现阶段诸多争端的公开信](S0834/README.md) | bart | 1,225 | [全文](S0834/manuscript.txt) |
+| S0836 | [住房革命！为了广大元老的利益向萧主任开炮！！](S0836/README.md) | 人畜无害小白免（贴吧梦回汉唐我为尊） | 1,287 | [全文](S0836/manuscript.txt) |
+| S0837 | [元老院处决满清士绅（回帖拟题）](S0837/README.md) | 波尔布特 | 509 | [全文](S0837/manuscript.txt) |
+| S0848 | [封川出援与界首滩伏击（回帖拟题）](S0848/README.md) | TSHT2012 | 1,523 | [全文](S0848/manuscript.txt) |
+| S0849 | [澳宋新闻联播·D日百年（回帖拟题）](S0849/README.md) | 米哈伊尔诺维奇 | 537 | [全文](S0849/manuscript.txt) |
+| S0850 | [百年重返D日（回帖拟题）](S0850/README.md) | TSHT2011 | 287 | [全文](S0850/manuscript.txt) |
+| S0851 | [蚕农联名告赵引弓（回帖拟题）](S0851/README.md) | isdily | 245 | [全文](S0851/manuscript.txt) |
+| S0852 | [好圆被擒（回帖拟题）](S0852/README.md) | pwatx1 | 314 | [全文](S0852/manuscript.txt) |
+| S0853 | [道长退敌（回帖拟题）](S0853/README.md) | diwushuang | 333 | [全文](S0853/manuscript.txt) |
+| S0855 | [澳儒答问](S0855/README.md) | 猫仔很忙SS | 3,625 | [全文](S0855/manuscript.txt) |
+| S0856 | [狒狒的名义（知乎回答第三条）](S0856/README.md) | 汪涵（东莞义士转帖） | 447 | [全文](S0856/manuscript.txt) |
+| S0859 | [毛利人与澳宋的毁灭](S0859/README.md) | ID密码丢失无数 | 7,868 | [全文](S0859/manuscript.txt) |
+| S0861 | [酱油元老的由来](S0861/README.md) | bonex | 257 | [全文](S0861/manuscript.txt) |
+| S0862 | [【带节奏】《临高启明》克苏鲁说](S0862/README.md) | bonex | 1,424 | [全文](S0862/manuscript.txt) |
+| S0863-02 | [水景（小传，编辑拟题）](S0863-02/README.md) | springwood1987 | 83 | [全文](S0863-02/manuscript.txt) |
+| S0864 | [世界之都文德嗣特别市 Welthauptstadt Tebie Winter-Z](S0864/README.md) | 666666 | 5,377 | [全文](S0864/manuscript.txt) |
+| S0866 | [范村长治缠足（给定资料三，编辑拟题）](S0866/README.md) | 金正恩大将满赛 | 675 | [全文](S0866/manuscript.txt) |
+| S0867 | [穷凶极恶——黑暗残暴的元老院对宗教迫害的事件摘选](S0867/README.md) | knifers | 533 | [全文](S0867/manuscript.txt) |
+| S0868 | [个人简历（关于申请组建电力工业技工学校的申请）](S0868/README.md) | 磁爆步兵杨永信 | 810 | [全文](S0868/manuscript.txt) |
+| S0869 | [澳宋新词说·菊与拜拜](S0869/README.md) | 东厂掌刑千户 | 225 | [全文](S0869/manuscript.txt) |
+| S0870 | [澳宋新词说·肉包](S0870/README.md) | 可乐加冰块② | 271 | [全文](S0870/manuscript.txt) |
+| S0871 | [开国第一宴·摔杯为号（回帖拟题）](S0871/README.md) | 西北风 | 110 | [全文](S0871/manuscript.txt) |
+| S0872 | [给“圣手”设计一个死法](S0872/README.md) | 钟利时 | 105 | [全文](S0872/manuscript.txt) |
+| S0873 | [卢浮宫晚安（回帖拟题）](S0873/README.md) | Scat | 172 | [全文](S0873/manuscript.txt) |
+| S0876 | [钱袋和尚](S0876/README.md) | 真红骑士 | 159 | [全文](S0876/manuscript.txt) |
+| S0877 | [大反乱](S0877/README.md) | 铁十字旗下 | 1,253 | [全文](S0877/manuscript.txt) |
+| S0878 | [评《临高启明连环画》：我的一张大字报！](S0878/README.md) | plhsj | 674 | [全文](S0878/manuscript.txt) |
+| S0879 | [文得四攻打桂林府（回帖拟题）](S0879/README.md) | 赵学浩 | 86 | [全文](S0879/manuscript.txt) |
+| S0880 | [马萧合流事件](S0880/README.md) | 汉家天子使 | 266 | [全文](S0880/manuscript.txt) |
+| S0881 | [澳洲“谢氏打火机”打火机小传](S0881/README.md) | 钟利时 | 531 | [全文](S0881/manuscript.txt) |
+| S0882 | [尸丹辨物两案（回帖拟题）](S0882/README.md) | 钟利时 | 591 | [全文](S0882/manuscript.txt) |
+| S0883 | [抓鸟（回帖拟题）](S0883/README.md) | nangi | 203 | [全文](S0883/manuscript.txt) |
+| S0884 | [借摄像机（回帖拟题）](S0884/README.md) | 我是大鲨鱼 | 217 | [全文](S0884/manuscript.txt) |
+| S0885 | [郝元的大计](S0885/README.md) | bingbing305 | 285 | [全文](S0885/manuscript.txt) |
+| S0886 | [郝元传：血与纱](S0886/README.md) | bingbing305 | 224 | [全文](S0886/manuscript.txt) |
+| S0887 | [握手照片（回帖拟题）](S0887/README.md) | bingbing305 | 187 | [全文](S0887/manuscript.txt) |
+| S0888 | [鲁钝先生（回帖拟题）](S0888/README.md) | 绝不写明特别白 | 263 | [全文](S0888/manuscript.txt) |
+| S0889 | [文总的嘱托（回帖拟题）](S0889/README.md) | 苏小头 | 136 | [全文](S0889/manuscript.txt) |
+| S0890 | [澳宋问答五则（回帖拟题）](S0890/README.md) | WERGO | 115 | [全文](S0890/manuscript.txt) |
+| S0891 | [萧主任上门（回帖拟题）](S0891/README.md) | liutom2 | 220 | [全文](S0891/manuscript.txt) |
+| S0892 | [杭州站最后的电报（回帖拟题）](S0892/README.md) | 以一敌七 | 637 | [全文](S0892/manuscript.txt) |
+| S0893 | [凤凰山庄援军（回帖拟题）](S0893/README.md) | 紫樱花灬沫兮 | 195 | [全文](S0893/manuscript.txt) |
+| S0894 | [澳宋笑话四则（回帖选编拟题）](S0894/README.md) | Avo17000 | 274 | [全文](S0894/manuscript.txt) |
+| S0895 | [元老院之怒（回帖拟题）](S0895/README.md) | de9000 | 246 | [全文](S0895/manuscript.txt) |
+| S0896 | [走进海陵劳刑营](S0896/README.md) | 革命球 | 4,228 | [全文](S0896/manuscript.txt) |
+| S0898 | [符有地劳改农场见闻](S0898/README.md) | DarouwanChen | 1,341 | [全文](S0898/manuscript.txt) |
+| S0899 | [文德嗣在广州考察](S0899/README.md) | 火星熊猫 | 1,357 | [全文](S0899/manuscript.txt) |
+| S0900 | [王洛宾元老在三亚](S0900/README.md) | ziming zhang | 1,816 | [全文](S0900/manuscript.txt) |
+| S0901 | [张大彪传](S0901/README.md) | 酒道醇颐 | 3,871 | [全文](S0901/manuscript.txt) |
+| S0905 | [卢象升骂死席亚洲](S0905/README.md) | 火星后继者 | 890 | [全文](S0905/manuscript.txt) |
+| S0906 | [警惕！邪恶澳宋帝国的入侵](S0906/README.md) | ziming zhang | 1,371 | [全文](S0906/manuscript.txt) |
+| S0908 | [若我成为星空](S0908/README.md) | 落洛的萧 | 3,573 | [全文](S0908/manuscript.txt) |
+| S0910 | [新生（东）罗马帝国皇帝兰度逸闻两则](S0910/README.md) | ziming zhang | 992 | [全文](S0910/manuscript.txt) |
+| S0912 | [鹤傲文集·一块烫石头](S0912/README.md) | 他改变了大明 | 2,664 | [全文](S0912/manuscript.txt) |
+| S0918 | [芳草地开展祭扫烈士公墓活动](S0918/README.md) | 翔龙 | 377 | [全文](S0918/manuscript.txt) |
+| S0919 | [“立春”号上的受降仪式（回帖拟题）](S0919/README.md) | 项天鹰 | 367 | [全文](S0919/manuscript.txt) |
+| S0920 | [临高春晚与兰度的艺术人生（回帖拟题）](S0920/README.md) | look234 | 304 | [全文](S0920/manuscript.txt) |
+| S0922 | [殖民事务部、各贸易公司、各海外站点全力保障春节物资供应](S0922/README.md) | 巴拉莱卡 | 382 | [全文](S0922/manuscript.txt) |
 | W0120 | [临高启明之一个忠心的归化民的申辩](W0120/README.md) | 阿卜杜拉 | 676 | [全文](W0120/manuscript.txt) |

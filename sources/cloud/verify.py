@@ -6575,6 +6575,9 @@ def main():
     r196=by_id(read('receipts-196.csv'))
     require(len(r196)==8 and set(r196)<=original and all(catalog[k]['来源']==r['原入口']for k,r in r196.items()),'196查档页')
     require({r['编号']:r['最长连续归一同文']for r in read('related-196.csv')}=={'2834':'3','2530':'7'},'196同文')
+    m197=by_id(read('transfer-197.csv'))
+    require(set(m197)==set(by_id(read('scope-194.csv'))) and len(m197)==134 and not read('scope-197.csv'),'197迁移')
+    require(sum(int(x['正文分件'])for x in m197.values())==337 and sum(int(x['非空白字符'])for x in m197.values())==397610,'197数量')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
