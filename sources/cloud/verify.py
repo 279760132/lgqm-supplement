@@ -6280,6 +6280,9 @@ def main():
     e142=by_id(read('editions-142.csv'))
     require(set(e142)=={'S0508','S0515'} and all(x['整理SHA256']==checks[k]['原存本SHA256'] for k,x in e142.items()),'142指纹')
     require(Counter(x['编号']for x in read('chapters-142.csv'))=={'S0508':7,'S0515':38} and len(read('annex-142.csv'))==7 and sum(int(z['非空白字符'])for z in read('chapters-142.csv'))==148838,'142连载')
+    q143=by_id(read('queue-143.csv'))
+    require(set(q143)==set(q141)|{'S0739'} and q143['S0739']['分类']=='B' and q143['S0739']['版本指纹']=='e072a512edcc','143待核')
+    require(len(read('lamp-143.csv'))==12 and len(read('volumes-143.csv'))==8,'143分卷')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
