@@ -6360,6 +6360,10 @@ def main():
     q162=by_id(read('queue-162.csv'))
     require(set(q162)==set(q158) and {k for k,x in q162.items() if x['底稿依据']!=q158[k]['底稿依据']}=={'2178','2654','2804'},'162待核依据')
     require(all(q162[k]['版本指纹']==q158[k]['版本指纹']for k in q162) and len(read('pixel-targets-162.csv'))==6 and len(read('pixel-exclusions-162.csv'))==5,'162六处图位')
+    e163,=read('editions-163.csv')
+    require(e163['编号']=='S0910' and e163['整理字符']=='992' and e163['整理SHA256']==checks['S0910']['原存本SHA256'],'163兰度三则')
+    require(len(read('positions-163.csv'))==6 and len(read('queries-163.csv'))==22 and sum(bool(x['快照UTC'])for x in read('queries-163.csv'))==12,'163分题与存页')
+    require(set(by_id(read('scope-163.csv')))==set(by_id(read('scope-156.csv')))|{'S0910'},'163范围')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
