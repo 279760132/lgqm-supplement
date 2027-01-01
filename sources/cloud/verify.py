@@ -6629,6 +6629,13 @@ def main():
     x204,=read('release-additions-204.csv')
     require(x204['编号']=='2477-02' and x204['选本SHA256']==catalog['2477-02']['存本SHA256'] and x204['依据分类']=='项目负责人确认作者已授权转载','204转载')
     require(len(read('sweets-204.csv'))==5 and int(read('chapters-204.csv')[0]['非空白字符'])==138,'204定位')
+    q205=by_id(read('queue-205.csv'))
+    require(set(q205)==set(q204) and {k for k in q205 if q205[k]['底稿依据']!=q204[k]['底稿依据']}=={'2178'},'205待核')
+    x205,=read('release-additions-205.csv')
+    require(x205['编号']=='2178-26' and x205['选本SHA256']==catalog['2178-26']['存本SHA256'] and x205['依据分类']=='项目负责人确认作者已授权转载','205转载')
+    v205=read('index-coverage-205.csv')
+    require(len(v205)==95 and sum(bool(x['选本'])for x in v205)==48 and [x['原序位'] for x in v205 if x['选本']=='2178-26']==['26','67'],'205分选')
+    require([x['003分件SHA256']for x in v205 if x['选本']=='2178-26']==[x['SHA256']for x in read('chapters-205.csv')],'205分章')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
