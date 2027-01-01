@@ -6787,6 +6787,10 @@ def main():
     require(e236['编号']=='S0727-01' and e236['整理SHA256']==catalog['S0727-01']['存本SHA256'] and catalog['S0727-01']['分类']=='A','236分选')
     require(catalog['S0727']['存本SHA256']=='2f9f327c0cd21c1009ea121fd4229aed833269b742bfc8ac64fd75dcaa1f1ab5' and sum(int(x['非空白字符'])for x in read('chapters-236.csv'))==7873,'236母稿')
     require(set(by_id(read('queue-236.csv')))==set(by_id(read('queue-235.csv'))),'236待核')
+    e237,=read('editions-237.csv')
+    require(e237['编号']=='2160-02' and e237['整理SHA256']==catalog['2160-02']['存本SHA256'] and catalog['2160-02']['分类']=='A','237分选')
+    require(catalog['2160-01']['存本SHA256']=='598c533053f3f93813557b8022d238c4f67d0aa6a2df439ec6f16065b427d8a7' and sum(int(x['非空白字符'])for x in read('chapters-237.csv'))==3986,'237母稿')
+    require(set(by_id(read('queue-237.csv')))==set(by_id(read('queue-236.csv'))),'237待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
