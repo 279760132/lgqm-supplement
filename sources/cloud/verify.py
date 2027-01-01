@@ -6739,6 +6739,10 @@ def main():
     r224=read('receipts-224.csv')
     require(len(r224)==len({x['编号']for x in r224})==24 and [x['编号']for x in r224 if x['结果']=='已取公开快照']==['S0237'],'224查档')
     require(set(by_id(read('queue-224.csv')))==set(by_id(read('queue-223.csv'))),'224待核')
+    e225,=read('editions-225.csv')
+    require(e225['编号']=='2455' and e225['整理SHA256']==catalog['2455']['存本SHA256']==by_id(read('editions-012.csv'))['2455']['整理SHA256'] and catalog['2455']['分类']=='A','225选本')
+    require(set(by_id(read('queue-225.csv')))==set(by_id(read('queue-224.csv'))),'225待核')
+    require(len(read('chapters-225.csv'))==21 and len(read('annex-225.csv'))==0,'225分件')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
