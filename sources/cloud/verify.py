@@ -6544,6 +6544,11 @@ def main():
         require(len(read(name+'-191.csv'))==n,'191'+name)
     require(sum(int(r['非空白字符'])for r in read('chapters-191.csv'))==39645 and checks['2412']['正篇覆盖']=='188','191正文')
     require([r['旧稿范围']for r in read('positions-191.csv')if r['编号']=='2412'and r['顺序']=='7']==['263–303'],'191第七章')
+    e192,=read('editions-192.csv')
+    require(e192['编号']=='2473' and e192['整理SHA256']==checks['2473']['原存本SHA256'],'192旧卷')
+    for name,n in [('chapters',8),('links',1),('edits',64),('ranges',17),('nodes',643),('origins',6),('contexts',14)]:
+        require(len(read(name+'-192.csv'))==n,'192'+name)
+    require(sum(int(r['非空白字符'])for r in read('chapters-192.csv'))==54150 and checks['2473']['正篇覆盖']=='867','192正文')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))

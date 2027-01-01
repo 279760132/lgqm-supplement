@@ -40,6 +40,7 @@ figures182 = group('figures-182.csv')
 sections184 = group('sections-184.csv')
 proposal185 = group('proposal-185.csv')
 headings189 = group('headings-189.csv')
+origins192 = group('origins-192.csv')
 mastheads176 = group('mastheads-176.csv')
 
 
@@ -441,6 +442,23 @@ def section(k, entry, book, tag, parts, extras):
             for r in chain185:
                 lines.append(f"- [PID {r['发文号']}](<{r['固定链接']}>) · {clean(r['署名'])} · {clean(r['范围'])}")
             lines.append('')
+    refs192 = [r for r in origins192.get(k, ()) if r['选本SHA256'] == digest and r['核稿批次'] == tag]
+    if refs192:
+        lines.extend(['**署名及使用范围**　[声明与章节入口](../origins-192.md) · [位置与指纹](../origins-192.csv)', ''])
+        if k == 'S0049-39':
+            lines.extend([f"[首帖征题与目录](<{refs192[0]['目录或原帖']}>) · [母稿用词核对](../contexts-192.csv)", ''])
+        else:
+            lines.extend(['作者对设定引用提出两项要求，勿提及家人，勿安排其人物死亡。原页的修正建议另列附录。', ''])
+        for r in refs192:
+            item192 = (parts if r['类别'] == '分章' else extras)[int(r['顺序']) - 1]
+            check(item192['SHA256'] == r['分件SHA256'], k)
+            label192 = clean(r['目录题名或标签'])
+            if k == 'S0049-39':
+                label192 = f"目录{r['目录或条件行']}行 {label192} · 第{r['楼层']}楼 {r['发表时间或题录日期']}"
+            elif r['类别'] == '附录' and r['顺序'] == '1':
+                label192 += '，第485至490行'
+            lines.append(f"- [{label192}](<{r['分件位置']}>)")
+        lines.append('')
     refs189 = [r for r in headings189.get(k, ()) if r['选本SHA256'] == digest and r['核稿批次'] == tag]
     if refs189:
         first189 = refs189[0]
