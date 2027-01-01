@@ -7015,6 +7015,10 @@ def main():
     require(all(k in pending and catalog[k]['署名']=='量子玫瑰' for k in ('S0068-04','S0422-06')),'298异署')
     require(set(by_id(read('queue-299.csv')))==set(by_id(read('queue-298.csv'))),'299待核')
     require(len(read('treaty-299.csv'))==len(read('treaty-posts-299.csv'))==7 and len(read('treaty-trial-299.csv'))==1,'299条款')
+    e300,=read('editions-300.csv')
+    require(e300['编号']=='S0740-27' and e300['整理SHA256']==catalog['S0740-27']['存本SHA256'],'300画像')
+    require(len(read('chapters-300.csv'))==1 and len(read('portrait-lines-300.csv'))==40 and len(read('portrait-project-300.csv'))==17,'300明细')
+    require(set(by_id(read('queue-300.csv')))==set(by_id(read('queue-299.csv'))),'300待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
