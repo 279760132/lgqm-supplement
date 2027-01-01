@@ -1437,3 +1437,11 @@ S0261第七件重段首遍另存，后续旧行号减16。旧稿与原分件未�
 ## 108 · [诸神之战](shenyang-108.md)
 
 2795 依原注校正取装备的路程两处和城墙方向一处。086原稿保留，108六章选本76,839字，SHA-256 为 c739a480e1514431783c020e66e38990ad5027571acdfe0e1bf5cc913cf9bdd4。另存原注两件41字。[校记](shenyang-108.csv) · [版本](editions-108.csv) · [同署比对](byline-108.md) · [回帖时间](rights-108.md)。
+
+## 109 · [两篇开工与两部待校](review-109.md)
+
+[末联空白](s0880-109.csv) · [打火机小传](lighter-109.csv) · [崇祯小题](chongzhen-109.csv) · [跨楼信件](confession-109.csv)。
+
+- S0880　69454f8e18cbd874b9a8480a8e245a8788900fac0f4d181341ed4f4dbca2db8a
+- S0881　e47d131f6875d7625e0d6efe3395bec2bd7fce85e58cbacd11e53c28ebdb087d
+- S0102　d0d7fe3176529ccd0d4cf2ce7a52736c5d0e3738fbdc047fdb8f1fd93cf89389
