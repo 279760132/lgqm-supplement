@@ -32,6 +32,7 @@ def group(name):
 
 
 links_by_id165 = group('byline-165.csv')
+history168 = group('counterpart-168.csv')
 
 
 def previous_links(by_batch, records, chapters):
@@ -91,6 +92,15 @@ def section(k, entry, book, tag, parts, extras):
 
     if k == 'S0912' and digest == '0fe526497eb8bb36b8445490f55f56e8946b10bc52851ad64d426c79e5024762':
         lines.extend(['[文集原发题号5529](https://lgqmonline.top/thread-5529-1-1.html) · [旧页与末篇范围](../review-164.md)', ''])
+    matches168 = [r for r in history168.get(k, ()) if r['选本SHA256'] == digest]
+    if matches168:
+        lines.extend(['**历史版本对照**　[同文与转载范围](../counterpart-168.md)', ''])
+        for r in matches168:
+            h, path = r['原库提交'], r['文件路径']
+            a, b = r['原页起行'], r['原页末行']
+            ref = f'https://github.com/lzjluzijie/lgqm/blob/{h}/{path}#L{a}-L{b}'
+            lines.append(f'- [{path} 第{a}至{b}行](<{ref}>) · 修订 {h[:8]}')
+        lines.append('')
     if k in ('S0786','S0787','S0788','S0789'):
         lines.extend(['[日报汇编页署名与逐段对照](../release-042.md) · [补署记录](../release-042.csv)', ''])
     if k in group('anchors-042.csv'):

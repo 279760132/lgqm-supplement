@@ -6384,6 +6384,12 @@ def main():
     require(set(e167)=={'2772','2508'} and all(r['整理SHA256']==checks[k]['原存本SHA256'] for k,r in e167.items()),'167选本')
     require(len(read('edits-167.csv'))==14 and len(read('annex-167.csv'))==6 and len(read('chapters-167.csv'))==38,'167分件')
     require(sum(int(r['非空白字符'])for r in read('chapters-167.csv') if r['编号']=='2772'and int(r['顺序'])>=10)==20698,'167新增五节')
+    q168=by_id(read('queue-168.csv'))
+    vv168=read('variants-168.csv')
+    require(set(q168)==set(q167)and {k for k in q168 if q168[k]['底稿依据']!=q167[k]['底稿依据']}=={x['编号'] for x in vv168},'168八篇依据')
+    require(len(vv168)==70 and len({(x['编号'],x['疑点行'],x['疑点列'])for x in vv168})==34,'168存疑位置')
+    rows168=read('counterpart-168.csv')
+    require(len(rows168)==58 and len({x['编号']for x in rows168})==28,'168完整同文')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
