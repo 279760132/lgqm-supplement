@@ -1,0 +1,5 @@
+﻿编号,顺序,分件名,起行,止行,非空白字符,SHA256,来源
+S0743,1,接到任命（拟题）,1,4,129,91b88b3291bd53bbeb739db0a8af2d099800440420054c9290ff263102fc1708,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/768413.md#L10
+S0743,2,督工谈话（拟题）,5,12,266,1402d555b3643af550b534d10a9bed2af3fc7b473191301ca96ad0ff53f9416e,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/768413.md#L50
+S0743,3,海南往事（拟题）,13,18,426,df479c8d31ad6d3209e0a0acdb875002d057dcc59cfad2ab288958c1c5bb9e9c,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/768413.md#L988
+S0743,4,启航儋州,19,41,1656,c6dac6accd3d2dc9c5fcd889cbb5bf6d114c6942a3530bc5cf59cb02cde91470,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/768413.md#L1362
