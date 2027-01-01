@@ -6442,6 +6442,11 @@ def main():
     require(len(fol176)==95 and sum(bool(r['选本'])for r in fol176)==43 and {int(r['原序位'])for r in fol176 if r['选本']=='2178-10'}=={10,58},'176题序')
     require(len(read('chapters-176.csv'))==2 and not read('annex-176.csv') and len(read('trade-overlap-176.csv'))==30,'176分件')
     require(len(read('mastheads-176.csv'))==69 and len({r['编号'] for r in read('mastheads-176.csv')})==68,'176署名')
+    e177=by_id(read('editions-177.csv'))
+    require(set(e177)=={'2152','2171','2176','2209'} and all(r['整理SHA256']==checks[k]['原存本SHA256'] for k,r in e177.items()),'177选本')
+    for name,n in [('edits',21),('annex',4),('chapters',22),('ranges',5),('nodes',609),('origins',4)]:
+        require(len(read(name+'-177.csv'))==n,'177'+name)
+    require(sum(int(r['非空白字符']) for r in read('chapters-177.csv'))==50073 and checks['2171']['正篇覆盖']=='41' and checks['2209']['正篇覆盖']=='15','177正文与同文')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
