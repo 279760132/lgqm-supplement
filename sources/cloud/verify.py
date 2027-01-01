@@ -6419,6 +6419,15 @@ def main():
     p173=read('places-173.csv')
     require(len(p173)==113 and len({r['固定阅读位置']for r in p173})==56 and sum(r['比较']=='逐字同'for r in p173)==104,'173定位')
     require(sum(x['回执批次']=='173'for x in read('receipts-173.csv'))==17 and len(read('title-173.csv'))==10,'173查档')
+    q174=by_id(read('queue-174.csv'))
+    rec174=by_id(read('receipts-174.csv'))
+    require(set(q174)==set(q173) and {k for k in q174 if q174[k]['底稿依据']!=q173[k]['底稿依据']}==set(rec174),'174待核')
+    require(len(rec174)==8 and sum(int(r['处数']) for r in rec174.values())==17,'174查档')
+    for k,r in rec174.items():
+        loc=[p for p in p173 if p['编号']==k and p['固定阅读位置'].split('#')[0]==r['原入口']]
+        require(len(loc)==int(r['处数']) and '、'.join(dict.fromkeys(p['固定阅读位置'].split('#pid')[1] for p in loc))==r['固定发文号'],'174原发页'+k)
+    cross174=read('postranges-174.csv')
+    require(len(cross174)==81 and len({r['固定发文号'] for r in cross174})==80 and len({r['编号'] for r in cross174})==11,'174跨帖')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))

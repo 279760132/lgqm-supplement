@@ -34,6 +34,7 @@ def group(name):
 links_by_id165 = group('byline-165.csv')
 history168 = group('counterpart-168.csv')
 postmarks170 = group('postmarks-170.csv')
+postranges174 = group('postranges-174.csv')
 
 
 def previous_links(by_batch, records, chapters):
@@ -107,6 +108,15 @@ def section(k, entry, book, tag, parts, extras):
         lines.extend(['**北朝固定发文号**　[分件对照与转载范围](../postmarks-170.md)', ''])
         for r in links170:
             lines.append(f"- 第{r['顺序']}件 · [PID {r['固定发文号']}](<{r['分件存档']}>) · {clean(r['发文署名'])} · {r['定位性质']}")
+        lines.append('')
+    links174 = [r for r in postranges174.get(k, ()) if r['选本SHA256'] == digest]
+    if links174:
+        lines.extend(['**北朝分件定位补录**　[跨帖范围与差异](../postranges-174.md)', ''])
+        chapters174 = defaultdict(list)
+        for r in links174:
+            chapters174[r['顺序']].append(f"[PID {r['固定发文号']}](<{r['分件存档']}>)")
+        for ord174, pointers174 in chapters174.items():
+            lines.append(f"- 第{ord174}件 · " + ' · '.join(pointers174))
         lines.append('')
     if k in ('S0786','S0787','S0788','S0789'):
         lines.extend(['[日报汇编页署名与逐段对照](../release-042.md) · [补署记录](../release-042.csv)', ''])
