@@ -6308,6 +6308,10 @@ def main():
     require(set(q149)==set(q146)-{'S0883'} and len(q149)==55,'149待核')
     require(set(by_id(read('scope-149.csv')))==set(by_id(read('scope-147.csv')))|{'S0883'},'149转载范围')
     require(read('editions-149.csv')==[e110['S0883']] and len(read('bird-149.csv'))==7 and read('review-149.csv')[0]['分类']=='A','149原字')
+    e150,=read('editions-150.csv')
+    require(e150['编号']=='S0896' and e150['整理SHA256']==checks['S0896']['原存本SHA256'] and e150['整理字符']=='4228','150选本')
+    require(len(read('chapters-150.csv'))==5 and len(read('annex-150.csv'))==1 and len(read('hailing-edits-150.csv'))==15,'150分件及订正')
+    require(set(by_id(read('scope-150.csv')))==set(by_id(read('scope-149.csv')))|{'S0896'},'150转载范围')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
