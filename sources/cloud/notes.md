@@ -1469,3 +1469,11 @@ S0261第七件重段首遍另存，后续旧行号减16。旧稿与原分件未�
 
 - 2479-02　f3b024c620dcc33415a12aa57f304c816c03935b70e6dec378d418ef2ca7a205
 - 2479-03　6092fad72af56d48a16967d723f0f1336e3bef9159559c869724325cfe272f12
+
+## 113 · [广州女学堂与两部教育题材连载](review-113.md)
+
+[原发八楼](school-113.csv) · [连载分件](origins-113.csv) · [军校引号](edits-113.csv) · [附录](annex-113.csv)。
+
+- 2370　d827078010f48f7eab269bd4efd907f843045a18c918a5b3beb363af5a64c184
+- 2190　53b897ededff23ffbe4dacf85bc39ec97ab5f6759e55f5e9bcaf35b3f04ff43f
+- 2214　db3ce727ebeb7388621e40fadb48a359d592a7b2fba22bf9a8fab85eabf4ec9c

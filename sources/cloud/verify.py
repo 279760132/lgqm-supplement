@@ -614,6 +614,16 @@ def main():
         require(r['归一SHA256']==checks[k]['归一SHA256'] and r['整理SHA256']==catalog[k]['存本SHA256'],k)
         require(int(r['基线字符'])-int(r['整理字符'])==(25 if k=='2479-02' else 19),k)
         editions[k]=r
+    e113=by_id(read('editions-113.csv'))
+    require(set(e113)=={'2190','2214','2370'},'113版本')
+    for k,r in e113.items():
+        if k=='2370':
+            require(editions[k]['整理SHA256']==r['整理SHA256'] and editions[k]['分件数']=='1',k)
+        else:
+            require(k not in editions,k)
+        require(r['基线SHA256']==checks[k]['原存本SHA256'] and r['归一SHA256']==checks[k]['归一SHA256'],k)
+        require(r['整理SHA256']==catalog[k]['存本SHA256'] and r['整理字符']==catalog[k]['非空白字符'],k)
+        editions[k]=r
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -5958,6 +5968,29 @@ def main():
     require([len(read(t+'-112.csv'))for t in ['names','edits','witnesses','overlap','panels']]==[36,14,14,7,2],'112证据')
     require([x['003行']for x in read('panels-112.csv')]==['427','465'],'112试校位置')
     require(checks['2479-03']['正篇覆盖']=='127' and checks['2479-03']['归一长度']=='9014','112同文保留')
+    batch=by_id(read('review-113.csv'))
+    q113=by_id(read('queue-113.csv'))
+    require(set(batch)==set(e113) and set(q113)==set(q112),'113承接')
+    require(len(q113)==56 and all(x['113批末']=='待核' for x in q113.values()),'113待核')
+    require({k for k,x in q113.items()if x['本批处理']!='沿用旧记录'}=={'2370'},'113逐项')
+    require({k:x['分类']for k,x in batch.items()}=={'2370':'B','2190':'D','2214':'D'},'113分类')
+    ch=read('chapters-113.csv')
+    ax=read('annex-113.csv')
+    school=read('school-113.csv')
+    require(len(ch)==25 and len(ax)==6 and len(school)==len({x['PID']for x in school})==8,'113分件')
+    require([x['原楼'] for x in school]==list('12345678') and sum(int(x['段数'])for x in school[1:])==62,'113复核楼号')
+    require([x['分件SHA256']for x in school]==[x['SHA256']for x in ax+ch if x['编号']=='2370'],'113发文指纹')
+    for k,r in e113.items():
+        parts113=[x for x in ch if x['编号']==k]
+        require(len(parts113)==int(r['分件数'])==int(batch[k]['分件数']) and r['整理SHA256']==batch[k]['存本SHA256'],k)
+        require(sum(int(x['非空白字符'])for x in parts113)==int(r['整理字符'])==int(batch[k]['非空白字符']),k)
+        require(len([x for x in ax if x['编号']==k])==int(batch[k]['附录数']),k)
+        line=1
+        for i,x in enumerate(parts113,1):
+            require(int(x['顺序'])==i and int(x['起行'])==line<=int(x['止行']),k)
+            line=int(x['止行'])+1
+    require([len(read(t+'-113.csv'))for t in ['names','edits','witnesses','overlap','origins','school-links','snapshots']]==[36,14,4,13,18,21,20],'113证据')
+    require([int(e113[k]['整理字符'])for k in ('2190','2214','2370')]==[25884,34889,3932],'113选本')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
