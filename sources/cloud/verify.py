@@ -632,11 +632,12 @@ def main():
         require(r['基线SHA256']==checks[k]['原存本SHA256'] and r['归一SHA256']==checks[k]['归一SHA256'],k)
         require(r['整理SHA256']==catalog[k]['存本SHA256'] and r['整理字符']==catalog[k]['非空白字符'],k)
         editions[k]=r
+    e127,=read('editions-127.csv')
     e114=by_id(read('editions-114.csv'))
     require(set(e114)=={'2278-02','2278-06','2278-06-02','2395-01'},'114版本')
     for k,r in e114.items():
         require(k not in editions and r['基线SHA256']==checks[k]['原存本SHA256'],k)
-        require(r['归一SHA256']==checks[k]['归一SHA256'] and r['整理SHA256']==catalog[k]['存本SHA256'],k)
+        require(r['归一SHA256']==checks[k]['归一SHA256'] and r['整理SHA256']==(e127['基线SHA256'] if k=='2278-06-02' else catalog[k]['存本SHA256']),k)
         require(int(r['整理字符'])-int(r['基线字符'])=={'2278-06':2,'2278-06-02':1}.get(k,0),k)
         editions[k]=r
     e115=by_id(read('editions-115.csv'))
@@ -682,6 +683,9 @@ def main():
     require(e126['编号']=='S0726' and e126['基线SHA256']==editions['S0726']['整理SHA256'] and e126['基线字符']=='123075','126基线')
     require(e126['整理SHA256']=='7e3a1fe801b9701c8adcce3dafc62b5637bbb8e0f696ca289b977350f57cc308' and e126['整理字符']=='256542','126选本')
     editions['S0726']=e126
+    require(e127['编号']=='2278-06-02' and e127['基线字符']==e114['2278-06-02']['整理字符']=='4025','127校前')
+    require(e127['整理字符']=='4026' and e127['整理SHA256']=='949c2cadb5a507dcf5c602274945574deceb515a853ef810d86af75bdf63dd1d','127校后')
+    editions['2278-06-02']=e127
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -6203,6 +6207,13 @@ def main():
     require(len(read('annex-126.csv'))==5 and len(read('reserved-126.csv'))==8 and len(read('collation-126.csv'))==22,'126对读')
     require(len(read('lookup-126.csv'))==20 and sum(bool(x['快照'])for x in read('lookup-126.csv'))==9,'126旧页')
     require(by_id(read('review-126.csv'))['S0726']['分类']=='D','126连载')
+    q127=by_id(read('queue-127.csv'))
+    require(set(q127)==set(q126)-{'2278-06-02'} and all(x['127批末']=='待核'for x in q127.values()),'127待核')
+    require({k for k,x in q127.items()if x['底稿依据']!=q126[k]['底稿依据']}=={'2294'},'127回查')
+    require(set(by_id(read('scope-127.csv')))==set(by_id(read('scope-125.csv')))|{'2278-06-02'},'127公开范围')
+    r127,=read('review-127.csv')
+    require(r127['分类']=='A' and r127['存本SHA256']==e127['整理SHA256']==read('chapters-127.csv')[0]['SHA256'],'127选本')
+    require([len(read(n+'-127.csv'))for n in ('chapters','annex','mahjong','boundaries','names')]==[1,0,5,18,12],'127校记')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
