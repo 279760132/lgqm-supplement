@@ -7010,6 +7010,9 @@ def main():
     require(set(by_id(read('queue-297.csv')))==set(by_id(read('queue-296.csv'))),'297待核')
     require(len(read('twins-297.csv'))==5 and len(read('repeat-sites-297.csv'))==11,'297校据')
     require([i for i,(a,b) in enumerate(zip(read('chapters-108.csv'),read('chapters-297.csv'),strict=True),1) if a!=b]==[2],'297章序')
+    require(set(by_id(read('queue-298.csv')))==set(by_id(read('queue-297.csv'))),'298待核')
+    require(len(read('receipts-298.csv'))==23 and len(read('zhihu-links-298.csv'))==102 and len(read('forum-refs-298.csv'))==3,'298追查')
+    require(all(k in pending and catalog[k]['署名']=='量子玫瑰' for k in ('S0068-04','S0422-06')),'298异署')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
