@@ -7000,6 +7000,10 @@ def main():
     require(e295['编号']=='S0095-38' and e295['整理SHA256']==catalog['S0095-38']['存本SHA256'],'295回帖')
     require(len(read('ginkgo-lines-295.csv'))==8 and len(read('ginkgo-project-295.csv'))==30 and len(read('ginkgo-source-295.csv'))==5,'295项目及来源')
     require(set(by_id(read('queue-295.csv')))==set(by_id(read('queue-294.csv'))),'295待核')
+    e296,=read('editions-296.csv')
+    require(e296['编号']=='2342-01' and e296['整理SHA256']==catalog['2342-01']['存本SHA256'],'296自立')
+    require(len(read('chapters-296.csv'))==9 and len(read('inn-lines-296.csv'))==133 and len(read('inn-project-296.csv'))==41,'296分件')
+    require(set(by_id(read('queue-296.csv')))==set(by_id(read('queue-295.csv'))),'296待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
