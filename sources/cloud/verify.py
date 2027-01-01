@@ -5327,6 +5327,23 @@ def main():
     count98=sum(int(x['正文分件'])for x in earlier98.values())+sum(int(x['分章复验数'])for x in released.values())
     chars98=sum(int(x['非空白字符'])for x in earlier98.values())+sum(int(catalog[k]['非空白字符'])for k in released)
     require((count98,chars98)==(130,226594) and f'共{count98}件、{chars98:,}字' in (base/'review-098.md').read_text(),'098书目分件与字符')
+    batch=by_id(read('review-099.csv'))
+    require(set(batch)=={'S0856'} and catalog['S0856']['分类']=='A','099选本')
+    entry=batch['S0856']
+    ch,=read('chapters-099.csv')
+    ax,=read('annex-099.csv')
+    rec,=read('release-additions-099.csv')
+    require(entry['存本SHA256']==catalog['S0856']['存本SHA256']==rec['选本SHA256']==ch['SHA256']==checks['S0856']['原存本SHA256']=='b42c5d2d382c59d99718d2f04410a99c74b3aceb7f5695d334ba04a906bb4e19','099指纹')
+    require(ch['非空白字符']==entry['非空白字符']=='447' and ax['编号']==ch['编号']==rec['编号']=='S0856' and rec['公开范围']=='仅公开书目','099范围')
+    require(len(read('candidates-099.csv'))==4 and len(read('search-099.csv'))==8,'099来源')
+    require(Counter(x['编号']for x in read('names-099.csv'))==dict.fromkeys('S0856 S0857 S0858 S0859'.split(),12),'099项目对照')
+    queue=by_id(read('queue-099.csv'))
+    require(set(queue)=={r['编号']for r in read('queue-098.csv')if r['098批末']=='待核'} and len(queue)==52,'099承接')
+    trial=by_id(read('variants-099.csv'))
+    require(len(trial)==15 and sum(int(x['重字组数'])for x in trial.values())==19,'099重字')
+    require({k for k,r in queue.items()if r['本批处理']=='核对重字与来源'}==set(trial),'099复核')
+    for k,x in trial.items():
+        require(x['选本SHA256'][:12]==queue[k]['版本指纹'] and x['试校SHA256']!=x['选本SHA256'],k)
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
