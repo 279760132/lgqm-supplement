@@ -1,0 +1,10 @@
+﻿编号,顺序,分件名,起行,止行,非空白字符,SHA256,来源
+2334,1,原题,1,2,8,5f99452dfc46a1e8ce43eafbe4e1138becf8ae595b394b7c22e4ac854852edf2,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/将欧洲踩在脚下.txt#L327-L327
+2334,2,库尔特的信,3,28,1590,6950ebf8d0254f7ffd30ee603531ca23e92715a59fc90c0873c9dba3089e6f44,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/将欧洲踩在脚下.txt#L336-L360
+2334,3,船上集结,29,76,1925,64b45abb8297078a3059b50f81d9041026270e7046e0e2d6e499cff19c52864b,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/将欧洲踩在脚下.txt#L368-L414
+2334,4,发现远船,77,98,1584,7194cd9b169dbc0c11a220c682a032c2f2c4dedb98e1c3d020fc00ce522c2c40,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/将欧洲踩在脚下.txt#L422-L442
+2334,5,离港,99,106,454,1796b548131a2bbd4fbc34fdcfd4576414f86d5876b24ab1dd8e7b7897007f74,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/将欧洲踩在脚下.txt#L450-L456
+2334,6,改订后的牌局,107,164,4991,cd2d0cb905208a32e85d47f3de0c3accf654d37e4a0cff0e43a7223925b0a1c1,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/将欧洲踩在脚下.txt#L491-L565
+2334,7,巡视甲板,165,200,2606,0e9825910e4e51b3e4df7999be68aab56067bed0fcf9b8be4f5ab0d7c364bc31,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/将欧洲踩在脚下.txt#L637-L677
+2334,8,登高辨船,201,206,416,de04858a06118944f6fb3a9484e02c0364c70620fec393f405ba27c2ac0a2fd2,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/将欧洲踩在脚下.txt#L736-L740
+2334,9,叙述中的舰队背景,207,227,1575,91e46708c1f439203d32f4ce31648bd5183e8f6b42bcdb8f4b139de29dd54855,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/将欧洲踩在脚下.txt#L742-L762
