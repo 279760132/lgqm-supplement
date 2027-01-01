@@ -6811,6 +6811,10 @@ def main():
     u243={x['原入口']:x['回执SHA256']for x in (r243+read('receipts-240.csv')) if x['编号'] in ('S0452','S0476','S0491')}
     require(len(u243)==13 and u243=={x['原入口']:x['回执SHA256']for x in read('threads-243.csv')},'243分帖')
     require(set(by_id(read('queue-243.csv')))==set(by_id(read('queue-242.csv'))),'243待核')
+    e244,=read('editions-244.csv')
+    require(e244['编号']=='S0740-11' and e244['整理SHA256']==catalog['S0740-11']['存本SHA256'] and catalog['S0740-11']['分类']=='A','244分选')
+    require(catalog['S0740']['存本SHA256']=='eff626a4b44173351b020fe3ed7608fc35abc905d375287372821e9b9c2b5747' and sum(int(x['非空白字符'])for x in read('chapters-244.csv'))==9069,'244母稿')
+    require(set(by_id(read('queue-244.csv')))==set(by_id(read('queue-243.csv'))),'244待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
