@@ -611,7 +611,7 @@ def main():
     require(set(e112)=={'2479-02','2479-03'},'112版本')
     for k,r in e112.items():
         require(k not in editions and r['基线SHA256']==checks[k]['原存本SHA256'],k)
-        require(r['归一SHA256']==checks[k]['归一SHA256'] and r['整理SHA256']==catalog[k]['存本SHA256'],k)
+        require(r['归一SHA256']==checks[k]['归一SHA256'] and r['整理SHA256']==(by_id(read('editions-115.csv'))[k]['基线SHA256'] if k=='2479-03' else catalog[k]['存本SHA256']),k)
         require(int(r['基线字符'])-int(r['整理字符'])==(25 if k=='2479-02' else 19),k)
         editions[k]=r
     e113=by_id(read('editions-113.csv'))
@@ -630,6 +630,17 @@ def main():
         require(k not in editions and r['基线SHA256']==checks[k]['原存本SHA256'],k)
         require(r['归一SHA256']==checks[k]['归一SHA256'] and r['整理SHA256']==catalog[k]['存本SHA256'],k)
         require(int(r['整理字符'])-int(r['基线字符'])=={'2278-06':2,'2278-06-02':1}.get(k,0),k)
+        editions[k]=r
+    e115=by_id(read('editions-115.csv'))
+    require(set(e115)=={'2479-03','S0033'},'115版本')
+    for k,r in e115.items():
+        if k=='2479-03':
+            require(editions[k]['整理SHA256']==r['基线SHA256'] and editions[k]['整理字符']==r['基线字符']=='10092',k)
+            require(r['整理字符']=='10085' and checks[k]['正篇覆盖']=='127',k)
+        else:
+            require(k not in editions and r['基线SHA256']==checks[k]['原存本SHA256'],k)
+            require(r['整理字符']=='186305' and checks[k]['正篇覆盖']=='28',k)
+        require(r['归一SHA256']==checks[k]['归一SHA256'] and r['整理SHA256']==catalog[k]['存本SHA256'],k)
         editions[k]=r
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
@@ -6024,6 +6035,33 @@ def main():
             line=int(x['止行'])+1
     require([len(read(t+'-114.csv'))for t in ['names','edits','witnesses','overlap','mines','northup','markers','zhang']]==[84,14,4,9,19,8,9,5],'114证据')
     require(checks['2278-02']['正篇覆盖']=='171','114同文保留')
+    batch=by_id(read('review-115.csv'))
+    q115=by_id(read('queue-115.csv'))
+    require(set(batch)==set(e115) and set(q115)==set(q114)-{'2479-03'},'115承接')
+    require(len(q115)==56 and all(x['115批末']=='待核' for x in q115.values()),'115待核')
+    rel115=by_id(read('release-additions-115.csv'))
+    require(set(rel115)=={'2479-03'} and batch['2479-03']['分类']=='A' and batch['S0033']['分类']=='D','115分类')
+    scope115=by_id(read('scope-115.csv'))
+    require(set(scope115)==set(scope114)|set(rel115),'115转载范围')
+    for k,x in rel115.items():
+        require(x['选本SHA256']==batch[k]['存本SHA256']==scope115[k]['选本SHA256'] and x['公开范围']=='仅公开书目',k)
+    ch=read('chapters-115.csv')
+    ax=read('annex-115.csv')
+    require(len(ch)==64 and len(ax)==3,'115分件')
+    for k,r in e115.items():
+        parts115=[x for x in ch if x['编号']==k]
+        require(len(parts115)==int(r['分件数'])==int(batch[k]['分件数']) and r['整理SHA256']==batch[k]['存本SHA256'],k)
+        require(sum(int(x['非空白字符'])for x in parts115)==int(r['整理字符'])==int(batch[k]['非空白字符']),k)
+        require(len([x for x in ax if x['编号']==k])==int(batch[k]['附录数']),k)
+        line=1
+        for i,x in enumerate(parts115,1):
+            require(int(x['顺序'])==i and int(x['起行'])==line<=int(x['止行']),k)
+            line=int(x['止行'])+1
+    require(ch[:6]==[x for x in read('chapters-112.csv') if x['编号']=='2479-03'][:6] and ch[6]['非空白字符']=='1337','南洋七件')
+    lu=read('lushun-chapters-115.csv')
+    require([x['逐件SHA256']for x in lu[:57]]==[x['SHA256'] for x in ch[7:]],'线上版')
+    require([int(x['章号'])for x in lu[57:]]==list(range(45,65)) and sum(int(x['有效字符'])for x in lu[57:])==54229,'重构版')
+    require([len(read(t+'-115.csv'))for t in ['names','changes','markers','overlap','spacing','lushun-files','lushun-positions','lushun-overlap']]==[24,863,3,10,9,90,59,31],'115证据')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
@@ -6036,10 +6074,11 @@ def main():
             if name in ('leads-008.csv','leads-009.csv','leads-010.csv','leads-011.csv','leads-012.csv','leads-013.csv','leads-014.csv','leads-015.csv','leads-016.csv','leads-017.csv','leads-018.csv'):
                 require(x['原帖']==catalog[k]['来源'] and x['作品']==catalog[k]['作品'],k)
     refs['S0631'].append('chapters.csv')
+    refs['S0033'].append('lushun-positions-115.csv')
     for k,x in progress.items():
         require(x['类别']==catalog[k]['分类'] and x['作品']==catalog[k]['作品'],k)
         require(x['证据表']==('、'.join(refs[k]) or 'leads.md'),k)
-        state='仅取得已制旧版' if k=='S0631' else '有专项核查记录' if refs[k] else '题录初筛'
+        state='已取连载两版' if k=='S0033' else '仅取得已制旧版' if k=='S0631' else '有专项核查记录' if refs[k] else '题录初筛'
         require(x['进度']==state,k)
     print(len(catalog), Counter(x['分类'] for x in catalog.values()), '未取',len(pending))
 
