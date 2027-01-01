@@ -673,6 +673,11 @@ def main():
     require(e123['编号']=='2159' and e123['基线SHA256']==checks['2159']['原存本SHA256'] and e123['基线字符']=='38525','123基线')
     require(e123['整理字符']=='38504' and e123['整理SHA256']=='9da8f3120faeae2922ad17ff4ea55954fb2ff1cc17d764cf457cbdf8d1286f22','123选本')
     editions['2159']=e123
+    e125=by_id(read('editions-125.csv'))
+    require(set(e125)=={'S0889','S0890','S0891'},'125三篇')
+    for k,x in e125.items():
+        require(k not in editions and x['整理SHA256']==checks[k]['原存本SHA256']==catalog[k]['存本SHA256'] and x['归一SHA256']==checks[k]['归一SHA256'],k)
+        editions[k]=x
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -6179,6 +6184,12 @@ def main():
     require(set(q124)==set(q123) and all(q124[k]['版本指纹']==x['版本指纹'] and q124[k]['124批末']=='待核' for k,x in q123.items()),'124待核')
     require({k for k,x in q124.items() if x['底稿依据']!=q123[k]['底稿依据']}=={'2804','2846','2889','2818','2324','2665','2318'},'124七篇')
     require([len(read(n+'-124.csv'))for n in ('huijipages','zhaogui','agui','masked')]==[8,27,87,17],'124图位与遮字')
+    require(set(by_id(read('scope-125.csv')))==set(by_id(read('scope-120.csv')))|set(e125) and set(by_id(read('release-additions-125.csv')))==set(e125),'125转载范围')
+    require(len(read('names-125.csv'))==36 and len(read('witnesses-125.csv'))==3,'125排重')
+    for k,x in by_id(read('review-125.csv')).items():
+        parts=[z for z in read('chapters-125.csv')if z['编号']==k]
+        require(len(parts)==len([z for z in read('annex-125.csv')if z['编号']==k])==int(x['分件数'])==(3 if k=='S0890' else 1),k)
+        require(x['分类']=='A' and sum(int(z['非空白字符'])for z in parts)==int(e125[k]['整理字符'])=={'S0889':136,'S0890':115,'S0891':220}[k],k)
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
