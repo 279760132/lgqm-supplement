@@ -6254,6 +6254,8 @@ def main():
     s134=read('snapshots-134.csv')
     require(len(s134)==12 and sum(bool(r['快照'])for r in s134)==7 and sum(int(r['长段数'] or 0)for r in s134)==4019,'134快照')
     require(len(read('volume-134.csv'))==29 and len(read('image-refs-134.csv'))==10 and all(r['状态']=='404' for r in read('image-refs-134.csv')),'134异文及图位')
+    d135=by_id(read('directory-135.csv'))
+    require(len(d135)==58 and sum(x['目录状态']=='完结' for x in d135.values())==13 and sum(x['署名核对']=='同署'for x in d135.values())==48,'135目录对照')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
@@ -6270,6 +6272,7 @@ def main():
     refs['S0724'].append('review-120.csv')
     refs['S0722'].append('review-117.csv')
     refs['S0033'].append('lushun-positions-115.csv')
+    for k in original.intersection(d135):refs[k].append('directory-135.csv')
     for k,x in progress.items():
         require(x['类别']==catalog[k]['分类'] and x['作品']==catalog[k]['作品'],k)
         require(x['证据表']==('、'.join(refs[k]) or 'leads.md'),k)
