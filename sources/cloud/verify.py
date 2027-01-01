@@ -447,7 +447,7 @@ def main():
         editions[k]=r
     rev86=read('links2795-086.csv')
     require(len(rev86)==3 and rev86[0]['拼合后文本SHA256']==rev86[1]['拼合后文本SHA256'],'2795重排')
-    require(rev86[2]['028段SHA256']==editions['2795']['整理SHA256'] and rev86[2]['拼合后文本SHA256']==catalog['2795']['存本SHA256'],'2795版本链')
+    require(rev86[2]['028段SHA256']==editions['2795']['整理SHA256'] and rev86[2]['拼合后文本SHA256']==by_id(read('editions-108.csv'))['2795']['基线SHA256'],'2795版本链')
     require(int(rev86[2]['非空白字符'])+int(rev86[1]['非空白字符'])==int(editions['2795']['整理字符']),'2795字数')
     editions['2795']=dict(editions['2795'],整理字符=rev86[2]['非空白字符'],整理SHA256=rev86[2]['拼合后文本SHA256'])
     e87=by_id(read('editions-087.csv'))
@@ -577,6 +577,12 @@ def main():
     for k,r in e107.items():
         require(k not in editions and r['基线SHA256']==checks[k]['原存本SHA256'] and r['归一SHA256']==checks[k]['归一SHA256'],k)
         require(r['整理SHA256']==catalog[k]['存本SHA256'],k)
+        editions[k]=r
+    e108=by_id(read('editions-108.csv'))
+    require(set(e108)=={'2795'},'108选本')
+    for k,r in e108.items():
+        require(r['基线SHA256']==editions[k]['整理SHA256'] and r['基线字符']==editions[k]['整理字符'],k)
+        require(r['整理SHA256']==catalog[k]['存本SHA256'] and r['整理字符']=='76839',k)
         editions[k]=r
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
@@ -5804,6 +5810,23 @@ def main():
     scope=by_id(read('scope-107.csv'))
     require(set(scope)==set(earlier106)|set(released) and all(x['选本SHA256']==catalog[k]['存本SHA256'] for k,x in scope.items()),'107转载')
     require(sum(int(x['正文分件']) for x in scope.values())==219 and sum(int(x['非空白字符'])for x in scope.values())==275319,'107仅书目')
+    batch=by_id(read('review-108.csv'))
+    require(set(batch)=={'2795','S0644','S0768','2460-25'},'108复核')
+    queue=by_id(read('queue-108.csv'))
+    require(set(queue)==set(by_id(read('queue-107.csv'))) and len(queue)==55 and all(x['108批末']=='待核'for x in queue.values()),'108承接')
+    require({k for k,x in queue.items()if x['本批处理']!='沿用旧记录'}==set(batch),'108逐项')
+    for k,r in batch.items():
+        require(r['分类']=='B' and r['可开始制作']=='待核' and r['存本SHA256'][:12]==queue[k]['版本指纹'],k)
+    require(batch['2795']['存本SHA256']==e108['2795']['整理SHA256'],'108指纹')
+    ch108=read('chapters-108.csv')
+    ax108=read('annex-108.csv')
+    require(len(ch108)==6 and len(ax108)==2 and all(r['编号']=='2795' for r in ch108+ax108),'108分件')
+    require([r['顺序'] for r in ch108]==list('123456') and sum(int(r['非空白字符']) for r in ch108)==76839,'108全稿')
+    require(sum(int(r['非空白字符'])for r in ax108)==41,'108原注')
+    for i,(r,x) in enumerate(zip(ch108,seq86)):
+        require((r['起行'],r['止行'])==(x['校后起行'],x['校后止行']) and (r['SHA256']==x['校后分件SHA256'])==(i>=3),'108章序')
+    require([x['086行']for x in read('shenyang-108.csv')]==['119','303','399','413','421'],'108校订')
+    require(len(by_id(read('search-108.csv')))==18 and Counter(x['编号']for x in read('names-108.csv'))=={k:12 for k in batch},'108检索')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))

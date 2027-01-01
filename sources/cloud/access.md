@@ -486,3 +486,7 @@ GitHub查临高医事、傅奇良与杜鸿伟、傅奇良与第十九章，排�
 ## 107 · 2027-01-01
 
 [十八组题名](search-107.csv)未取得新稿。S0280三处命中为史书译文。另查[norberia](https://github.com/norberia/lingao-1628)为游戏，[IllumineLingao](https://github.com/IllumineLingao/LingaoTongren/issues/1)为邀请帖，无回复正文。受限论坛未重试。北朝存档可核[固定发文编号](rights-107.md)，仅同意Wiki收录的答复不作为跨站许可。
+
+## 108 · 2027-01-01
+
+[18条短题加署名](search-108.csv)未获对应正文。受限站点未重试。北朝原始存档按发文编号核[九组引文](rights-108.md)，未发现新的跨站许可。
