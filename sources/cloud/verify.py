@@ -6909,6 +6909,8 @@ def main():
     require(all(catalog[q]['分类']=='D' and catalog[q]['存本SHA256']==editions[q]['整理SHA256'] for q in ['2690','2903']),'267连载')
     require(len(read('chapters-267.csv'))==14 and len(read('annex-267.csv'))==7,'267分件')
     require(set(by_id(read('queue-267.csv')))==set(by_id(read('queue-266.csv'))),'267待核')
+    require(set(by_id(read('queue-268.csv')))==set(by_id(read('queue-267.csv'))),'268待核')
+    require(len(read('trials-268.csv'))==2 and len(read('readings-268.csv'))==27,'268试校')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
