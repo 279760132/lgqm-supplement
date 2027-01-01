@@ -7013,6 +7013,8 @@ def main():
     require(set(by_id(read('queue-298.csv')))==set(by_id(read('queue-297.csv'))),'298待核')
     require(len(read('receipts-298.csv'))==23 and len(read('zhihu-links-298.csv'))==102 and len(read('forum-refs-298.csv'))==3,'298追查')
     require(all(k in pending and catalog[k]['署名']=='量子玫瑰' for k in ('S0068-04','S0422-06')),'298异署')
+    require(set(by_id(read('queue-299.csv')))==set(by_id(read('queue-298.csv'))),'299待核')
+    require(len(read('treaty-299.csv'))==len(read('treaty-posts-299.csv'))==7 and len(read('treaty-trial-299.csv'))==1,'299条款')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
