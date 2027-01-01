@@ -6538,6 +6538,12 @@ def main():
     f190=read('epilogues-190.csv')
     require(len(f190)==41 and [r['发文号']for r in f190 if r['范围']=='S0049-39']==['532648929','532648953','532648987'],'190发文范围')
     require(sum(int(r['非空白字符'])for r in read('chapters-190.csv'))==17977 and checks['S0049-39']['正篇覆盖']=='21','190分章')
+    e191=by_id(read('editions-191.csv'))
+    require(set(e191)=={'2412','2694','2848'} and all(r['整理SHA256']==checks[k]['原存本SHA256']for k,r in e191.items()),'191旧卷')
+    for name,n in [('chapters',17),('annex',3),('links',6),('edits',5),('ranges',9),('nodes',383)]:
+        require(len(read(name+'-191.csv'))==n,'191'+name)
+    require(sum(int(r['非空白字符'])for r in read('chapters-191.csv'))==39645 and checks['2412']['正篇覆盖']=='188','191正文')
+    require([r['旧稿范围']for r in read('positions-191.csv')if r['编号']=='2412'and r['顺序']=='7']==['263–303'],'191第七章')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
