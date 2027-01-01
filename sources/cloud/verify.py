@@ -6970,6 +6970,8 @@ def main():
     require(set(by_id(read('queue-285.csv')))==set(by_id(read('queue-284.csv'))),'285待核')
     r285=read('receipts-285.csv')
     require(len(r285)==7 and sum(bool(x['回执文件']) for x in r285)==5 and [x['前表序号']for x in r285]==['79','80','159','161','162','164','163'],'285题录次序')
+    require(set(by_id(read('queue-286.csv')))==set(by_id(read('queue-285.csv'))),'286待核')
+    require(len(read('atlas-286.csv'))==19 and len(read('atlas-links-286.csv'))==3,'286图题及候选')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
