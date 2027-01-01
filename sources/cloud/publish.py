@@ -39,6 +39,7 @@ annexlinks180 = group('annexlinks-180.csv')
 figures182 = group('figures-182.csv')
 sections184 = group('sections-184.csv')
 proposal185 = group('proposal-185.csv')
+headings189 = group('headings-189.csv')
 mastheads176 = group('mastheads-176.csv')
 
 
@@ -438,6 +439,22 @@ def section(k, entry, book, tag, parts, extras):
             for r in chain185:
                 lines.append(f"- [PID {r['发文号']}](<{r['固定链接']}>) · {clean(r['署名'])} · {clean(r['范围'])}")
             lines.append('')
+    refs189 = [r for r in headings189.get(k, ()) if r['选本SHA256'] == digest and r['核稿批次'] == tag]
+    if refs189:
+        first189 = refs189[0]
+        check(len(refs189) == len(parts), k)
+        lines.extend([f"**原页与选段**　[题录所列原帖](<{first189['署名页所列原帖']}>) · [版本与转载范围](../headings-189.md) · [分段对照表](../headings-189.csv)", ''])
+        for r in refs189:
+            n189 = int(r['顺序'])
+            check(parts[n189-1]['SHA256'] == r['分件SHA256'], k)
+            spot189 = '灰机修订' + r['修订']
+            if k.startswith('2178-'):
+                spot189 += ' · ' + clean(r['分件名'])
+            elif k == 'F22-02':
+                spot189 += ' · 第二题'
+            other189 = '北朝 PID 10473477' if k == 'F22-02' else '原书库行段'
+            lines.append(f"- 第{n189}件 · [{spot189}](<{r['存页直达']}>) · [{other189}](<{r['对照页']}>)")
+        lines.append('')
     refs184 = [r for r in sections184.get(k, ()) if r['选本SHA256'] == digest and r['核稿批次'] == tag]
     if refs184:
         links184 = []

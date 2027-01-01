@@ -6524,6 +6524,12 @@ def main():
     require(sum(int(r['非空白字符'])for r in read('chapters-188.csv'))==12629 and checks['2457']['正篇覆盖']=='128','188正文与同文')
     q188=by_id(read('queue-188.csv'))
     require(set(q188)==set(q187) and {k for k in q188 if q188[k]['底稿依据']!=q187[k]['底稿依据']}=={'S0897','2575'},'188待核')
+    r189=by_id(read('receipts-189.csv'))
+    require(len(r189)==8 and len(original.intersection(r189))==6 and all(catalog[k]['来源']==r['原入口']+('#pid'+r['固定发文号']if r['固定发文号']else '')for k,r in r189.items()),'189查档页')
+    h189=read('headings-189.csv')
+    require(len(h189)==41 and len({r['编号']for r in h189})==10,'189题名定位')
+    a189=read('author-189.csv')
+    require(len(a189)==15 and sum(r['参照编号']=='2010'for r in a189)==10 and max(int(r['最长连续归一字数'])for r in a189)==6,'189同署')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
@@ -6547,6 +6553,7 @@ def main():
     for k in original.intersection(e148):refs[k].append('review-148.csv')
     for k in w159:refs[k].append('aliases-159.csv')
     refs['S0465'].append('review-161.csv')
+    for k in original.intersection(by_id(read('receipts-189.csv'))):refs[k].append('receipts-189.csv')
     for k,x in progress.items():
         require(x['类别']==catalog[k]['分类'] and x['作品']==catalog[k]['作品'],k)
         require(x['证据表']==('、'.join(refs[k]) or 'leads.md'),k)
