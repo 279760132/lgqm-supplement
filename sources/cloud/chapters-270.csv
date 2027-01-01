@@ -1,0 +1,15 @@
+﻿编号,顺序,分件名,起行,止行,非空白字符,SHA256,来源
+2527,1,封川,1,22,1497,a0dac15aecb78a3f728c04c2e13d1a1230a1fb39772107cfc55b845a378dfe46,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/梧州大战.txt#L37-L57
+2527,2,梧州州衙,23,44,1488,6c560ded752d653ab49781e5fbc7087dd9bdb1a745f22ac573818ca40609ee3a,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/梧州大战.txt#L61-L81
+2527,3,城中消息,45,66,1479,94a7fbef837dc035b0af8df1196c763df0a3afe696ce06bf728ba4ad9b6792b2,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/梧州大战.txt#L85-L105
+2527,4,南薰门,67,98,1312,792b6140332750fa268d71270d579aa99dde4733e950eee6191a4555e30313e7,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/梧州大战.txt#L109-L139
+2527,5,四月十二日凌晨起,99,252,7074,165213e2010fa8800cdf30a90454784c042a64327a109f99e05d6657be03c625,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/梧州大战.txt#L143-L301
+2527,6,四月十三日拂晓前起,253,492,11174,e5e313aa9f623697d7a8eab7d95b1652285c79ce282dbae7dc0a2c0acc1cf170,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/梧州大战.txt#L305-L547
+2527,7,十一时出发,493,674,8790,d60f03beefdafb74799570ce33ec630af502d821e1068b68f1cd8c5a47c834f2,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/梧州大战.txt#L551-L738
+2527,8,榜山,675,840,7950,38dbbd14bcbeda76fe67177b40fd467227c8e7bbd305283ca23ab9222bb83426,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/梧州大战.txt#L742-L914
+2527,9,战壕与攻防,841,972,6242,def8d499c7e2a278d4dd54b55227b17c2b78a301e865132f4942c7fcae3e198c,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/梧州大战.txt#L918-L1054
+2527,10,入夜与熊文灿上书,973,1158,8309,6e6e076c54fb970c02f3118962fd0a306b474c5a7269e327fdb2e009b4b747f5,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/梧州大战.txt#L1058-L1256
+2527,11,次日天明,1159,1190,1476,3850d09f477d2ccaf2c3311f6627e68d6cd832398a15f08d92c517386ef67248,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/梧州大战.txt#L1258-L1288
+2527,12,城北阵地与城内接应,1191,1312,6075,02908a18dceae4fbbd569174c2a10cf58b41f819bac723275fcd1819d9c9bc2e,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/梧州大战.txt#L1372-L1498
+2527,13,孤狼的信与夜袭,1313,1492,7773,a1638d96e3a1f7ee03f70b0401389c193405a39c913be7023613a62b7357ff0a,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/梧州大战.txt#L1502-L1688
+2527,14,陈邦传与手令,1493,1543,1994,8df5118f0d1ed3f08dfc1d214fe42c580c55e8f02270573c5943098806e9c6a4,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/梧州大战.txt#L1734-L1784
