@@ -6721,6 +6721,12 @@ def main():
     require(set(q220)==set(by_id(read('queue-219.csv'))),'220待核')
     require({x['编号']for x in read('review-220.csv')}=={'2294','S0738'} and all(q220[x['编号']]['版本指纹']==x['选本SHA256'][:12]for x in read('review-220.csv')),'220指纹')
     require(len(read('allusions-220.csv'))==9 and len(read('lamp-220.csv'))==7 and len(read('search-220.csv'))==6,'220复核')
+    e221=by_id(read('editions-221.csv'))
+    require({k:int(x['整理字符'])for k,x in e221.items()}=={'S0214':14326,'S0214-13':3565} and all(x['整理SHA256']==checks[k]['原存本SHA256'] for k,x in e221.items()),'221选本')
+    require(len(read('time-221.csv'))==10 and len(read('chapters-221.csv'))==7 and len(read('annex-221.csv'))==5 and len(read('edits-221.csv'))==14,'221分件')
+    r221=read('receipts-221.csv')
+    require(len(r221)==25 and len({x['编号']for x in r221})==24 and sum(x['结果']=='已取公开快照'for x in r221)==1,'221线索')
+    require(set(by_id(read('queue-221.csv')))==set(by_id(read('queue-220.csv'))),'221待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
@@ -6758,10 +6764,12 @@ def main():
     refs['S0157'].append('review-216.csv')
     for k in set(d219)&original:refs[k].append('directory-219.csv')
     for k in {x['编号']for x in r219}&original:refs[k].append('receipts-219.csv')
+    for k in {x['编号']for x in r221}&original:refs[k].append('receipts-221.csv')
+    refs['S0214'].append('review-221.csv')
     for k,x in progress.items():
         require(x['类别']==catalog[k]['分类'] and x['作品']==catalog[k]['作品'],k)
         require(x['证据表']==('、'.join(refs[k]) or 'leads.md'),k)
-        state='已取部分缺章' if k=='S0052' else '已取旧页连载' if k in ('S0095','S0157') or k in e122 or k in e138 or k in e142 or k=='S0555' or k in e148 or k in ('S0465','S0005') else '已取完篇待校' if k in ['S0724','S0054','S0060'] else '已取完篇并核准' if k=='S0722' else '已取连载两版' if k=='S0033' else '仅取得已制旧版' if k=='S0631' else '有专项核查记录' if refs[k] else '题录初筛'
+        state='已取部分缺章' if k=='S0052' else '已取旧页连载' if k in ('S0095','S0157','S0214') or k in e122 or k in e138 or k in e142 or k=='S0555' or k in e148 or k in ('S0465','S0005') else '已取完篇待校' if k in ['S0724','S0054','S0060'] else '已取完篇并核准' if k=='S0722' else '已取连载两版' if k=='S0033' else '仅取得已制旧版' if k=='S0631' else '有专项核查记录' if refs[k] else '题录初筛'
         require(x['进度']==state,k)
     print(len(catalog), Counter(x['分类'] for x in catalog.values()), '未取',len(pending))
 
