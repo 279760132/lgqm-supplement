@@ -6357,6 +6357,9 @@ def main():
     require(e161['编号']=='S0465' and e161['整理SHA256']==checks['S0465']['原存本SHA256'] and e161['整理字符']=='36553','161修订版')
     require(len(read('chapters-161.csv'))==17 and len(read('annex-161.csv'))==4 and len(read('punctuation-161.csv'))==53,'161分章与校记')
     require(len(read('old-parts-161.csv'))==20 and sum(int(x['初版命中并集'])for x in read('parallel-161.csv'))==10834,'161初版分件')
+    q162=by_id(read('queue-162.csv'))
+    require(set(q162)==set(q158) and {k for k,x in q162.items() if x['底稿依据']!=q158[k]['底稿依据']}=={'2178','2654','2804'},'162待核依据')
+    require(all(q162[k]['版本指纹']==q158[k]['版本指纹']for k in q162) and len(read('pixel-targets-162.csv'))==6 and len(read('pixel-exclusions-162.csv'))==5,'162六处图位')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
