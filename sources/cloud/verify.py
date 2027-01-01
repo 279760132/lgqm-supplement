@@ -6984,6 +6984,8 @@ def main():
     require(e289['编号']=='S0925' and e289['整理SHA256']==catalog['S0925']['存本SHA256'],'289受勋')
     require(len(read('chapters-289.csv'))==1 and len(read('medal-edits-289.csv'))==4 and len(read('annex-289.csv'))==1,'289受勋分件')
     require(set(by_id(read('queue-289.csv')))==set(by_id(read('queue-288.csv'))),'289待核')
+    require(set(by_id(read('queue-290.csv')))==set(by_id(read('queue-289.csv'))),'290待核')
+    require(set(by_id(read('review-290.csv')))=={'2573','2575'},'290两稿')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))

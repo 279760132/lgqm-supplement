@@ -1,0 +1,10 @@
+﻿序号,查档对象,目标原址,指定日期,回执快照时间,存页链接,本次实取页面SHA256,规范回执SHA256
+1,同署第二、三章,https://zhuanlan.zhihu.com/p/38211735,,20200806163538,https://web.archive.org/web/20200806163538/https://zhuanlan.zhihu.com/p/38211735,83ee1a77635bd1fbc761de5b5900d964c308f698c4941912b32de1f6f62f6bf2,4f6921f6754dc0684d4e43a2c61eb865161e3dbd10246a04532f040f4590a3ae
+2,回引合集,https://zhuanlan.zhihu.com/p/34144475,,未返回,,,2205030d55b98067a802ded98beb32fda84a4735e9880df9e9049f4a5d7fc66b
+3,专栏,https://zhuanlan.zhihu.com/c_170223101,,未返回,,,4e6710d84605945b17fe62479749399183a49642547c0e8558fafbd10260b75c
+4,作者页,https://www.zhihu.com/people/yang-jing-bo-61,,20220617014930,https://web.archive.org/web/20220617014930/https://www.zhihu.com/people/yang-jing-bo-61,b07dac4f7d94a5a76d9d7dab989227f87d127b9e55530d8ba4c0f80496e5184a,40a39bd64f71627530270e5639f7d28d4f79581c1b5fae7a0e675b2b5efd84ac
+5,文章目录,https://www.zhihu.com/people/yang-jing-bo-61/posts,,20210113002807,https://web.archive.org/web/20210113002807/https://www.zhihu.com/people/yang-jing-bo-61/posts,e69c65e8ba47e957543104cac265ca6c29de8814f74ee4432240e4047f0f9c74,15fee90aec945cc90bcba1afdf1ee571be8a8796ab966ca1b4194919b1f14617
+6,页码2查询,https://www.zhihu.com/people/yang-jing-bo-61/posts?page=2,,未返回,,,6f6641a0bd45af9b4d9cecf332a7ef79a3a2ef4bece8e556cf5187c359be8e45
+7,页码3查询,https://www.zhihu.com/people/yang-jing-bo-61/posts?page=3,,未返回,,,7200cf244ac677013190d4a896ca10ba8204910ef493a0c13c20b7dbe6f6df64
+8,页码4查询,https://www.zhihu.com/people/yang-jing-bo-61/posts?page=4,,未返回,,,a6db488a4b75dc60efb072fb20bccb5f59ed8eea6c14efe17bc8d5a9ec5bdaf7
+9,早期目录查询,https://www.zhihu.com/people/yang-jing-bo-61/posts,20180615,20210113002807,https://web.archive.org/web/20210113002807/https://www.zhihu.com/people/yang-jing-bo-61/posts,,8daaaa0e99584eb2ac6c9177aa16eb17ae5ad9f4274ac8aa79fcac35271fc8f7
