@@ -31,6 +31,9 @@ def group(name):
     return groups
 
 
+links_by_id165 = group('byline-165.csv')
+
+
 def previous_links(by_batch, records, chapters):
     # 只把在旧批次出现过的原号引向现行记录，不计为新增书目。
     current = {r['编号']: chapters[r['编号']][0] for r in records}
@@ -77,6 +80,17 @@ def section(k, entry, book, tag, parts, extras):
              f"选本 SHA-256　`{digest}`", '']
     if (root / 'text' / k / 'manuscript.txt').is_file():
         lines[4:4] = [f"[阅读完整正文](../text/{k}/manuscript.txt) · [分章阅读](../text/{k}/README.md)", '']
+    links165 = [r for r in links_by_id165.get(k, ()) if r['选本SHA256'] == digest]
+    if links165:
+        lines.extend(['**旧页所列回链**　[出处与范围](../byline-165.md)', ''])
+        for r in links165:
+            label = r['原发或转载回链'].split('/')[2]
+            source = clean(r['证据']) + '第' + r['证据行'] + '行'
+            lines.append(f"- [{label}](<{r['原发或转载回链']}>) · [{source}](<{r['核对页']}>)　{clean(r['对应范围'])}")
+        lines.append('')
+
+    if k == 'S0912' and digest == '0fe526497eb8bb36b8445490f55f56e8946b10bc52851ad64d426c79e5024762':
+        lines.extend(['[文集原发题号5529](https://lgqmonline.top/thread-5529-1-1.html) · [旧页与末篇范围](../review-164.md)', ''])
     if k in ('S0786','S0787','S0788','S0789'):
         lines.extend(['[日报汇编页署名与逐段对照](../release-042.md) · [补署记录](../release-042.csv)', ''])
     if k in group('anchors-042.csv'):

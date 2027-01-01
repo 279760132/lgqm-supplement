@@ -6368,6 +6368,12 @@ def main():
     require(set(e164)=={'S0911','S0912'} and all(v['整理SHA256']==checks[k]['原存本SHA256']for k,v in e164.items()),'164指纹')
     require(e164['S0912']['整理字符']=='2664' and e164['S0911']['整理字符']=='7110' and len(read('marks-164.csv'))==5 and len(read('stone-164.csv'))==10,'164校记')
     require(set(by_id(read('scope-164.csv')))==set(by_id(read('scope-163.csv')))|{'S0912'},'164范围')
+    q165=by_id(read('queue-165.csv'))
+    require(set(q165)==set(q162) and {k for k,x in q165.items() if x['底稿依据']!=q162[k]['底稿依据']}=={'S0443','S0863'},'165待核依据')
+    require(all(q165[k]['版本指纹']==q162[k]['版本指纹']for k in q165) and len(read('breaks-165.csv'))==28 and len(read('mo-edits-165.csv'))==7,'165复核')
+    l165=read('byline-165.csv')
+    require(len(l165)==93 and len({x['编号']for x in l165})==79 and len({x['原发或转载回链']for x in l165})==81,'165旧页回链')
+    require(all(by_id(read('scope-163.csv'))[x['编号']]['选本SHA256']==x['选本SHA256']for x in l165),'165回链版本')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
