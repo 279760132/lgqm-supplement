@@ -42,7 +42,7 @@ S0060,临高生产力高度发展后杀手和他的女情报员的孽缘,E,有�
 S0065,澳宋核生化三篇,E,有专项核查记录,leads-008.csv
 S0069,临高风云:宇宙强权的介入,E,有专项核查记录,leads-012.csv
 S0070,神兵天降,E,有专项核查记录,leads-014.csv
-S0073,来自帝国的天籁之音,E,有专项核查记录,leads-014.csv
+S0073,来自帝国的天籁之音,E,有专项核查记录,leads-014.csv、aliases-159.csv
 S0075,一篇离经叛道的女频短同人,E,有专项核查记录,leads-014.csv
 S0076,东江镇攻略·辽东开发,E,有专项核查记录,leads-013.csv
 S0077,良民与强盗,E,有专项核查记录,leads-014.csv
@@ -131,7 +131,7 @@ S0199,恶行,E,有专项核查记录,leads-013.csv
 S0200,乐老二的故事--后沙经济开发区,E,有专项核查记录,leads-006.csv
 S0201,乐老二和于喜妹---马凫基地,E,有专项核查记录,leads-006.csv
 S0202,一位归化民的“水星”号游记,E,有专项核查记录,leads-013.csv
-S0203,临高动力,E,有专项核查记录,leads-011.csv
+S0203,临高动力,E,有专项核查记录,leads-011.csv、aliases-159.csv
 S0204,肇庆动物园,E,有专项核查记录,evidence-003.csv
 S0205,潜入临高の搜查女间谍,E,有专项核查记录,leads-007.csv
 S0206,季无声的哀伤·夜宴,E,有专项核查记录,leads-016.csv
@@ -305,7 +305,7 @@ S0461,新灵珊寺,E,有专项核查记录,leads-013.csv
 S0462,喷气推进实验室的故事,E,有专项核查记录,leads-013.csv
 S0463,高姥爷的野望,E,有专项核查记录,leads-017.csv
 S0464,MIT的诞生,E,有专项核查记录,leads-017.csv
-S0465,火神之花,E,有专项核查记录,leads-011.csv
+S0465,火神之花,E,有专项核查记录,leads-011.csv、aliases-159.csv
 S0466,何昭昭的工作手札,E,有专项核查记录,leads-017.csv、directory-135.csv
 S0469,风云际会儋州湾,D,已取旧页连载,leads-010.csv、review-122.csv
 S0470,离家的游子们（拙言篇）,E,有专项核查记录,leads-017.csv
@@ -380,7 +380,7 @@ S0550,长风之始,E,有专项核查记录,evidence-003.csv、directory-135.csv
 S0552,震惊！女元老醉酒后竟然？,E,有专项核查记录,leads-009.csv
 S0554,崇祯委任李陌刀蓟州练新军,E,有专项核查记录,leads-007.csv
 S0555,契卡楼档案之熊出没,D,已取旧页连载,leads-018.csv、directory-135.csv、review-144.csv
-S0556,澳宋十大未解之谜·儋州万人坑,E,有专项核查记录,leads-018.csv
+S0556,澳宋十大未解之谜·儋州万人坑,E,有专项核查记录,leads-018.csv、aliases-159.csv
 S0557,黑镜,E,有专项核查记录,leads-011.csv、directory-135.csv
 S0558,青丘故事,E,有专项核查记录,leads-011.csv、directory-135.csv
 S0560,通往星空之路,D,已取旧页连载,leads-010.csv、review-122.csv
@@ -391,7 +391,7 @@ S0565,续-扬子江上的风暴,E,有专项核查记录,leads-013.csv
 S0566,另一个福建,E,有专项核查记录,leads-018.csv
 S0568,杜雯的“苛捐杂税”,E,有专项核查记录,leads-018.csv
 S0569,芳草地特号班,E,有专项核查记录,leads-018.csv
-S0571,东北攻略,E,有专项核查记录,leads-010.csv、leads-011.csv、directory-135.csv
+S0571,东北攻略,E,有专项核查记录,leads-010.csv、leads-011.csv、directory-135.csv、aliases-159.csv
 S0572,澳宋捕鲸志,E,有专项核查记录,leads-018.csv
 S0573,再见临高,E,有专项核查记录,leads-018.csv
 S0574,大明梧州群英传,E,有专项核查记录,leads-012.csv
@@ -406,7 +406,7 @@ S0582,航空兵练习生在XX,E,有专项核查记录,leads-018.csv
 S0583,山峦——工业党人起义,E,有专项核查记录,leads-018.csv、directory-135.csv
 S0584,代号：狸猫,E,有专项核查记录,leads-018.csv
 S0586,京津天变,E,有专项核查记录,leads-007.csv
-S0587,相亲大会,E,有专项核查记录,leads-016.csv
+S0587,相亲大会,E,有专项核查记录,leads-016.csv、aliases-159.csv
 S0589,澳宋联邦 United States of Aosong,E,有专项核查记录,leads-018.csv
 S0590,元老院的农业科技世界第一！,E,有专项核查记录,leads-018.csv
 S0591,生命线——政治部的建立暨两广战役二三事,E,有专项核查记录,leads-018.csv

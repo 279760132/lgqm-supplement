@@ -6346,6 +6346,11 @@ def main():
     q158=by_id(read('queue-158.csv'))
     require(set(q158)==set(q155) and {k for k,x in q158.items() if x['底稿依据']!=q155[k]['底稿依据']}=={'2314'},'158待核依据')
     require(all(q158[k]['版本指纹']==q155[k]['版本指纹']for k in q158) and len(read('gbk-edits-158.csv'))==6 and len(read('gbk-controls-158.csv'))==9,'158试校范围')
+    a159=by_id(read('aliases-159.csv'))
+    w159=by_id(read('aliases-query-159.csv'))
+    require(set(w159)==set('S0073 S0465 S0556 S0571 S0587 S0203'.split()) and set(a159)==set(w159)|{'S0581','S0633'},'159异题')
+    require(all(a159[k]['灰机序']==x['灰机序'] and a159[k]['官坛入口']==catalog[k]['来源']for k,x in w159.items()),'159入口')
+    require(len(read('post-audit-159.csv'))==6 and all(x['492条同平台原发号命中数']=='0' for x in read('post-audit-159.csv')),'159原发号')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
@@ -6367,6 +6372,7 @@ def main():
     for k in e142:refs[k].append('review-142.csv')
     refs['S0555'].append('review-144.csv')
     for k in original.intersection(e148):refs[k].append('review-148.csv')
+    for k in w159:refs[k].append('aliases-159.csv')
     for k,x in progress.items():
         require(x['类别']==catalog[k]['分类'] and x['作品']==catalog[k]['作品'],k)
         require(x['证据表']==('、'.join(refs[k]) or 'leads.md'),k)
