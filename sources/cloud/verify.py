@@ -6268,6 +6268,10 @@ def main():
     e138=by_id(read('editions-138.csv'))
     require(set(e138)=={'S0042','S0258'} and all(x['整理SHA256']==checks[k]['原存本SHA256'] for k,x in e138.items()),'138指纹')
     require(len(read('chapters-138.csv'))==16 and len(read('annex-138.csv'))==13 and sum(int(z['非空白字符'])for z in read('chapters-138.csv'))==44810,'138连载')
+    q139=by_id(read('queue-139.csv'))
+    require(set(q139)==set(q136) and {k for k,x in q139.items() if x['底稿依据']!=q136[k]['底稿依据']}=={'2395','S0049'},'139待核')
+    require('《澳宋四百年》仍两处双星' in q139['2395']['底稿依据'] and len(read('heading-139.csv'))==86,'139题签')
+    require(sum(int(x['非空白字符'])for x in read('epilogues-139.csv'))==17977,'139尾声')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
