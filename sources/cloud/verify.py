@@ -6251,6 +6251,9 @@ def main():
     require(set(e133)=={'S0894','S0895'} and all(x['整理SHA256']==checks[k]['原存本SHA256']for k,x in e133.items()),'133选本')
     require(set(by_id(read('scope-133.csv')))==set(by_id(read('scope-132.csv')))|set(e133),'133范围')
     require([int(x['非空白字符'])for x in read('chapters-133.csv')]==[50,69,81,74,246] and sum(int(x['非空白字符'])for x in read('annex-133.csv'))==299,'133分件')
+    s134=read('snapshots-134.csv')
+    require(len(s134)==12 and sum(bool(r['快照'])for r in s134)==7 and sum(int(r['长段数'] or 0)for r in s134)==4019,'134快照')
+    require(len(read('volume-134.csv'))==29 and len(read('image-refs-134.csv'))==10 and all(r['状态']=='404' for r in read('image-refs-134.csv')),'134异文及图位')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
