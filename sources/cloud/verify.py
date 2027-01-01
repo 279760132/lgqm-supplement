@@ -7019,6 +7019,10 @@ def main():
     require(e300['编号']=='S0740-27' and e300['整理SHA256']==catalog['S0740-27']['存本SHA256'],'300画像')
     require(len(read('chapters-300.csv'))==1 and len(read('portrait-lines-300.csv'))==40 and len(read('portrait-project-300.csv'))==17,'300明细')
     require(set(by_id(read('queue-300.csv')))==set(by_id(read('queue-299.csv'))),'300待核')
+    e301,=read('editions-301.csv')
+    require(e301['编号']=='S0929' and e301['整理SHA256']==catalog['S0929']['存本SHA256'],'301博铺')
+    require(len(read('chapters-301.csv'))==1 and len(read('port-project-301.csv'))==162,'301明细')
+    require(set(by_id(read('queue-301.csv')))==set(by_id(read('queue-300.csv'))),'301待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
