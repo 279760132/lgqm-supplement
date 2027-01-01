@@ -6343,6 +6343,9 @@ def main():
     require(set(by_id(read('scope-156.csv')))==set(by_id(read('scope-153.csv')))|{'S0908'},'156范围')
     require(len(read('branch-lines-157.csv'))==630 and len(read('branches-157.csv'))==8,'157双线')
     require({x['编号']for x in read('names-157.csv')}=={'2309'},'157制作清单')
+    q158=by_id(read('queue-158.csv'))
+    require(set(q158)==set(q155) and {k for k,x in q158.items() if x['底稿依据']!=q155[k]['底稿依据']}=={'2314'},'158待核依据')
+    require(all(q158[k]['版本指纹']==q155[k]['版本指纹']for k in q158) and len(read('gbk-edits-158.csv'))==6 and len(read('gbk-controls-158.csv'))==9,'158试校范围')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
