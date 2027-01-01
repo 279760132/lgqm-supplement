@@ -6894,6 +6894,9 @@ def main():
     require(catalog['N0004-29']['来源']==url263 and url263.endswith('#L1768-L1980'),'返程篇来源')
     require(len(read('boundaries-263.csv'))==21 and len(read('positions-263.csv'))==26,'263主线')
     require(set(by_id(read('queue-263.csv')))==set(by_id(read('queue-262.csv'))),'263待核')
+    require(catalog['2797']['分类']=='D' and catalog['2797']['存本SHA256']==by_id(read('editions-264.csv'))['2797']['整理SHA256'],'264连载')
+    require(len(read('finance-posts-264.csv'))==5 and len(read('chapters-264.csv'))==6 and len(read('finance-pictures-264.csv'))==16 and len(read('annex-264.csv'))==17,'264原件')
+    require(set(by_id(read('queue-264.csv')))==set(by_id(read('queue-263.csv'))),'264待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
