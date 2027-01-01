@@ -6353,6 +6353,10 @@ def main():
     require(len(read('post-audit-159.csv'))==6 and all(x['492条同平台原发号命中数']=='0' for x in read('post-audit-159.csv')),'159原发号')
     require(len(read('page-pairs-160.csv'))==41 and len(read('page-files-160.csv'))==4,'160配画及附记')
     require(set(by_id(read('page-rights-160.csv')))=={'2701','2372','S0905','S0906','S0908'},'160转载范围')
+    e161,=read('editions-161.csv')
+    require(e161['编号']=='S0465' and e161['整理SHA256']==checks['S0465']['原存本SHA256'] and e161['整理字符']=='36553','161修订版')
+    require(len(read('chapters-161.csv'))==17 and len(read('annex-161.csv'))==4 and len(read('punctuation-161.csv'))==53,'161分章与校记')
+    require(len(read('old-parts-161.csv'))==20 and sum(int(x['初版命中并集'])for x in read('parallel-161.csv'))==10834,'161初版分件')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
@@ -6375,10 +6379,11 @@ def main():
     refs['S0555'].append('review-144.csv')
     for k in original.intersection(e148):refs[k].append('review-148.csv')
     for k in w159:refs[k].append('aliases-159.csv')
+    refs['S0465'].append('review-161.csv')
     for k,x in progress.items():
         require(x['类别']==catalog[k]['分类'] and x['作品']==catalog[k]['作品'],k)
         require(x['证据表']==('、'.join(refs[k]) or 'leads.md'),k)
-        state='已取旧页连载' if k in e122 or k in e138 or k in e142 or k=='S0555' or k in e148 else '已取完篇待校' if k=='S0724' else '已取完篇并核准' if k=='S0722' else '已取连载两版' if k=='S0033' else '仅取得已制旧版' if k=='S0631' else '有专项核查记录' if refs[k] else '题录初筛'
+        state='已取旧页连载' if k in e122 or k in e138 or k in e142 or k=='S0555' or k in e148 or k=='S0465' else '已取完篇待校' if k=='S0724' else '已取完篇并核准' if k=='S0722' else '已取连载两版' if k=='S0033' else '仅取得已制旧版' if k=='S0631' else '有专项核查记录' if refs[k] else '题录初筛'
         require(x['进度']==state,k)
     print(len(catalog), Counter(x['分类'] for x in catalog.values()), '未取',len(pending))
 
