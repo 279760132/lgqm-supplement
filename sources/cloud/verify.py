@@ -6922,6 +6922,10 @@ def main():
     require(e271['编号']=='S0289-01' and e271['整理SHA256']==catalog['S0289-01']['存本SHA256'],'271选本')
     require(len(read('chapters-271.csv'))==1 and len(read('group-lines-271.csv'))==35 and len(read('group-receipts-271.csv'))==7 and catalog['S0289']['分类']=='B','271核合')
     require(set(by_id(read('queue-271.csv')))==set(by_id(read('queue-270.csv'))),'271待核')
+    e272,=read('editions-272.csv')
+    require(e272['编号']=='2124-01' and e272['整理SHA256']==catalog['2124-01']['存本SHA256'],'272选本')
+    require(len(read('chapters-272.csv'))==3 and len(read('hostage-sources-272.csv'))>0 and len(read('hostage-notes-272.csv'))>0 and catalog['2124']['分类']=='D','272核合')
+    require(set(by_id(read('queue-272.csv')))==set(by_id(read('queue-271.csv'))),'272待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
