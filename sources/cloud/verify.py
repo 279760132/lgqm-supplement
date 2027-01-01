@@ -6277,6 +6277,9 @@ def main():
     q141=by_id(read('queue-141.csv'))
     require(set(q141)==set(q139) and {k for k,x in q141.items() if x['底稿依据']!=q139[k]['底稿依据']}==set('S0638 S0183 S0635 S0585 S0633 S0358 S0738 S0601'.split()),'141八篇')
     require(len(read('lamp-141.csv'))==len(read('recheck-141.csv'))==7 and [r['校字']for r in read('trials-141.csv')]==['除','应'],'141校证')
+    e142=by_id(read('editions-142.csv'))
+    require(set(e142)=={'S0508','S0515'} and all(x['整理SHA256']==checks[k]['原存本SHA256'] for k,x in e142.items()),'142指纹')
+    require(Counter(x['编号']for x in read('chapters-142.csv'))=={'S0508':7,'S0515':38} and len(read('annex-142.csv'))==7 and sum(int(z['非空白字符'])for z in read('chapters-142.csv'))==148838,'142连载')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
@@ -6295,10 +6298,11 @@ def main():
     refs['S0033'].append('lushun-positions-115.csv')
     for k in original.intersection(d135):refs[k].append('directory-135.csv')
     for k in e138:refs[k].append('review-138.csv')
+    for k in e142:refs[k].append('review-142.csv')
     for k,x in progress.items():
         require(x['类别']==catalog[k]['分类'] and x['作品']==catalog[k]['作品'],k)
         require(x['证据表']==('、'.join(refs[k]) or 'leads.md'),k)
-        state='已取旧页连载' if k in e122 or k in e138 else '已取完篇待校' if k=='S0724' else '已取完篇并核准' if k=='S0722' else '已取连载两版' if k=='S0033' else '仅取得已制旧版' if k=='S0631' else '有专项核查记录' if refs[k] else '题录初筛'
+        state='已取旧页连载' if k in e122 or k in e138 or k in e142 else '已取完篇待校' if k=='S0724' else '已取完篇并核准' if k=='S0722' else '已取连载两版' if k=='S0033' else '仅取得已制旧版' if k=='S0631' else '有专项核查记录' if refs[k] else '题录初筛'
         require(x['进度']==state,k)
     print(len(catalog), Counter(x['分类'] for x in catalog.values()), '未取',len(pending))
 
