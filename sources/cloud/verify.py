@@ -6961,6 +6961,8 @@ def main():
     require(set(by_id(read('queue-281.csv')))==set(by_id(read('queue-280.csv'))),'281待核')
     require(set(by_id(read('queue-282.csv')))==set(by_id(read('queue-281.csv'))),'282待核')
     require(len(read('kinship-282.csv'))==4 and len(read('access-282.csv'))==8 and len(read('illustration-282.csv'))==1,'282查档与图位')
+    require(set(by_id(read('queue-283.csv')))==set(by_id(read('queue-282.csv'))),'283待核')
+    require(len(read('bridge-283.csv'))==34 and len(read('bridge-trials-283.csv'))==2,'283边界和重字')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
