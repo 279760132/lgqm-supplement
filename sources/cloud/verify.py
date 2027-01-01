@@ -6953,6 +6953,8 @@ def main():
     require(set(by_id(read('queue-278.csv')))==set(by_id(read('queue-277.csv'))),'278待核')
     require(set(by_id(read('queue-279.csv')))==set(by_id(read('queue-278.csv'))),'279待核')
     require(sum(int(x['段数'])for x in read('follow-posts-279.csv'))==35 and len(read('follow-images-279.csv'))==8,'279查档')
+    require(set(by_id(read('queue-280.csv')))==set(by_id(read('queue-279.csv'))),'280待核')
+    require(len(read('letter-positions-280.csv'))==7 and len(read('letter-boundaries-280.csv'))==4,'280发文与引唱边界')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
