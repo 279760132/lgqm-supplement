@@ -679,3 +679,7 @@
 | S0730 | [格子裙俱乐部](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/hugo/content/2021/_index.md) | 原子光谱（卷目） / Gaius（分章） | 图书馆旧卷 | 6 | 第六章标全文完 | 题录比对。复核旧卷卷目和六个分章，未归档正文 旧目录整理者另提袁子光，未解决卷目与分章署名冲突。[097检索](search-097.csv)581048与663245等讨论及正篇同名未解决署名冲突，不作替本。。[105核查](rights-105.md) 原子光谱与Gaius分署从旧书库初收即存，北朝678140仅见设定。沿用原访问及使用限制。[135目录](directory-135.csv)序613署原子光谱（卷目同署，分章异署），标完结。[140逐段](wiki-pairs-140.csv)灰机修订31213。同名社团词条，不替代旧卷六章。保留署名与适用性限制 | 署名冲突及内容适用性限制 | 沿用历史限制，仅核权属和适用性 |
 | S0844 | [东林党（同人）](https://tieba.baidu.com/p/3831879838) | 三俗皇帝 | 贴吧 / 北朝转录 | 未知 | 未知 | [北朝目录](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/613300.md#L1774)、镜像及项目题名核对，[084检索](search-084.csv)仍仅同源题录。[111原帖首页](search-111.csv)未返回快照 | 未得正文，目录数字不当章数 | 查作者原帖及同署转载 |
 | S0857 | [《人民的名义》侯亮平抓赵德汉神转折](https://lgqmonline.top/thread-852-1-1.html) | 汪涵 | 官坛 / 北朝目录 | 未知 | 未知 | [辑录](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/707639.md#L320)、[投票](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/753128.md#L576)及[题录交叉](candidates-099.md)。[135目录](directory-135.csv)序847署汪涵（同署），标完结。[140逐段](wiki-pairs-140.csv)灰机修订14492与S0856。第三则八段同文，官坛852未核，不并号。知乎原答禁止转载，仅公开书目 | 已核汪涵知乎原答五条，仅第三条对应S0856。未取得官坛852正文，约1.3千字题录与447字单篇不能等同，待核增量及体裁 | 查论坛原帖、旧页及同署转载，核版本与体裁 |
+
+## 178 · 题注及同题入口复核
+
+[查档回执](receipts-178.csv)覆盖S0065、S0571、S0182、S0121-1及S0121-2。S0680的系列十一题注与S0063第五节同一入口。另核S0396与2523异署。仍按原号追作者公开本。详见[版本说明](review-178.md)。未取总数不变。

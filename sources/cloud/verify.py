@@ -6447,6 +6447,12 @@ def main():
     for name,n in [('edits',21),('annex',4),('chapters',22),('ranges',5),('nodes',609),('origins',4)]:
         require(len(read(name+'-177.csv'))==n,'177'+name)
     require(sum(int(r['非空白字符']) for r in read('chapters-177.csv'))==50073 and checks['2171']['正篇覆盖']=='41' and checks['2209']['正篇覆盖']=='15','177正文与同文')
+    q178=by_id(read('queue-178.csv'))
+    require(set(q178)==set(q176) and {k for k in q178 if q178[k]['底稿依据']!=q176[k]['底稿依据']}=={'2575'},'178待核')
+    require(len(read('return-178.csv'))==19 and len(read('byline-178.csv'))==3,'178校勘')
+    require(len(read('receipts-178.csv'))==17 and len(read('branch-178.csv'))==3,'178存页')
+    toc178=read('toc-178.csv')
+    require(len(toc178)==186 and len({r['编号'] for r in toc178})==70,'178分件出处')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))

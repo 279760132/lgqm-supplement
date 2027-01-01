@@ -8,8 +8,8 @@
 
 | 序 | 分件 | 字数 | 出处 |
 |---:|---|---:|---|
-| 1 | [长生泉](chapters/001.txt) | 5,481 | [原文](<https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%95%BF%E7%94%9F%E6%B3%89.txt>) |
-| 2 | [万寿无疆](chapters/002.txt) | 5,040 | [原文](<https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%95%BF%E7%94%9F%E6%B3%89.txt>) |
+| 1 | [长生泉](chapters/001.txt) | 5,481 | [原文](<https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%95%BF%E7%94%9F%E6%B3%89.txt>) · [分章位置](<https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%95%BF%E7%94%9F%E6%B3%89.txt#L38-L78>) |
+| 2 | [万寿无疆](chapters/002.txt) | 5,040 | [原文](<https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%95%BF%E7%94%9F%E6%B3%89.txt>) · [分章位置](<https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E9%95%BF%E7%94%9F%E6%B3%89.txt#L80-L131>) |
 
 分件按校读目录排序，依次拼接可还原完整正文。字数按非空白字符统计。
 

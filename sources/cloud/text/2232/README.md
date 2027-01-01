@@ -8,7 +8,7 @@
 
 | 序 | 分件 | 字数 | 出处 |
 |---:|---|---:|---|
-| 1 | [南山计划（终结篇）](chapters/001.txt) | 959 | [原文](<https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%8D%97%E5%B1%B1%E8%AE%A1%E5%88%92%EF%BC%88%E7%BB%88%E7%BB%93%E7%AF%87%EF%BC%89.txt>) |
+| 1 | [南山计划（终结篇）](chapters/001.txt) | 959 | [原文](<https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%8D%97%E5%B1%B1%E8%AE%A1%E5%88%92%EF%BC%88%E7%BB%88%E7%BB%93%E7%AF%87%EF%BC%89.txt>) · [分章位置](<https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E5%8D%97%E5%B1%B1%E8%AE%A1%E5%88%92%EF%BC%88%E7%BB%88%E7%BB%93%E7%AF%87%EF%BC%89.txt#L38-L52>) |
 
 分件按校读目录排序，依次拼接可还原完整正文。字数按非空白字符统计。
 

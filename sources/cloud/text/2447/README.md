@@ -8,7 +8,7 @@
 
 | 序 | 分件 | 字数 | 出处 |
 |---:|---|---:|---|
-| 1 | [正文](chapters/001.txt) | 7,486 | [原文](<https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%96%87%E4%B8%BB%E5%B8%AD%E5%92%8C%E5%B0%8F%E5%A7%91%E5%A8%98.txt>) |
+| 1 | [正文](chapters/001.txt) | 7,486 | [原文](<https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%96%87%E4%B8%BB%E5%B8%AD%E5%92%8C%E5%B0%8F%E5%A7%91%E5%A8%98.txt>) · [分章位置](<https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%96%87%E4%B8%BB%E5%B8%AD%E5%92%8C%E5%B0%8F%E5%A7%91%E5%A8%98.txt#L37-L163>) |
 
 分件按校读目录排序，依次拼接可还原完整正文。字数按非空白字符统计。
 

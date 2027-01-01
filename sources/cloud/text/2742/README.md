@@ -8,7 +8,7 @@
 
 | 序 | 分件 | 字数 | 出处 |
 |---:|---|---:|---|
-| 1 | [正文](chapters/001.txt) | 2,835 | [原文](<https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/746181.md>) |
+| 1 | [正文](chapters/001.txt) | 2,835 | [原文](<https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/746181.md>) · [分章位置](<https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/746181.md#L14-L34>) |
 
 分件按校读目录排序，依次拼接可还原完整正文。字数按非空白字符统计。
 
