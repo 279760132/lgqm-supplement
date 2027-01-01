@@ -6549,6 +6549,13 @@ def main():
     for name,n in [('chapters',8),('links',1),('edits',64),('ranges',17),('nodes',643),('origins',6),('contexts',14)]:
         require(len(read(name+'-192.csv'))==n,'192'+name)
     require(sum(int(r['非空白字符'])for r in read('chapters-192.csv'))==54150 and checks['2473']['正篇覆盖']=='867','192正文')
+    e193=by_id(read('editions-193.csv'))
+    require(set(e193)=={'2584','2810'} and all(r['整理SHA256']==checks[k]['原存本SHA256']for k,r in e193.items()),'193旧卷')
+    for name,n in [('chapters',9),('annex',2),('links',5),('edits',10),('ranges',2),('nodes',336),('originals',3),('singles',15)]:
+        require(len(read(name+'-193.csv'))==n,'193'+name)
+    require(sum(int(r['非空白字符'])for r in read('chapters-193.csv'))==28708,'193正文')
+    q193=by_id(read('queue-193.csv'))
+    require(set(q193)==set(q190) and {k for k in q193 if q193[k]['底稿依据']!=q190[k]['底稿依据']}=={'S0863','2178','2318'},'193复查')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
