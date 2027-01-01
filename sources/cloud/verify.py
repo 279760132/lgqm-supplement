@@ -6783,6 +6783,10 @@ def main():
     q235=by_id(read('queue-235.csv'))
     require(set(q235)==set(by_id(read('queue-234.csv'))),'235待核')
     require(q235['2916']['版本指纹']=='9bccffe47746' and len(read('excerpt-compare-235.csv'))==16 and len(read('excerpt-lines-235.csv'))==13,'235同署核查')
+    e236,=read('editions-236.csv')
+    require(e236['编号']=='S0727-01' and e236['整理SHA256']==catalog['S0727-01']['存本SHA256'] and catalog['S0727-01']['分类']=='A','236分选')
+    require(catalog['S0727']['存本SHA256']=='2f9f327c0cd21c1009ea121fd4229aed833269b742bfc8ac64fd75dcaa1f1ab5' and sum(int(x['非空白字符'])for x in read('chapters-236.csv'))==7873,'236母稿')
+    require(set(by_id(read('queue-236.csv')))==set(by_id(read('queue-235.csv'))),'236待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
