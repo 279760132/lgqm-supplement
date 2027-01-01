@@ -6802,6 +6802,8 @@ def main():
     require(len(r240)==len({x['原入口']for x in r240})==len({x['编号']for x in r240})==24 and all(x['结果']=='未返回快照'for x in r240),'240回执')
     require(len(read('authors-240.csv'))==29 and len({x['线索']for x in read('authors-240.csv')})==10,'240同署对照')
     require(set(by_id(read('queue-240.csv')))==set(by_id(read('queue-239.csv'))),'240待核')
+    require(set(by_id(read('queue-241.csv')))==set(by_id(read('queue-240.csv'))),'241待核')
+    require(len(read('cannery-map-241.csv'))==38 and len(read('cannery-gaps-241.csv'))==6,'241章节及边界')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
