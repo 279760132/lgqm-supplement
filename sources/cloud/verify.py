@@ -6611,6 +6611,11 @@ def main():
     q201=by_id(read('queue-201.csv'))
     require(set(q201)==set(q199) and {k for k in q201 if q201[k]['底稿依据']!=q199[k]['底稿依据']}=={'S0416','S0739'},'201待核')
     require(set(by_id(read('reading-201.csv')))=={'2053','2278-02','2281'} and all(r['选本SHA256']==catalog[r['编号']]['存本SHA256'] for r in read('boundaries-201.csv')),'201公开读本')
+    q202=by_id(read('queue-202.csv'))
+    require(set(q202)==set(by_id(read('queue-201.csv'))) and len(q202)==58,'202待核')
+    x202,=read('release-additions-202.csv')
+    require(x202['编号']=='2514-02' and x202['选本SHA256']==catalog['2514-02']['存本SHA256'] and x202['依据分类']=='项目负责人确认作者已授权转载','202转载')
+    require(len(read('cigar-reply-202.csv'))==5 and len(read('flight-202.csv'))==20,'202定位')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
