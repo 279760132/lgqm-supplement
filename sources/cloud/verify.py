@@ -6400,6 +6400,10 @@ def main():
     require(set(q170)==set(q168) and {k for k in q170 if q170[k]['底稿依据']!=q168[k]['底稿依据']}=={'S0724','S0635','2575'},'170代号')
     for name,n in [('edits',74),('annex',1),('chapters',32),('ranges',2),('nodes',351),('origins',6),('postmarks',57),('labels',18)]:
         require(len(read(name+'-170.csv'))==n,'170'+name)
+    g171=read('ranges-171.csv')
+    require(len(g171)==79 and {r['编号']for r in g171}=={'S0063','S0164','S0401','S0432','2077','2106','2192','2619'},'171八部')
+    require(len(read('east-171.csv'))==9 and sum(int(x['归一长度'])for x in read('east-171.csv')if x['分区']=='正文')==13390,'171东江镇')
+    require(len(read('genres-171.csv'))==4 and len(read('receipts-171.csv'))==25,'171存页')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
