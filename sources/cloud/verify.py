@@ -5192,6 +5192,12 @@ def main():
     require(set(released)=={k for k,x in batch.items()if x['分类']=='A'},'096公开范围')
     for k,x in released.items():
         require(x['选本SHA256']==batch[k]['存本SHA256'] and x['公开范围']=='仅公开书目' and x['分章复验数']==batch[k]['分件数'] and x['附录复验数']==batch[k]['附录数'],k)
+    earlier97=by_id(read('scope-097.csv'))
+    extra97=by_id(read('release-additions-097.csv'))
+    require(len(set(earlier97)|set(extra97))==44,'097仅公开书目')
+    count97=sum(int(x['正文分件'])for x in earlier97.values())+sum(int(x['分章复验数'])for x in extra97.values())
+    chars97=sum(int(x['非空白字符'])for x in earlier97.values())+sum(int(x['非空白字符'])for x in read('review-097.csv')if x['编号']in extra97)
+    require((count97,chars97)==(119,212306) and f'共{count97}件、{chars97:,}字' in (base/'review-097.md').read_text(),'097书目分件与字符')
     batch=by_id(read('review-097.csv'))
     parts97=read('chapters-097.csv')
     aux97=read('annex-097.csv')
