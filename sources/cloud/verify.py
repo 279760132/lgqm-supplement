@@ -6486,6 +6486,13 @@ def main():
     for name,n in [('edits',23),('annex',7),('chapters',33),('ranges',13),('nodes',624),('origins',19),('transfer',82)]:
         require(len(read(name+'-183.csv'))==n,'183'+name)
     require(sum(int(r['非空白字符']) for r in read('chapters-183.csv'))==59090 and checks['2239']['正篇覆盖']=='2456' and checks['2819']['正篇覆盖']=='149','183正文与同文')
+    e184,=read('editions-184.csv')
+    require(e184['编号']=='S0920' and e184['整理字符']=='304' and e184['整理SHA256']==checks['S0920']['原存本SHA256'],'184选本')
+    require(set(by_id(read('scope-184.csv')))==set(by_id(read('scope-182.csv')))|{'S0920'},'184转载范围')
+    require(len(read('posts-184.csv'))==12 and len(read('chapters-184.csv'))==2 and not read('annex-184.csv'),'184发文')
+    q184=by_id(read('queue-184.csv'))
+    require(set(q184)==set(q182) and {k for k in q184 if q184[k]['底稿依据']!=q182[k]['底稿依据']}=={'S0600'},'184学社')
+    require(len(read('society-184.csv'))==40 and len(read('sections-184.csv'))==20 and '同作者 S0171 有已制记录' not in catalog['S0204']['复核说明'],'184同署核查')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))

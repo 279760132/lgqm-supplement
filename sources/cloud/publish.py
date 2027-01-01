@@ -37,6 +37,7 @@ postmarks170 = group('postmarks-170.csv')
 postranges174 = group('postranges-174.csv')
 annexlinks180 = group('annexlinks-180.csv')
 figures182 = group('figures-182.csv')
+sections184 = group('sections-184.csv')
 mastheads176 = group('mastheads-176.csv')
 
 
@@ -208,6 +209,8 @@ def section(k, entry, book, tag, parts, extras):
         lines.extend(['[核稿依据](../review-181.md) · [转载范围](../release-additions-181.csv)', ''])
     if tag == '182':
         lines.extend(['[核稿依据](../review-182.md) · [转载范围](../release-additions-182.csv)', ''])
+    if tag == '184':
+        lines.extend(['[核稿依据](../review-184.md) · [转载范围](../release-additions-184.csv)', ''])
     if tag == '125':
         lines.extend(['[原帖与异文](../replies-125.md) · [转载范围](../release-additions-125.csv)', ''])
     if tag == '120':
@@ -416,6 +419,23 @@ def section(k, entry, book, tag, parts, extras):
     if fixes:
         lines.extend(['[目录页码复核](../release-056.md) · [原辑及分件证据](../release-056.csv)', ''])
     previous = {}
+    if k in ('S0722','S0856','S0919'):
+        src184, = group('scope-182.csv')[k]
+        if src184['选本SHA256'] == digest:
+            detail184 = {'S0722':'fenghuang-117.md','S0856':'answer-119.md','S0919':'review-182.md'}[k]
+            address184 = src184['来源']
+            label184 = '发文与范围' if k == 'S0919' else '知乎原页快照'
+            lines.extend([f"**转载依据**　[{label184}](<{address184}>) · [{src184['依据分类']}](../{detail184}) · [复核范围](../sections-184.md)", ''])
+    refs184 = [r for r in sections184.get(k, ()) if r['选本SHA256'] == digest and r['核稿批次'] == tag]
+    if refs184:
+        links184 = []
+        for r in refs184:
+            seq184 = int(r['顺序'])
+            src184 = (parts if r['类别'] == '分章' else extras)[seq184-1]
+            check(src184['SHA256'] == r['分件SHA256'] and r['原页标题锚点'].startswith(src184['来源']+'#'), k)
+            label184 = '正文' if r['类别'] == '分章' else '附录'
+            links184.append(f"[{label184}{seq184}](<{r['原页标题锚点']}>)")
+        lines.extend(['**旧页小标题直达**　[目录、校订与范围](../sections-184.md) · [定位表](../sections-184.csv)', '', ' · '.join(links184), ''])
     refs182 = [r for r in figures182.get(k, ()) if r['选本SHA256'] == digest]
     if refs182:
         lines.extend([f"**原帖图位**　[图位与使用范围](../figures-182.md) · [图件指纹](../figures-182.csv) · 共{len(refs182)}处", ''])
