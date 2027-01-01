@@ -33,6 +33,7 @@ def group(name):
 
 links_by_id165 = group('byline-165.csv')
 history168 = group('counterpart-168.csv')
+postmarks170 = group('postmarks-170.csv')
 
 
 def previous_links(by_batch, records, chapters):
@@ -100,6 +101,12 @@ def section(k, entry, book, tag, parts, extras):
             a, b = r['原页起行'], r['原页末行']
             ref = f'https://github.com/lzjluzijie/lgqm/blob/{h}/{path}#L{a}-L{b}'
             lines.append(f'- [{path} 第{a}至{b}行](<{ref}>) · 修订 {h[:8]}')
+        lines.append('')
+    links170 = [r for r in postmarks170.get(k, ()) if r['选本SHA256'] == digest]
+    if links170:
+        lines.extend(['**北朝固定发文号**　[分件对照与转载范围](../postmarks-170.md)', ''])
+        for r in links170:
+            lines.append(f"- 第{r['顺序']}件 · [PID {r['固定发文号']}](<{r['分件存档']}>) · {clean(r['发文署名'])} · {r['定位性质']}")
         lines.append('')
     if k in ('S0786','S0787','S0788','S0789'):
         lines.extend(['[日报汇编页署名与逐段对照](../release-042.md) · [补署记录](../release-042.csv)', ''])

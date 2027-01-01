@@ -6394,6 +6394,12 @@ def main():
     require(set(e169)=={'2049','2094'} and all(r['整理SHA256']==checks[k]['原存本SHA256'] for k,r in e169.items()),'169选本')
     for name,n in [('edits',136),('annex',6),('chapters',45),('images',46),('nodes',1116),('related-parts',14),('related-quotes',7),('media',4)]:
         require(len(read(name+'-169.csv'))==n,'169'+name)
+    e170=by_id(read('editions-170.csv'))
+    require(set(e170)=={'2045','2068','2073','2076'} and all(r['整理SHA256']==checks[k]['原存本SHA256'] for k,r in e170.items()),'170选本')
+    q170=by_id(read('queue-170.csv'))
+    require(set(q170)==set(q168) and {k for k in q170 if q170[k]['底稿依据']!=q168[k]['底稿依据']}=={'S0724','S0635','2575'},'170代号')
+    for name,n in [('edits',74),('annex',1),('chapters',32),('ranges',2),('nodes',351),('origins',6),('postmarks',57),('labels',18)]:
+        require(len(read(name+'-170.csv'))==n,'170'+name)
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
