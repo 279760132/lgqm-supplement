@@ -593,6 +593,13 @@ def main():
             require(r['基线SHA256']==editions[k]['整理SHA256'] and r['基线字符']==editions[k]['整理字符'],k)
         require(r['归一SHA256']==checks[k]['归一SHA256'] and r['整理SHA256']==catalog[k]['存本SHA256'],k)
         editions[k]=r
+    e110=by_id(read('editions-110.csv'))
+    require(set(e110)=={'S0378','S0882','S0883','S0884'},'110版本')
+    for k,r in e110.items():
+        require(k not in editions and r['基线SHA256']==checks[k]['原存本SHA256'],k)
+        require(r['归一SHA256']==checks[k]['归一SHA256'] and r['整理SHA256']==catalog[k]['存本SHA256'],k)
+        require(int(r['基线字符'])-int(r['整理字符'])==(686 if k=='S0378' else 0),k)
+        editions[k]=r
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -1138,7 +1145,7 @@ def main():
         more=[q for q in aux15 if q['编号']==k]
         require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
         require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
-        require(x['存本SHA256']==(new27[k]['基线SHA256'] if k=='S0474' else (e43[k]['基线SHA256'] if k in ['2419'] else e79[k]['基线SHA256'] if k=='S0600' else catalog[k]['存本SHA256'])) and x['署名']==('茶溪老妖' if k=='2491' else catalog[k]['署名']),k)
+        require(x['存本SHA256']==(new27[k]['基线SHA256'] if k=='S0474' else (e43[k]['基线SHA256'] if k in ['2419'] else e79[k]['基线SHA256'] if k=='S0600' else e110[k]['基线SHA256'] if k=='S0378' else catalog[k]['存本SHA256'])) and x['署名']==('茶溪老妖' if k=='2491' else catalog[k]['署名']),k)
         start=1
         for group in (sub,more):
             for i,q in enumerate(group,1):
@@ -5861,6 +5868,31 @@ def main():
     require([x['校读']for x in read('s0880-109.csv')]==['恶鬼','霸王'],'109引诗')
     require(Counter(x['处置']for x in read('chongzhen-109.csv'))=={'题文分段':7,'沿用独立行':57,'保持叙事，不列小题':8},'109小题')
     require([len(read(t+'-109.csv'))for t in ['names','lighter','witnesses','overlap','confession']]==[48,2,5,3,22],'109证据')
+    batch=by_id(read('review-110.csv'))
+    q110=by_id(read('queue-110.csv'))
+    require(set(batch)==set(e110)|{'2178'} and set(q110)=={k for k,x in queue.items() if x['109批末']=='待核'}|{'S0883'},'110承接')
+    require(len(q110)==55 and all(x['110批末']=='待核' for x in q110.values()),'110待核')
+    require({k for k,x in q110.items()if x['本批处理']!='沿用旧记录'}=={'2178','S0378','S0883'},'110逐项')
+    rel110=by_id(read('release-additions-110.csv'))
+    require(set(rel110)=={'S0882','S0884'}=={k for k,x in batch.items()if x['分类']=='A'},'110开工')
+    require(sum(int(x['非空白字符'])for k,x in batch.items()if k in rel110)==808,'110开工字符')
+    scope110=by_id(read('scope-110.csv'))
+    require(set(scope110)==set(by_id(read('scope-107.csv')))|set(rel109)|set(rel110),'110转载范围')
+    for k,x in rel110.items():
+        require(x['选本SHA256']==batch[k]['存本SHA256']==scope110[k]['选本SHA256'] and x['公开范围']=='仅公开书目',k)
+    ch=read('chapters-110.csv')
+    ax=read('annex-110.csv')
+    require(len(ch)==9 and len(ax)==10 and sum(int(x['非空白字符'])for x in ax[3:])==686,'110分章')
+    for k,r in e110.items():
+        a=[x for x in ch if x['编号']==k]
+        require(len(a)==int(r['分件数'])==int(batch[k]['分件数']) and r['整理SHA256']==batch[k]['存本SHA256'],k)
+        require(sum(int(x['非空白字符'])for x in a)==int(r['整理字符'])==int(batch[k]['非空白字符']),k)
+        require(len([x for x in ax if x['编号']==k])==int(batch[k]['附录数']),k)
+        line=1
+        for i,x in enumerate(a,1):
+            require(int(x['顺序'])==i and int(x['起行'])==line<=int(x['止行']),k)
+            line=int(x['止行'])+1
+    require([len(read(t+'-110.csv'))for t in ['names','search','witnesses','overlap','variants-2178','xiqiao']]==[60,18,9,3,6,19],'110证据')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
