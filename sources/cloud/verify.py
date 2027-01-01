@@ -6951,6 +6951,8 @@ def main():
     require(e278['编号']=='2530-02' and e278['整理SHA256']==catalog['2530-02']['存本SHA256'],'278李华梅的爱情')
     require(len(read('chapters-278.csv'))==1 and len(read('painting-lines-278.csv'))==38 and len(read('painting-project-278.csv'))==14,'278李华梅的爱情分件')
     require(set(by_id(read('queue-278.csv')))==set(by_id(read('queue-277.csv'))),'278待核')
+    require(set(by_id(read('queue-279.csv')))==set(by_id(read('queue-278.csv'))),'279待核')
+    require(sum(int(x['段数'])for x in read('follow-posts-279.csv'))==35 and len(read('follow-images-279.csv'))==8,'279查档')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
