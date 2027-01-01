@@ -6240,6 +6240,13 @@ def main():
     require(e131['编号']=='2278-06-03' and e131['整理字符']=='13093' and e131['整理SHA256']==checks['2278-06-03']['原存本SHA256'],'131选本')
     require([int(r['非空白字符']) for r in read('chapters-131.csv')]==[6842,6251] and sum(int(r['非空白字符']) for r in read('annex-131.csv'))==93,'131分件')
     require([int(r['总集行']) for r in read('align-131.csv')]==list(range(747,1194,2)),'131对照表')
+    e132,=read('editions-132.csv')
+    require(e132['编号']=='S0378-01' and e132['基线字符']=='2137' and e132['整理字符']=='2136','132校读')
+    require(e132['整理SHA256']==checks['S0378-01']['原存本SHA256']==read('chapters-132.csv')[0]['SHA256'],'132指纹')
+    require(set(by_id(read('scope-132.csv')))==set(by_id(read('scope-130.csv')))|{'S0378-01'},'132范围')
+    q132=by_id(read('queue-132.csv'))
+    require(set(q132)==set(q127) and {k for k,r in q132.items() if r['本批处理']!='沿用旧记录'}=={'S0378','2575'},'132待核')
+    require([r['110行'] for r in read('coffee-132.csv') if r['原字']]==['3','37'] and sum(int(r['非空白字符'])for r in read('annex-132.csv'))==189,'132校记')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
