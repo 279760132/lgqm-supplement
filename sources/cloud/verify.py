@@ -6967,6 +6967,9 @@ def main():
     require(e284['编号']=='2675-03' and e284['整理SHA256']==catalog['2675-03']['存本SHA256'],'284吕宋的故事')
     require(len(read('chapters-284.csv'))==1 and len(read('luzon-lines-284.csv'))==54 and len(read('luzon-project-284.csv'))==81,'284吕宋的故事分件')
     require(set(by_id(read('queue-284.csv')))==set(by_id(read('queue-283.csv'))),'284待核')
+    require(set(by_id(read('queue-285.csv')))==set(by_id(read('queue-284.csv'))),'285待核')
+    r285=read('receipts-285.csv')
+    require(len(r285)==7 and sum(bool(x['回执文件']) for x in r285)==5 and [x['前表序号']for x in r285]==['79','80','159','161','162','164','163'],'285题录次序')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
@@ -7024,6 +7027,7 @@ def main():
     for k in {x['编号']for x in r254}&original:refs[k].append('receipts-254.csv')
     for k in {x['编号']for x in r259}&original:refs[k].append('receipts-259.csv')
     for k in {x['编号']for x in r281}&original:refs[k].append('receipts-281.csv')
+    for k in {x['编号']for x in r285}&original:refs[k].append('receipts-285.csv')
     for k,x in progress.items():
         require(x['类别']==catalog[k]['分类'] and x['作品']==catalog[k]['作品'],k)
         require(x['证据表']==('、'.join(refs[k]) or 'leads.md'),k)
