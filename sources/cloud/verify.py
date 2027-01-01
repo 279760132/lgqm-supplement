@@ -656,6 +656,13 @@ def main():
         require(r['基线SHA256']==checks[k]['原存本SHA256']==r['整理SHA256']==catalog[k]['存本SHA256'],k)
         require(r['归一SHA256']==checks[k]['归一SHA256'] and r['整理字符']=='3312',k)
         editions[k]=r
+    e120=by_id(read('editions-120.csv'))
+    wiki120=by_id(read('wiki-rights-120.csv'))
+    require(set(wiki120)=={'S0724','S0769','S0770','S0771','S0772','S0773'} and set(e120)==set(wiki120)|{'S0888'},'120来源')
+    for k,r in e120.items():
+        require(k not in editions and r['基线SHA256']==checks[k]['原存本SHA256']==r['整理SHA256'],'120版本'+k)
+        require(r['归一SHA256']==checks[k]['归一SHA256'] and r['整理字符']==checks[k]['非空白字符'],k)
+        editions[k]=r
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -6118,6 +6125,21 @@ def main():
     require(set(scope119)==set(scope117) and {k for k,x in scope119.items() if x!=scope117[k]}=={'S0856'},'119转载范围')
     require(scope119['S0856']['署名']==catalog['S0856']['署名']=='汪涵（东莞义士转帖）' and scope119['S0856']['依据分类']=='原答明确禁止转载','119署名')
     require(len(read('search-119.csv'))==9,'119查档')
+    batch=by_id(read('review-120.csv'))
+    require(set(batch)==set(e120) and Counter(r['分类']for r in batch.values())=={'A':1,'B':1,'D':5},'120分类')
+    require(batch['S0724']['分类']=='B' and batch['S0888']['分类']=='A','120核准')
+    ch=read('chapters-120.csv')
+    ax=read('annex-120.csv')
+    require(len(ch)==28 and len(ax)==4 and sum(int(x['非空白字符'])for x in ch)==52180,'120分件')
+    require(len(read('positions-120.csv'))==30 and len(read('names-120.csv'))==84,'120位置')
+    for k,x in batch.items():
+        pieces=[z for z in ch if z['编号']==k]
+        require(len(pieces)==int(x['分件数']) and len([z for z in ax if z['编号']==k])==int(x['附录数']),k)
+        require(sum(int(z['非空白字符']) for z in pieces)==int(x['非空白字符']) and x['存本SHA256']==e120[k]['整理SHA256'],k)
+        require([int(z['顺序']) for z in pieces]==list(range(1,len(pieces)+1)),k)
+    q120=by_id(read('queue-120.csv'))
+    require(set(q120)==set(q118)|{'S0724'} and all(x['120批末']=='待核' for x in q120.values()),'120队列')
+    require(set(by_id(read('scope-120.csv')))==set(scope119)|{'S0888'} and set(by_id(read('release-additions-120.csv')))=={'S0888'},'120转载')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
@@ -6130,12 +6152,13 @@ def main():
             if name in ('leads-008.csv','leads-009.csv','leads-010.csv','leads-011.csv','leads-012.csv','leads-013.csv','leads-014.csv','leads-015.csv','leads-016.csv','leads-017.csv','leads-018.csv'):
                 require(x['原帖']==catalog[k]['来源'] and x['作品']==catalog[k]['作品'],k)
     refs['S0631'].append('chapters.csv')
+    refs['S0724'].append('review-120.csv')
     refs['S0722'].append('review-117.csv')
     refs['S0033'].append('lushun-positions-115.csv')
     for k,x in progress.items():
         require(x['类别']==catalog[k]['分类'] and x['作品']==catalog[k]['作品'],k)
         require(x['证据表']==('、'.join(refs[k]) or 'leads.md'),k)
-        state='已取完篇并核准' if k=='S0722' else '已取连载两版' if k=='S0033' else '仅取得已制旧版' if k=='S0631' else '有专项核查记录' if refs[k] else '题录初筛'
+        state='已取完篇待校' if k=='S0724' else '已取完篇并核准' if k=='S0722' else '已取连载两版' if k=='S0033' else '仅取得已制旧版' if k=='S0631' else '有专项核查记录' if refs[k] else '题录初筛'
         require(x['进度']==state,k)
     print(len(catalog), Counter(x['分类'] for x in catalog.values()), '未取',len(pending))
 

@@ -111,6 +111,8 @@ def section(k, entry, book, tag, parts, extras):
         lines.extend(['[补篇与转载答复](../release-053.md) · [分段](../boundaries-053.csv)', ''])
     if k in group('release-054.csv'):
         lines.extend(['[附篇及署名](../release-054.md) · [附篇分段](../boundaries-054.csv)', ''])
+    if tag == '120':
+        lines.extend(['[选本说明](../review-120.md) · [同文对照](../overlap-120.csv) · [转载范围](../release-additions-120.csv)', ''])
     if tag == '117':
         lines.extend(['[原刊及备份](../fenghuang-117.md) · [46段定位](../fenghuang-paragraphs-117.csv) · [转载范围](../release-additions-117.csv)', ''])
     if tag == '115':
