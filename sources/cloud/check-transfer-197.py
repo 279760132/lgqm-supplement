@@ -11,6 +11,10 @@ def by(f):
 def check(root=None):
  prior=by('scope-194.csv');release=by('transfer-197.csv');idx=by('text/index.csv')
  assert set(prior)==set(release) and len(prior)==134 and not by('scope-197.csv')
+ # 第201批只改三份阅读目录。核新目录后，按原字节逆推第197批清单。
+ assert sha((c/'reading-201.csv').read_bytes())=='a50794b1f2f6a41e6355eab4bc12dc7fca51b077df5594bbe941c9dce5dc260e'
+ updates=by('reading-201.csv')
+ assert set(updates)=={'2053','2278-02','2281'}
  count=chars=0
  for k,x in release.items():
   assert re.fullmatch('[A-Za-z0-9_-]+',k)
@@ -18,7 +22,17 @@ def check(root=None):
   assert prior[k]['来源']==x['来源'] and x['书目来源']==idx[k]['来源']
   tag=x['核稿批次'];assert tag==prior[k]['核稿批次']
   folder=c/'text'/k;txt=(folder/'manuscript.txt').read_bytes()
-  assert sha(txt)==x['选本SHA256'] and sha((folder/'SHA256SUMS').read_bytes())==x['分章校验清单SHA256']
+  sums=(folder/'SHA256SUMS').read_bytes()
+  if k in updates:
+   u=updates[k]
+   now=(folder/'README.md').read_bytes()
+   assert sha(sums)==u['新清单SHA256'] and sha(now)==u['新目录SHA256']
+   prev=now.replace((u['补入说明']+'\n\n').encode(),b'',1)
+   if k=='2053':prev=prev.replace(b'#L38-L58',b'#L40-L58',1)
+   assert sha(prev)==u['旧目录SHA256']
+   sums=sums.replace((sha(now)+'  README.md').encode(),(sha(prev)+'  README.md').encode(),1)
+   assert sha(sums)==u['旧清单SHA256']
+  assert sha(txt)==x['选本SHA256'] and sha(sums)==x['分章校验清单SHA256']
   assert x['目录']=='text/'+k+'/README.md' and x['依据分类']=='项目负责人确认作者已授权转载'
   assert f'../../ready/{tag}.md#{k.lower()}' in (folder/'README.md').read_text()
   assert all(u in (folder/'README.md').read_text()for u in (x['来源'],x['书目来源']))

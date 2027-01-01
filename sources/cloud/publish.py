@@ -42,6 +42,7 @@ proposal185 = group('proposal-185.csv')
 headings189 = group('headings-189.csv')
 origins192 = group('origins-192.csv')
 series194 = group('series-194.csv')
+boundaries201 = group('boundaries-201.csv')
 mastheads176 = group('mastheads-176.csv')
 
 
@@ -521,6 +522,14 @@ def section(k, entry, book, tag, parts, extras):
                 label180 = 'PID ' + '、'.join(x.split('/')[1] for x in r['署名行及发文号'].split('|'))
             lines.append(f"- 附录{seq180} · [{label180}，第{spans180}行](<{r['复核出处']}>)")
         lines.append('')
+    refs201 = [r for r in boundaries201.get(k, ()) if r['选本SHA256'] == digest and r['核稿批次'] == tag]
+    if refs201:
+        lines.extend(['**题注与叙事分界**　[核稿说明](../boundaries-201.md) · [分章位置和指纹](../boundaries-201.csv)', ''])
+        for r in refs201:
+            seq201 = int(r['顺序'])
+            check(parts[seq201 - 1]['SHA256'] == r['分件SHA256'], k)
+            lines.append(f"- 第{seq201}件第{r['分章行']}行{r['起位']}至{r['止位']}位 · [{r['类型']}](<{r['原位']}>)　{r['朗读提示']}")
+        lines.append('')
     for label, seq in [('正文分件', parts), ('附录', extras)]:
         if not seq:
             continue
@@ -534,6 +543,9 @@ def section(k, entry, book, tag, parts, extras):
             name = clean(x['分件名'] or label)
             check(x['来源'].startswith('https://'), k)
             url = x['来源']
+            if refs201 and label == '正文分件' and i == int(refs201[0]['顺序']):
+                check(all(r['旧目录地址'] == url and r['分件复核地址'] == refs201[0]['分件复核地址'] for r in refs201), k)
+                url = refs201[0]['分件复核地址']
             if label == '附录':
                 for item in fixes:
                     if item['类别'] != '附录' or item['次序或原行'] != str(i):

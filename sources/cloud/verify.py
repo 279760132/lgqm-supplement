@@ -6602,6 +6602,15 @@ def main():
     require([x['发文号']for x in post200]=='532624043 532625399 532625748 532625830 532625990 532626196'.split(),'200定位')
     for i,(x,y) in enumerate(zip(post200,ch200),1):
         require(x['编号']==y['编号']=='S0005' and x['章序']==y['顺序']==str(i) and x['分章SHA256']==y['SHA256'] and x['来源']==y['来源'] and y['来源'].endswith('#pid'+x['发文号']),'200逐章')
+    e201=by_id(read('editions-201.csv'))
+    require(set(e201)==set('2614 2426 2780 2269 2831'.split()) and all(r['整理SHA256']==checks[k]['原存本SHA256']for k,r in e201.items()),'201恢复')
+    for name,n in [('chapters',14),('annex',4),('links',12),('edits',136),('ranges',10),('nodes',406),('boundaries',7),('reading',3)]:
+        require(len(read(name+'-201.csv'))==n,'201'+name)
+    require(sum(int(r['非空白字符']) for r in read('chapters-201.csv'))==46220 and checks['2780']['正篇覆盖']=='15','201正文')
+    require(Counter(r['编号']for r in read('chapters-201.csv'))=={'2614':8,'2426':1,'2780':1,'2269':3,'2831':1},'201章数')
+    q201=by_id(read('queue-201.csv'))
+    require(set(q201)==set(q199) and {k for k in q201 if q201[k]['底稿依据']!=q199[k]['底稿依据']}=={'S0416','S0739'},'201待核')
+    require(set(by_id(read('reading-201.csv')))=={'2053','2278-02','2281'} and all(r['选本SHA256']==catalog[r['编号']]['存本SHA256'] for r in read('boundaries-201.csv')),'201公开读本')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
