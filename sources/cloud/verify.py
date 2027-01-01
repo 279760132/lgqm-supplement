@@ -6500,6 +6500,14 @@ def main():
     require(sum(int(r['非空白字符']) for r in read('chapters-185.csv'))==6783 and checks['2873']['正篇覆盖']=='1061','185核字')
     q185=by_id(read('queue-185.csv'))
     require(set(q185)==set(q184) and {k for k in q185 if q184[k]['底稿依据']!=q185[k]['底稿依据']}=={'2599'},'185船期')
+    e186=by_id(read('editions-186.csv'))
+    require(set(e186)=={'S0922','F22-02'} and all(x['整理SHA256']==checks[k]['原存本SHA256'] for k,x in e186.items()),'186原件核合')
+    require(set(by_id(read('scope-186.csv')))==set(by_id(read('scope-184.csv')))|set(e186),'186转载范围')
+    for name,n in [('chapters',2),('edits',3),('sources',3),('nodes',24),('pamphlet',5),('letter',17)]:
+        require(len(read(name+'-186.csv'))==n,'186'+name)
+    require(sum(int(r['非空白字符'])for r in read('chapters-186.csv'))==998,'186计字')
+    q186=by_id(read('queue-186.csv'))
+    require(set(q186)==set(q185) and {k for k in q186 if q186[k]['底稿依据']!=q185[k]['底稿依据']}=={'S0907-02'},'186人名核查')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
