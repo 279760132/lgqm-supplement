@@ -6972,6 +6972,10 @@ def main():
     require(len(r285)==7 and sum(bool(x['回执文件']) for x in r285)==5 and [x['前表序号']for x in r285]==['79','80','159','161','162','164','163'],'285题录次序')
     require(set(by_id(read('queue-286.csv')))==set(by_id(read('queue-285.csv'))),'286待核')
     require(len(read('atlas-286.csv'))==19 and len(read('atlas-links-286.csv'))==3,'286图题及候选')
+    e287,=read('editions-287.csv')
+    require(e287['编号']=='S0095-01' and e287['整理SHA256']==catalog['S0095-01']['存本SHA256']==e212['整理SHA256'],'287试飞单元')
+    require(len(read('chapters-287.csv'))==10 and len(read('glider-chapters-287.csv'))==10 and len(read('glider-project-287.csv'))==9,'287试飞分章')
+    require(set(by_id(read('queue-287.csv')))==set(by_id(read('queue-286.csv'))),'287待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
