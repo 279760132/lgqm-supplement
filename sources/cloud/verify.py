@@ -6708,6 +6708,10 @@ def main():
     require(len(p217)==13 and [x['件次']for x in p217 if x['异文处数']!='0']==['16','19'],'217对照')
     require(len(read('fork-217.csv'))==5 and len(read('search-217.csv'))==10,'217出处')
     require(set(by_id(read('queue-217.csv')))==set(by_id(read('queue-216.csv'))),'217待核')
+    t218,=read('preface-218.csv')
+    require(t218['编号']=='2140-00' and t218['选本SHA256']==catalog['2140-00']['存本SHA256'] and t218['非空白字符']=='9829','218选本')
+    require(len(read('positions-218.csv'))==48 and len(read('echoes-218.csv'))==7 and len(read('overlap-218.csv'))==4,'218逐段')
+    require(set(by_id(read('queue-218.csv')))==set(by_id(read('queue-217.csv'))),'218待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
