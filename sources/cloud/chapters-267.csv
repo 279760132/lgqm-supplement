@@ -1,0 +1,15 @@
+﻿编号,顺序,分件名,起行,止行,非空白字符,SHA256,来源
+2690,1,第一章 你方唱罢我登场,1,32,3232,656fdd28944b862040fb2a11a117cc6f14a31b56f36d1435ec108d1530cb95ff,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/穿越者的明末大乱斗.txt#L36-L73
+2690,2,第二章 元老院之怒,33,46,1464,6bd637c190ffda0e9e4b30f51cb4e0f23c00cc664b23605582adb204b9e93253,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/穿越者的明末大乱斗.txt#L74-L93
+2690,3,第三章 都说江南好风光,47,84,2105,1c687ee3f98b4f141214a77ffcca58c4d36d62bfdbbb7ebf9baadca738efe4e2,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/穿越者的明末大乱斗.txt#L94-L137
+2690,4,第四章 山雨欲来风满楼,85,106,1177,b4eb3540c1c0120d9c518374d781f986ef7bb3817a7baededfe065d5916d1330,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/穿越者的明末大乱斗.txt#L138-L174
+2690,5,第五章 杭州吸血鬼传说,107,158,1993,7cd33a0e648cc1d0c26063bda46eb4092097a66b3f9d2e7fc4eca1953a59c7c8,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/穿越者的明末大乱斗.txt#L175-L232
+2690,6,第六章 一砖拍倒,159,218,1791,a996af26db75825cfc17fd9151a2cf27af9b77a38533796391448fdd2bcbf8bf,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/穿越者的明末大乱斗.txt#L233-L298
+2690,7,第七章 你一砖，我一砖,219,302,3396,fac00bd63a5f32e1a15147481cb805b0a057f74fff64b48027e3fc38cf58ff2c,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/穿越者的明末大乱斗.txt#L299-L402
+2690,8,第八章 围点打闷棍,303,376,2461,92ca879a38614ef5faebe899f3a7b17e2cffa48cebb5e75907a75108334aeeb4,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/穿越者的明末大乱斗.txt#L403-L482
+2690,9,第九章 武林高手，名不虚传,377,448,2518,f658ad3e5473f6b8127965ea775d829f4766122d885adc8d203fe610c7617e52,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/穿越者的明末大乱斗.txt#L483-L560
+2690,10,第十章 武林劫,449,555,5204,6cef7692594429bbb6d55e5840278f98e8f68f4e342a1aac7fd840145f9ecd02,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/穿越者的明末大乱斗.txt#L561-L674
+2903,1,第一章 明朝末年的社会环境,1,10,550,d3e3440bd96ebfa4a14b6ebb5bae867286a6c1df1319ad08be23e77a39918b61,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/hugo/content/2020/0001.md#L4-L16
+2903,2,第二章 元老院与临高的工业化,11,32,772,60581c91ab039178cfa11809ebd01f6117f80a0a04d87f97aeafa529c436d4e9,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/hugo/content/2020/0002.md#L4-L21
+2903,3,第三章 澳宋共产党的早期组织,33,40,606,81640579903d63a2cefeec2bbdbf4913b504dad470f716cf68792147b3849751,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/hugo/content/2020/0003.md#L4-L14
+2903,4,第四章 澳共一大,41,51,1083,d0dc80d7b3705d478b1cb3eb5a641f4e8c7a92df12a8d8eb059659b728de5088,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/hugo/content/2020/0004.md#L4-L19

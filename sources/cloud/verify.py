@@ -694,6 +694,9 @@ def main():
     e130,=read('editions-130.csv')
     require(e130['编号']=='2278-04' and e130['整理SHA256']==catalog['2278-04']['存本SHA256']==checks['2278-04']['原存本SHA256'],'130选本')
     editions['2278-04']=e130
+    for k267,r267 in by_id(read('editions-267.csv')).items():
+        require(k267 not in editions and r267['基线SHA256']==checks[k267]['原存本SHA256'] and r267['基线字符']==checks[k267]['非空白字符'],'267基线')
+        editions[k267]=r267
     waves260,=read('editions-260.csv')
     require(waves260['编号']=='2494' and '2494' not in editions and waves260['基线SHA256']==checks['2494']['原存本SHA256'] and waves260['基线字符']==checks['2494']['非空白字符'],'260基线')
     editions['2494']=waves260
@@ -6903,6 +6906,9 @@ def main():
     require(e266['编号']=='2213-21'and e266['整理SHA256']==catalog['2213-21']['存本SHA256'],'266家书')
     require(len(read('chapters-266.csv'))==2 and len(read('letters-dates-266.csv'))==4,'266两节四封')
     require(set(by_id(read('queue-266.csv')))==set(by_id(read('queue-265.csv'))),'266待核')
+    require(all(catalog[q]['分类']=='D' and catalog[q]['存本SHA256']==editions[q]['整理SHA256'] for q in ['2690','2903']),'267连载')
+    require(len(read('chapters-267.csv'))==14 and len(read('annex-267.csv'))==7,'267分件')
+    require(set(by_id(read('queue-267.csv')))==set(by_id(read('queue-266.csv'))),'267待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
