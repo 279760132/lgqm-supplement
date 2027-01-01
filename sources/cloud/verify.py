@@ -6989,6 +6989,8 @@ def main():
     require(set(by_id(read('editions-291.csv')))=={'S0926','S0927'} and sum(int(x['整理字符']) for x in read('editions-291.csv'))==10266,'291完篇')
     require(len(read('yang-nodes-291.csv'))==232 and len(read('yang-images-291.csv'))==2,'291段落')
     require(set(by_id(read('queue-291.csv')))==set(by_id(read('queue-290.csv'))),'291待核')
+    require(len(read('scenes-lines-292.csv'))==13 and len(read('scenes-project-292.csv'))==27,'292逐行及项目记录')
+    require(set(by_id(read('queue-292.csv')))==set(by_id(read('queue-291.csv'))),'292待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
