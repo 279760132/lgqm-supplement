@@ -6341,6 +6341,8 @@ def main():
     require(e156['编号']=='S0908' and e156['基线字符']=='3572' and e156['整理字符']=='3573' and e156['整理SHA256']==checks['S0908']['原存本SHA256'],'156引号')
     require(len(read('quotes-156.csv'))==10 and len(read('other-156.csv'))==942 and len(read('queries-156.csv'))==19,'156校记与查档')
     require(set(by_id(read('scope-156.csv')))==set(by_id(read('scope-153.csv')))|{'S0908'},'156范围')
+    require(len(read('branch-lines-157.csv'))==630 and len(read('branches-157.csv'))==8,'157双线')
+    require({x['编号']for x in read('names-157.csv')}=={'2309'},'157制作清单')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))

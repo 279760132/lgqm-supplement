@@ -83,6 +83,8 @@ def section(k, entry, book, tag, parts, extras):
         lines.extend(['[来源行号补充表](../anchors-042.csv)（按编号查找）', ''])
     if k in group('release-034.csv'):
         lines.extend(['[核对作者旧名与转载范围](../release-034.md)', ''])
+    if k == '2309':
+        lines.extend(['[两版署名与改写说明](../branches-157.md)', ''])
     if k == '2041':
         lines.extend(['[附录中YYYYY补写另归S0716](035.md#S0716)，本篇只读从天降鹰原作。', ''])
     if k in group('anchors-043.csv'):
