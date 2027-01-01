@@ -6296,6 +6296,10 @@ def main():
     q146=by_id(read('queue-146.csv'))
     require(set(q146)==set(q143) and {k for k,x in q146.items() if x['底稿依据']!=q143[k]['底稿依据']}=={'S0294','S0600','S0768'},'146待核')
     require(all(q146[k]['版本指纹']==q143[k]['版本指纹'] for k in q146) and set(by_id(read('originals-146.csv')))=={'S0826','S0828','S0768'},'146指纹与回执')
+    e147=by_id(read('editions-147.csv'))
+    require(set(e147)=={'S0855','S0859'} and all(x['整理SHA256']==checks[k]['原存本SHA256']for k,x in e147.items()),'147指纹')
+    require(Counter(x['编号']for x in read('chapters-147.csv'))=={'S0855':9,'S0859':6} and len(read('annex-147.csv'))==5 and sum(int(z['非空白字符'])for z in read('chapters-147.csv'))==11493,'147分件')
+    require(set(by_id(read('scope-147.csv')))==set(by_id(read('scope-145.csv')))|set(e147) and len(read('wiki-books-147.csv'))==3,'147转载及异版')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
