@@ -6322,6 +6322,13 @@ def main():
     require(len(read('chapters-152.csv'))==9 and len(read('annex-152.csv'))==1 and sum(int(x['非空白字符'])for x in read('chapters-152.csv'))==11282,'152分件')
     require(set(by_id(read('scope-152.csv')))==set(by_id(read('scope-150.csv')))|(set(e152)-{'S0733-01'}),'152转载范围')
     require(len(read('queries-152.csv'))==11 and sum(bool(r['快照UTC'])for r in read('queries-152.csv'))==8 and len(read('overlap-152.csv'))==5,'152回执和对照')
+    e153=by_id(read('editions-153.csv'))
+    require(set(e153)==set('S0905 S0906 S0907-01 S0907-02'.split()) and all(x['整理SHA256']==checks[k]['原存本SHA256'] for k,x in e153.items()),'153指纹')
+    require(len(read('chapters-153.csv'))==7 and len(read('annex-153.csv'))==1 and sum(int(x['非空白字符'])for x in read('chapters-153.csv'))==5755,'153分件')
+    require(len(read('variants-153.csv'))==32 and sum(x['原页位置']=='议员反应'for x in read('voices-153.csv'))==43,'153对照')
+    require(set(by_id(read('scope-153.csv')))==set(by_id(read('scope-152.csv')))|{'S0905','S0906'},'153转载范围')
+    q153=by_id(read('queue-153.csv'))
+    require(set(q153)==set(q151)|{'S0907-02'},'153待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
