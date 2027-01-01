@@ -6838,6 +6838,10 @@ def main():
     v249=read('ranks-coverage-249.csv')
     require(len(v249)==95 and sum(bool(x['选本'])for x in v249)==52 and [x['原序位'] for x in v249 if x['选本']=='2178-15']==['15','59'],'249分选')
     require([x['非空白字符']for x in read('chapters-249.csv')]==['106','132'],'249分章')
+    e250,=read('editions-250.csv')
+    require(e250['编号']=='S0718-03' and e250['整理SHA256']==catalog['S0718-03']['存本SHA256'],'250选本')
+    require(len(read('chapters-250.csv'))==9 and sum(int(x['非空白字符'])for x in read('chapters-250.csv'))==16220,'250分件')
+    require(set(by_id(read('queue-250.csv')))==set(by_id(read('queue-249.csv'))),'250待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
