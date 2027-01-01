@@ -600,6 +600,13 @@ def main():
         require(r['归一SHA256']==checks[k]['归一SHA256'] and r['整理SHA256']==catalog[k]['存本SHA256'],k)
         require(int(r['基线字符'])-int(r['整理字符'])==(686 if k=='S0378' else 0),k)
         editions[k]=r
+    e111=by_id(read('editions-111.csv'))
+    require(set(e111)=={'S0885','S0886','S0887'},'111版本')
+    for k,r in e111.items():
+        require(k not in editions and r['基线SHA256']==checks[k]['原存本SHA256'],k)
+        require(r['归一SHA256']==checks[k]['归一SHA256'] and r['整理SHA256']==catalog[k]['存本SHA256'],k)
+        require(r['基线字符']==r['整理字符'] and (r['基线SHA256']==r['整理SHA256'])==(k!='S0887'),k)
+        editions[k]=r
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -5893,6 +5900,27 @@ def main():
             require(int(x['顺序'])==i and int(x['起行'])==line<=int(x['止行']),k)
             line=int(x['止行'])+1
     require([len(read(t+'-110.csv'))for t in ['names','search','witnesses','overlap','variants-2178','xiqiao']]==[60,18,9,3,6,19],'110证据')
+    batch=by_id(read('review-111.csv'))
+    q111=by_id(read('queue-111.csv'))
+    require(set(batch)==set(e111)|{'2178'} and set(q111)==set(q110),'111承接')
+    require(len(q111)==55 and all(x['111批末']=='待核' for x in q111.values()),'111待核')
+    require({k for k,x in q111.items()if x['本批处理']!='沿用旧记录'}=={'2178'},'111逐项')
+    rel111=by_id(read('release-additions-111.csv'))
+    require(set(rel111)==set(e111)=={k for k,x in batch.items()if x['分类']=='A'},'111开工')
+    require(sum(int(x['非空白字符'])for k,x in batch.items()if k in rel111)==696,'111开工字符')
+    scope111=by_id(read('scope-111.csv'))
+    require(set(scope111)==set(scope110)|set(rel111),'111转载范围')
+    for k,x in rel111.items():
+        require(x['选本SHA256']==batch[k]['存本SHA256']==scope111[k]['选本SHA256'] and x['公开范围']=='仅公开书目',k)
+    ch=by_id(read('chapters-111.csv'))
+    ax=read('annex-111.csv')
+    require(set(ch)==set(e111) and [int(x['非空白字符'])for x in ax]==[157,159,172],'111分章')
+    for k,r in e111.items():
+        require(r['分件数']==batch[k]['分件数']=='1' and r['整理SHA256']==ch[k]['SHA256']==batch[k]['存本SHA256'],k)
+        require(ch[k]['非空白字符']==r['整理字符']==batch[k]['非空白字符'] and ch[k]['起行']=='1',k)
+        require(len([x for x in ax if x['编号']==k])==int(batch[k]['附录数']),k)
+    require([len(read(t+'-111.csv'))for t in ['names','search','witnesses','overlap','cards']]==[48,37,6,10,4],'111证据')
+    require([x['003行']for x in read('cards-111.csv')]==['535','583','611','633'],'111试校位置')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
