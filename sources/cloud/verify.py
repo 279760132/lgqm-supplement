@@ -6433,6 +6433,15 @@ def main():
     for name,n in [('edits',85),('annex',2),('chapters',43),('ranges',31),('nodes',1544),('origins',4),('figures',25)]:
         require(len(read(name+'-175.csv'))==n,'175'+name)
     require(sum(int(r['非空白字符']) for r in read('chapters-175.csv'))==110444 and checks['2104']['正篇覆盖']=='934','175正文与同文')
+    e176,=read('editions-176.csv')
+    require(e176['编号']=='2178-10' and e176['整理字符']=='305' and e176['整理SHA256']==checks['2178-10']['原存本SHA256'],'176选本')
+    q176=by_id(read('queue-176.csv'))
+    require(set(q176)==set(q174) and {k for k in q176 if q176[k]['底稿依据']!=q174[k]['底稿依据']}=={'2178','S0644'},'176母集及合集')
+    require(set(by_id(read('scope-176.csv')))==set(by_id(read('scope-172.csv')))|{'2178-10'},'176转载范围')
+    fol176=read('trade-coverage-176.csv')
+    require(len(fol176)==95 and sum(bool(r['选本'])for r in fol176)==43 and {int(r['原序位'])for r in fol176 if r['选本']=='2178-10'}=={10,58},'176题序')
+    require(len(read('chapters-176.csv'))==2 and not read('annex-176.csv') and len(read('trade-overlap-176.csv'))==30,'176分件')
+    require(len(read('mastheads-176.csv'))==69 and len({r['编号'] for r in read('mastheads-176.csv')})==68,'176署名')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))

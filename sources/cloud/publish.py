@@ -35,6 +35,7 @@ links_by_id165 = group('byline-165.csv')
 history168 = group('counterpart-168.csv')
 postmarks170 = group('postmarks-170.csv')
 postranges174 = group('postranges-174.csv')
+mastheads176 = group('mastheads-176.csv')
 
 
 def previous_links(by_batch, records, chapters):
@@ -118,6 +119,15 @@ def section(k, entry, book, tag, parts, extras):
         for ord174, pointers174 in chapters174.items():
             lines.append(f"- 第{ord174}件 · " + ' · '.join(pointers174))
         lines.append('')
+    heads176 = [r for r in mastheads176.get(k, ()) if r['选本SHA256'] == digest]
+    if heads176:
+        lines.extend(['**署名与旧页刊期**　[范围和权属](../mastheads-176.md)', ''])
+        for r in heads176:
+            loc176 = r['页址'] + ('#L' + r['署名行'].split('/')[0] if r['证据页']=='旧页' else '')
+            date176 = r['记载起日'] + ' 至 ' + r['记载更新'] if r['记载起日'] else '日期空缺'
+            ref176 = f" · [贴吧母帖](<{r['补录母帖']}>)" if r['补录母帖'] else ''
+            lines.append(f"- [{r['证据页']} 第{r['署名行']}行](<{loc176}>) · {clean(r['署名依据'])} · {date176}（{r['适用范围']}）{ref176}")
+        lines.append('')
     if k in ('S0786','S0787','S0788','S0789'):
         lines.extend(['[日报汇编页署名与逐段对照](../release-042.md) · [补署记录](../release-042.csv)', ''])
     if k in group('anchors-042.csv'):
@@ -188,6 +198,8 @@ def section(k, entry, book, tag, parts, extras):
         lines.extend(['[核稿依据](../review-164.md) · [转载范围](../release-additions-164.csv)', ''])
     if tag == '172':
         lines.extend(['[核稿依据](../review-172.md) · [转载范围](../release-additions-172.csv)', ''])
+    if tag == '176':
+        lines.extend(['[核稿依据](../review-176.md) · [转载范围](../release-additions-176.csv)', ''])
     if tag == '125':
         lines.extend(['[原帖与异文](../replies-125.md) · [转载范围](../release-additions-125.csv)', ''])
     if tag == '120':
