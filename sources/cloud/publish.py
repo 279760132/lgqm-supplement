@@ -1,5 +1,6 @@
 """从公开校核记录生成达标书目。只读取公开字段，默认检查，--write 更新。"""
 import argparse
+from functools import lru_cache
 import csv
 import re
 from collections import defaultdict
@@ -24,6 +25,7 @@ def check(ok, message):
         raise ValueError(message)
 
 
+@lru_cache(maxsize=None)
 def group(name):
     groups = defaultdict(list)
     for row in load(name):
@@ -82,7 +84,7 @@ def section(k, entry, book, tag, parts, extras):
     suffix = book['底稿依据'].rstrip('。')
     if suffix and note.rstrip('。').endswith(suffix):
         note = re.sub(r'\s*\d{3}复核。$', '', note.rstrip('。')[:-len(suffix)]).strip()
-    if tag in ('035','036','037','038','039','040','041','042','043','044','045','046','047','048','049','050','051','052','053','054','055','056','057','058','059','060','061','062','063','064','065','066','067','068','069','070','071','072','073','074','075','076','077','078','079','080','081','082','083','085','086','087','089','090','091','092','093','094','095','096','097','098','099','100','101','102','103','104','105','106','109','110','111','112','114','115','117') and note:
+    if tag in ('035','036','037','038','039','040','041','042','043','044','045','046','047','048','049','050','051','052','053','054','055','056','057','058','059','060','061','062','063','064','065','066','067','068','069','070','071','072','073','074','075','076','077','078','079','080','081','082','083','085','086','087','089','090','091','092','093','094','095','096','097','098','099','100','101','102','103','104','105','106','109','110','111','112','114','115','117','222','223','224','225','226') and note:
         note = '历史记录，现行判定见核准依据。' + note
     lines = [f'## {k}', '', f"**{clean(entry['作品'])}**　{clean(entry['署名'])}", '',
              f"[作品来源]({entry['来源']}) · [第{tag}批](../review-{tag}.md) · [版本对照](../versions.csv) · [返回书目](README.md)", '',
@@ -242,6 +244,8 @@ def section(k, entry, book, tag, parts, extras):
         lines.extend(['[核稿依据](../review-218.md) · [转载范围](../release-additions-218.csv)', ''])
     if tag == '222':
         lines.extend(['[核稿依据](../review-222.md) · [转载范围](../release-additions-222.csv)', ''])
+    if tag == '223':
+        lines.extend(['[核稿依据](../review-223.md) · [转载范围](../release-additions-223.csv)', ''])
     if tag == '125':
         lines.extend(['[原帖与异文](../replies-125.md) · [转载范围](../release-additions-125.csv)', ''])
     if tag == '120':
@@ -585,6 +589,7 @@ def section(k, entry, book, tag, parts, extras):
 
 
 def render():
+    group.cache_clear()  # 同一轮生成中每张分组表只读一次
     records = load('ready.csv')
     production = {x['编号']: x for x in load('../../production/list.csv')}
     chapters = {}
