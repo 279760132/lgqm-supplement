@@ -6678,6 +6678,13 @@ def main():
     r212=read('receipts-212.csv')
     require(len(r212)==26 and len({x['编号']for x in r212})==24 and sum(x['结果']=='已取公开快照'for x in r212)==2,'212线索')
     require(set(by_id(read('queue-212.csv')))==set(by_id(read('queue-211.csv'))),'212待核')
+    e213=by_id(read('editions-213.csv'))
+    require({k:x['整理字符'] for k,x in e213.items()}=={'2234':'14471','2671':'6556','2909':'5599'} and all(r['整理SHA256']==checks[k]['原存本SHA256']for k,r in e213.items()),'213分订范围')
+    require(len(read('nodes-213.csv'))==391 and len(read('edits-213.csv'))==49 and len(read('song-nodes-213.csv'))==136,'213校记')
+    require(Counter(x['编号'] for x in read('chapters-213.csv'))=={'2234':9,'2671':3,'2909':4} and len(read('annex-213.csv'))==10,'213分件')
+    i213=by_id(read('inventory-213.csv'))
+    require(set(i213)=={'2533','2624'} and all(x['状态']=='未完结' and x['总集SHA256']==x['续校SHA256'] if k=='2624' else x['状态']=='未完结' and x['总集SHA256']!=x['续校SHA256'] for k,x in i213.items()),'213存本')
+    require(set(by_id(read('queue-213.csv')))==set(by_id(read('queue-212.csv'))),'213待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
