@@ -6795,6 +6795,9 @@ def main():
     require(len(r238)==len({x['原入口']for x in r238})==len({x['编号']for x in r238})==26 and all(x['结果']=='未返回快照'for x in r238),'238回执')
     require([(x['原号'],int(x['正文分件']))for x in read('series-238.csv')]==[('S0407',14),('S0437',9),('S0563',10),('S0468',7)],'238系列')
     require(set(by_id(read('queue-238.csv')))==set(by_id(read('queue-237.csv'))),'238待核')
+    q239=by_id(read('queue-239.csv'))
+    require(set(q239)==set(by_id(read('queue-238.csv'))),'239待核')
+    require(q239['2640']['版本指纹']=='4e7b61800858' and len(read('lab-positions-239.csv'))==68 and len(read('lab-parts-239.csv'))==11,'239白大褂核查')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
