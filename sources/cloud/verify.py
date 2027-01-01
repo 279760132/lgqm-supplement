@@ -560,6 +560,12 @@ def main():
         require(k not in editions and r['基线SHA256']==checks[k]['原存本SHA256'] and r['归一SHA256']==checks[k]['归一SHA256'],k)
         require(r['整理SHA256']==catalog[k]['存本SHA256'],k)
         editions[k]=r
+    e105=by_id(read('editions-105.csv'))
+    require(set(e105)==set('2106 2089 2480 S0879 S0880'.split()),'105存稿')
+    for k,r in e105.items():
+        require(k not in editions and r['基线SHA256']==checks[k]['原存本SHA256'] and r['归一SHA256']==checks[k]['归一SHA256'],k)
+        require(r['整理SHA256']==catalog[k]['存本SHA256'],k)
+        editions[k]=r
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -5658,6 +5664,60 @@ def main():
     count104=sum(int(x['正文分件'])for x in earlier104.values())+sum(int(x['分章复验数'])for x in released.values())
     chars104=sum(int(x['非空白字符'])for x in earlier104.values())+sum(int(catalog[k]['非空白字符'])for k in released)
     require((count104,chars104)==(216,273649),'104书目分件与字符')
+    batch=by_id(read('review-105.csv'))
+    parts105=read('chapters-105.csv')
+    aux105=read('annex-105.csv')
+    require((len(batch),len(parts105),len(aux105))==(5,13,3),'105篇目')
+    require(sum(r['分类']=='A' for r in batch.values())==1,'105开工')
+    for k,x in batch.items():
+        sub=[q for q in parts105 if q['编号']==k]
+        more=[q for q in aux105 if q['编号']==k]
+        require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
+        require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
+        require(x['存本SHA256']==catalog[k]['存本SHA256'] and x['署名']==catalog[k]['署名'],k)
+        start=1
+        for group in (sub,more):
+            for i,q in enumerate(group,1):
+                require(int(q['顺序'])==i and re.fullmatch('[a-f0-9]{64}',q['SHA256']) and q['来源'].startswith('https://'),k)
+                if group is sub:
+                    require(int(q['起行'])==start<=int(q['止行']),k)
+                    start=int(q['止行'])+1
+    e105=by_id(read('editions-105.csv'))
+    require(len(e105)==5 and len(read('edits-105.csv'))==1,'105校记')
+    for k,x in e105.items():
+        require(x['整理字符']==batch[k]['非空白字符'],k)
+        require(x['整理SHA256']==batch[k]['存本SHA256'],k)
+    require(set(by_id(read('project-105.csv')))==set(batch),'105制作核查')
+    require(len(read('witnesses-105.csv'))==14,'105来源')
+    require(sum(int(x['非空白字符'])for x in batch.values()if x['分类']=='A')==86,'105开工字数')
+
+
+    queue=by_id(read('queue-105.csv'))
+    require(set(queue)=={x['编号']for x in read('queue-104.csv')if x['104批末']=='待核'}|{'S0880'},'105承接')
+    require(len(queue)==55 and all(r['105批末']=='待核' for r in queue.values()),'105待核')
+    require(sum(x['指定快照待核']=='是'for x in queue.values())==48,'105快照')
+    positions=read('crossfiles-105.csv')
+    affected=Counter(x['编号'] for x in positions)
+    require(len(positions)==241 and len(affected)==50 and sum(int(x['间隔归一不同次数']) for x in positions)==1,'105跨编号查异')
+    require({k for k,x in queue.items() if x['本批处理']!='沿用旧记录'}==set(affected)|{'S0880'},'105逐号')
+    require(all('105跨编号对照'+str(n)+'处' in queue[k]['底稿依据'] for k,n in affected.items()),'105逐号说明')
+    require(Counter(x['编号']for x in read('names-105.csv'))=={k:11 for k in batch},'105项目核查')
+    require(set(batch)==set(e105) and Counter(x['分类']for x in batch.values())=={'A':1,'D':2,'C':1,'B':1},'105分级')
+    require([len(read(n+'-105.csv'))for n in ('ranges','search','mapping','history','rights','scope','spacing')]==[16,24,28,3,6,77,142],'105证据')
+    require(sum(int(x['非空白字符'])for x in batch.values())==11530,'105字数')
+    require(set(k for k,x in batch.items() if x['分类']=='A')=={'S0879'},'105选本')
+    for r in read('history-105.csv'):
+        require(r['续校SHA256']==e105[r['编号']]['基线SHA256'],r['编号'])
+    released=by_id(read('release-additions-105.csv'))
+    require(set(released)=={k for k,x in batch.items()if x['分类']=='A'},'105公开范围')
+    for k,x in released.items():
+        require(x['选本SHA256']==catalog[k]['存本SHA256'] and x['公开范围']=='仅公开书目',k)
+        require(x['分章复验数']==batch[k]['分件数'] and x['附录复验数']==batch[k]['附录数'],k)
+    earlier105=by_id(read('scope-105.csv'))
+    require(len(set(earlier105)|set(released))==78,'105仅公开书目')
+    count105=sum(int(x['正文分件'])for x in earlier105.values())+sum(int(x['分章复验数'])for x in released.values())
+    chars105=sum(int(x['非空白字符'])for x in earlier105.values())+sum(int(catalog[k]['非空白字符'])for k in released)
+    require((count105,chars105)==(217,273735),'105书目分件与字符')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
