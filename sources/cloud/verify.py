@@ -6374,6 +6374,10 @@ def main():
     l165=read('byline-165.csv')
     require(len(l165)==93 and len({x['编号']for x in l165})==79 and len({x['原发或转载回链']for x in l165})==81,'165旧页回链')
     require(all(by_id(read('scope-163.csv'))[x['编号']]['选本SHA256']==x['选本SHA256']for x in l165),'165回链版本')
+    q166=by_id(read('queue-166.csv'))
+    require(set(q166)==set(q165) and {k for k in q166 if q166[k]['底稿依据']!=q165[k]['底稿依据']}=={'S0443'},'166待核')
+    require(len(read('wharf-166.csv'))==10 and sum(int(x['归一字数'])for x in read('wharf-166.csv'))==39127,'166旱码头')
+    require(len(read('receipts-166.csv'))==12 and set(by_id(read('leads-166.csv')))==set('S0913 S0914 S0915 S0916 S0917'.split()),'166题录及回执')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
