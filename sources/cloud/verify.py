@@ -6274,6 +6274,9 @@ def main():
     require(sum(int(x['非空白字符'])for x in read('epilogues-139.csv'))==17977,'139尾声')
     pairs140=by_id(read('wiki-pairs-140.csv'))
     require(set(pairs140)=={'S0857','S0679','S0730'} and pairs140['S0857']['已有项目']=='S0856' and pairs140['S0679']['已有项目']=='2182第3件','140同题比对')
+    q141=by_id(read('queue-141.csv'))
+    require(set(q141)==set(q139) and {k for k,x in q141.items() if x['底稿依据']!=q139[k]['底稿依据']}==set('S0638 S0183 S0635 S0585 S0633 S0358 S0738 S0601'.split()),'141八篇')
+    require(len(read('lamp-141.csv'))==len(read('recheck-141.csv'))==7 and [r['校字']for r in read('trials-141.csv')]==['除','应'],'141校证')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
