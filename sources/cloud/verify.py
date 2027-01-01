@@ -6261,6 +6261,10 @@ def main():
     require(set(by_id(read('scope-136.csv')))==set(by_id(read('scope-133.csv')))|{'S0877'},'136转载范围')
     require(read('chapters-136.csv')==[x for x in read('chapters-104.csv')if x['编号']=='S0877']and len(read('readings-136.csv'))==16,'136原件')
     require(read('editions-136.csv')==[e104['S0877']] and read('review-136.csv')[0]['分类']=='A','136原字')
+    e137,=read('editions-137.csv')
+    require(e137['编号']=='N0004-13' and e137['基线字符']=='12995' and e137['整理字符']=='12998' and e137['整理SHA256']==checks['N0004-13']['原存本SHA256'],'137选本')
+    require(set(by_id(read('scope-137.csv')))==set(by_id(read('scope-136.csv')))|{'N0004-13'},'137范围')
+    require(len(read('chapters-137.csv'))==6 and sum(int(x['非空白字符'])for x in read('annex-137.csv'))==170,'137分件')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
