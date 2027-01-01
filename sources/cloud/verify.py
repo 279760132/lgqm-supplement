@@ -6247,6 +6247,10 @@ def main():
     q132=by_id(read('queue-132.csv'))
     require(set(q132)==set(q127) and {k for k,r in q132.items() if r['本批处理']!='沿用旧记录'}=={'S0378','2575'},'132待核')
     require([r['110行'] for r in read('coffee-132.csv') if r['原字']]==['3','37'] and sum(int(r['非空白字符'])for r in read('annex-132.csv'))==189,'132校记')
+    e133=by_id(read('editions-133.csv'))
+    require(set(e133)=={'S0894','S0895'} and all(x['整理SHA256']==checks[k]['原存本SHA256']for k,x in e133.items()),'133选本')
+    require(set(by_id(read('scope-133.csv')))==set(by_id(read('scope-132.csv')))|set(e133),'133范围')
+    require([int(x['非空白字符'])for x in read('chapters-133.csv')]==[50,69,81,74,246] and sum(int(x['非空白字符'])for x in read('annex-133.csv'))==299,'133分件')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
