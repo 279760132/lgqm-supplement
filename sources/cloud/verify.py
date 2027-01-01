@@ -694,6 +694,9 @@ def main():
     e130,=read('editions-130.csv')
     require(e130['编号']=='2278-04' and e130['整理SHA256']==catalog['2278-04']['存本SHA256']==checks['2278-04']['原存本SHA256'],'130选本')
     editions['2278-04']=e130
+    for k276,r276 in by_id(read('editions-276.csv')).items():
+        require(k276 not in editions and r276['基线SHA256']==checks[k276]['原存本SHA256'] and r276['基线字符']==checks[k276]['非空白字符'],'276基线')
+        editions[k276]=r276
     for k273,r273 in by_id(read('editions-273.csv')).items():
         require(k273 not in editions and r273['基线SHA256']==checks[k273]['原存本SHA256'] and r273['基线字符']==checks[k273]['非空白字符'],'273基线')
         editions[k273]=r273
@@ -6939,6 +6942,9 @@ def main():
     require(e275['编号']=='2342-10' and e275['整理SHA256']==catalog['2342-10']['存本SHA256'],'275乡客')
     require(len(read('chapters-275.csv'))==1 and len(read('guests-lines-275.csv'))==22 and len(read('guests-project-275.csv'))==40,'275乡客分件')
     require(set(by_id(read('queue-275.csv')))==set(by_id(read('queue-274.csv'))),'275待核')
+    require(catalog['2388']['分类']=='D' and catalog['2388']['存本SHA256']==editions['2388']['整理SHA256'],'276连载')
+    require(len(read('chapters-276.csv'))==15 and len(read('taiwan-edits-276.csv'))==26 and sum(int(x['段数'])for x in read('taiwan-duplicates-276.csv'))==19,'276分段')
+    require(set(by_id(read('queue-276.csv')))==set(by_id(read('queue-275.csv'))),'276待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
