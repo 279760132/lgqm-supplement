@@ -6702,6 +6702,12 @@ def main():
     r216=read('receipts-216.csv')
     require(len(r216)==32 and len({x['编号']for x in r216})==24 and sum(x['结果']=='已取公开快照'for x in r216)==1,'216线索')
     require(set(by_id(read('queue-216.csv')))==set(by_id(read('queue-215.csv'))),'216待核')
+    e217,=read('editions-217.csv')
+    require(e217['编号']=='S0114-10' and e217['整理字符']=='648' and e217['整理SHA256']==checks['S0114-10']['原存本SHA256'],'217分支')
+    p217=read('port-217.csv')
+    require(len(p217)==13 and [x['件次']for x in p217 if x['异文处数']!='0']==['16','19'],'217对照')
+    require(len(read('fork-217.csv'))==5 and len(read('search-217.csv'))==10,'217出处')
+    require(set(by_id(read('queue-217.csv')))==set(by_id(read('queue-216.csv'))),'217待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
