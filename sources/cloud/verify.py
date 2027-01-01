@@ -6883,6 +6883,8 @@ def main():
     require(catalog['2494']['分类']=='D' and editions['2494']['整理SHA256']==catalog['2494']['存本SHA256'],'260连载')
     require(len(read('chapters-260.csv'))==17 and len(read('waves-quotes-260.csv'))==5 and len(read('annex-260.csv'))==10,'260目录')
     require(set(by_id(read('queue-260.csv')))==set(by_id(read('queue-259.csv'))),'260待核')
+    require(set(by_id(read('queue-261.csv')))==set(by_id(read('queue-260.csv'))),'261待核')
+    require(len(read('alias-edits-261.csv'))==5 and len(read('alias-map-261.csv'))==13,'261试校')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
