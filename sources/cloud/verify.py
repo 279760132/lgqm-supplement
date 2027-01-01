@@ -678,6 +678,10 @@ def main():
     for k,x in e125.items():
         require(k not in editions and x['整理SHA256']==checks[k]['原存本SHA256']==catalog[k]['存本SHA256'] and x['归一SHA256']==checks[k]['归一SHA256'],k)
         editions[k]=x
+    e126,=read('editions-126.csv')
+    require(e126['编号']=='S0726' and e126['基线SHA256']==editions['S0726']['整理SHA256'] and e126['基线字符']=='123075','126基线')
+    require(e126['整理SHA256']=='7e3a1fe801b9701c8adcce3dafc62b5637bbb8e0f696ca289b977350f57cc308' and e126['整理字符']=='256542','126选本')
+    editions['S0726']=e126
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -827,7 +831,7 @@ def main():
         ed = current[k]
         group = [x for x in parts if x['编号']==k]
         require(ed['基线SHA256']==checks[k]['原存本SHA256'] and ed['基线字符']==checks[k]['非空白字符'],k)
-        require(ed['整理SHA256']==catalog[k]['存本SHA256'] and int(ed['分件数'])==len(group),k)
+        require(ed['整理SHA256']==(e126['基线SHA256'] if k=='S0726' else catalog[k]['存本SHA256']) and int(ed['分件数'])==len(group),k)
         require([int(x['章序']) for x in group]==list(range(first,last+1)),k)
         require(sum(int(x['非空白字符']) for x in group)==int(ed['整理字符'])==total,k)
         require(len(set(x['SHA256'] for x in group))==len(group),k)
@@ -6190,6 +6194,15 @@ def main():
         parts=[z for z in read('chapters-125.csv')if z['编号']==k]
         require(len(parts)==len([z for z in read('annex-125.csv')if z['编号']==k])==int(x['分件数'])==(3 if k=='S0890' else 1),k)
         require(x['分类']=='A' and sum(int(z['非空白字符'])for z in parts)==int(e125[k]['整理字符'])=={'S0889':136,'S0890':115,'S0891':220}[k],k)
+    q126=by_id(read('queue-126.csv'))
+    require(set(q126)==set(q124) and {k for k,x in q126.items() if x['底稿依据']!=q124[k]['底稿依据']}=={'2916','S0883','S0724'},'126待核')
+    ch126=read('chapters-126.csv')
+    require([int(x['顺序'])for x in ch126]==list(range(1,51)) and len({x['SHA256']for x in ch126})==50,'126章序')
+    require([x['分件名']for x in ch126[22:]]==[x['题名']for x in read('gaps-007.csv')],'126题录')
+    require(sum(int(x['非空白字符'])for x in ch126[22:])==133476 and sum(int(x['非空白字符'])for x in ch126)==256542,'126补档')
+    require(len(read('annex-126.csv'))==5 and len(read('reserved-126.csv'))==8 and len(read('collation-126.csv'))==22,'126对读')
+    require(len(read('lookup-126.csv'))==20 and sum(bool(x['快照'])for x in read('lookup-126.csv'))==9,'126旧页')
+    require(by_id(read('review-126.csv'))['S0726']['分类']=='D','126连载')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
