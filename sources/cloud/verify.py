@@ -6899,6 +6899,10 @@ def main():
     require(set(by_id(read('queue-264.csv')))==set(by_id(read('queue-263.csv'))),'264待核')
     require(set(by_id(read('queue-265.csv')))==set(by_id(read('queue-264.csv'))),'265待核')
     require(len(read('river-notes-265.csv'))==3 and len(read('floor-index-265.csv'))==42 and len(read('cavalry-ii-265.csv'))==22 and len(read('cavalry-ii-map-265.csv'))==13,'265续稿')
+    e266,=read('editions-266.csv')
+    require(e266['编号']=='2213-21'and e266['整理SHA256']==catalog['2213-21']['存本SHA256'],'266家书')
+    require(len(read('chapters-266.csv'))==2 and len(read('letters-dates-266.csv'))==4,'266两节四封')
+    require(set(by_id(read('queue-266.csv')))==set(by_id(read('queue-265.csv'))),'266待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
