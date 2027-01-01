@@ -694,6 +694,9 @@ def main():
     e130,=read('editions-130.csv')
     require(e130['编号']=='2278-04' and e130['整理SHA256']==catalog['2278-04']['存本SHA256']==checks['2278-04']['原存本SHA256'],'130选本')
     editions['2278-04']=e130
+    power258,=read('editions-258.csv')
+    require(power258['编号']=='2627' and '2627' not in editions and power258['基线SHA256']==checks['2627']['原存本SHA256'] and power258['基线字符']==checks['2627']['非空白字符'],'258基线')
+    editions['2627']=power258
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -6866,6 +6869,10 @@ def main():
     require(catalog['2739']['分类']=='D'and e257['整理SHA256']==catalog['2739']['存本SHA256'] and len(read('zhaoqing-257.csv'))==15,'257连载')
     require(len(read('chapters-257.csv'))==15 and sum(int(x['非空白字符'])for x in read('chapters-257.csv'))==18155 and len(read('annex-257.csv'))==3,'257目录')
     require(set(by_id(read('queue-257.csv')))==set(by_id(read('queue-256.csv'))),'257待核')
+    e258,=read('editions-258.csv')
+    require(catalog['2627']['分类']=='D' and e258['整理SHA256']==catalog['2627']['存本SHA256'] and len(read('power-map-258.csv'))==9,'258连载')
+    require(len(read('chapters-258.csv'))==6 and sum(int(x['非空白字符'])for x in read('chapters-258.csv'))==19197 and len(read('annex-258.csv'))==3,'258目录')
+    require(set(by_id(read('queue-258.csv')))==set(by_id(read('queue-257.csv'))),'258待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
