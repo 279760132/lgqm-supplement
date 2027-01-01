@@ -669,6 +669,10 @@ def main():
         require(k not in editions and r['基线SHA256']==checks[k]['原存本SHA256']==r['整理SHA256'],k)
         require(r['归一SHA256']==checks[k]['归一SHA256'] and r['整理字符']==checks[k]['非空白字符'],k)
         editions[k]=r
+    e123,=read('editions-123.csv')
+    require(e123['编号']=='2159' and e123['基线SHA256']==checks['2159']['原存本SHA256'] and e123['基线字符']=='38525','123基线')
+    require(e123['整理字符']=='38504' and e123['整理SHA256']=='9da8f3120faeae2922ad17ff4ea55954fb2ff1cc17d764cf457cbdf8d1286f22','123选本')
+    editions['2159']=e123
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -6164,6 +6168,13 @@ def main():
         pieces=[z for z in ch if z['编号']==k]
         require(sum(int(z['非空白字符']) for z in pieces)==int(x['非空白字符']) and x['存本SHA256']==e122[k]['整理SHA256'],k)
         require([int(z['顺序']) for z in pieces]==list(range(1,len(pieces)+1)),k)
+    q123=by_id(read('queue-123.csv'))
+    require(set(q123)==set(q121) and {k for k,x in q123.items()if x['版本指纹']!=q121[k]['版本指纹']}=={'2159'},'123待核')
+    require(q123['2159']['版本指纹']==e123['整理SHA256'][:12] and q123['2159']['123批末']=='待核','123校后')
+    ch=read('chapters-123.csv')
+    require([int(x['顺序'])for x in ch]==list(range(1,24)) and sum(int(x['非空白字符'])for x in ch)==38504,'123分章')
+    require(len(read('annex-123.csv'))==7 and sum(int(x['非空白字符'])for x in read('annex-123.csv'))==2157,'123附录')
+    require([len(read(z+'-123.csv')) for z in ('petn','petn22','petnimg')]==[23,20,7],'123定位')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
