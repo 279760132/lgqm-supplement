@@ -6945,6 +6945,8 @@ def main():
     require(catalog['2388']['分类']=='D' and catalog['2388']['存本SHA256']==editions['2388']['整理SHA256'],'276连载')
     require(len(read('chapters-276.csv'))==15 and len(read('taiwan-edits-276.csv'))==26 and sum(int(x['段数'])for x in read('taiwan-duplicates-276.csv'))==19,'276分段')
     require(set(by_id(read('queue-276.csv')))==set(by_id(read('queue-275.csv'))),'276待核')
+    require(set(by_id(read('queue-277.csv')))==set(by_id(read('queue-276.csv'))),'277待核')
+    require(len(read('agui-277.csv'))==32 and [int(x['归一字数']) for x in read('agui-matches-277.csv')]==[18,74,26,38],'277对文')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
