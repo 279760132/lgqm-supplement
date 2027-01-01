@@ -6378,6 +6378,12 @@ def main():
     require(set(q166)==set(q165) and {k for k in q166 if q166[k]['底稿依据']!=q165[k]['底稿依据']}=={'S0443'},'166待核')
     require(len(read('wharf-166.csv'))==10 and sum(int(x['归一字数'])for x in read('wharf-166.csv'))==39127,'166旱码头')
     require(len(read('receipts-166.csv'))==12 and set(by_id(read('leads-166.csv')))==set('S0913 S0914 S0915 S0916 S0917'.split()),'166题录及回执')
+    q167=by_id(read('queue-167.csv'))
+    require(set(q167)==set(q166)and {k for k in q167 if q167[k]['底稿依据']!=q166[k]['底稿依据']}=={'2460-25','2599'},'167原帖依据')
+    e167=by_id(read('editions-167.csv'))
+    require(set(e167)=={'2772','2508'} and all(r['整理SHA256']==checks[k]['原存本SHA256'] for k,r in e167.items()),'167选本')
+    require(len(read('edits-167.csv'))==14 and len(read('annex-167.csv'))==6 and len(read('chapters-167.csv'))==38,'167分件')
+    require(sum(int(r['非空白字符'])for r in read('chapters-167.csv') if r['编号']=='2772'and int(r['顺序'])>=10)==20698,'167新增五节')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
