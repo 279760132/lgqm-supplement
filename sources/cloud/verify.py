@@ -6459,6 +6459,14 @@ def main():
     require([x['发文号']for x in read('guangzhou-179.csv')]==['10808163','10808169','10808179','10808194','10808196'],'179发文顺序')
     require([x['最长同文'] for x in read('paired-179.csv')]==['8','7','560','1792','7'],'179异版')
     require(len(read('edits-179.csv'))==3 and len(read('chapters-179.csv'))==len(read('annex-179.csv'))==2,'179分件')
+    e180=by_id(read('editions-180.csv'))
+    require(set(e180)=={'2147','2202'} and all(r['整理SHA256']==checks[k]['原存本SHA256'] for k,r in e180.items()),'180选本')
+    for name,n in [('edits',48),('annex',4),('chapters',7),('ranges',8),('nodes',535),('origins',2),('calls',8),('serial',21),('versions5',37),('annexlinks',170)]:
+        require(len(read(name+'-180.csv'))==n,'180'+name)
+    require(sum(int(r['非空白字符'])for r in read('chapters-180.csv'))==36171 and sum(r['对比']=='逐字同' for r in read('versions5-180.csv'))==29,'180正文及短版')
+    q180=by_id(read('queue-180.csv'))
+    require(set(q180)==set(q178) and {k for k in q180 if q180[k]['底稿依据']!=q178[k]['底稿依据']}=={'2159'},'180复核')
+    require(len({(r['编号'],r['附录序号'])for r in read('annexlinks-180.csv')})==168,'180附录补链')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))

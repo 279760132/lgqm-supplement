@@ -35,6 +35,7 @@ links_by_id165 = group('byline-165.csv')
 history168 = group('counterpart-168.csv')
 postmarks170 = group('postmarks-170.csv')
 postranges174 = group('postranges-174.csv')
+annexlinks180 = group('annexlinks-180.csv')
 mastheads176 = group('mastheads-176.csv')
 
 
@@ -410,6 +411,18 @@ def section(k, entry, book, tag, parts, extras):
     if fixes:
         lines.extend(['[目录页码复核](../release-056.md) · [原辑及分件证据](../release-056.csv)', ''])
     previous = {}
+    refs180 = [r for r in annexlinks180.get(k, ()) if r['选本SHA256'] == digest and r['核稿批次'] == tag]
+    if refs180:
+        lines.extend(['**附录出处补录**　[发文及行段对照](../annexlinks-180.md)', ''])
+        for r in refs180:
+            seq180 = int(r['附录序号'])
+            check(extras[seq180 - 1]['SHA256'] == r['附录SHA256'], k)
+            spans180 = r['复核行段']
+            label180 = r['标签']
+            if r['署名行及发文号']:
+                label180 = 'PID ' + '、'.join(x.split('/')[1] for x in r['署名行及发文号'].split('|'))
+            lines.append(f"- 附录{seq180} · [{label180}，第{spans180}行](<{r['复核出处']}>)")
+        lines.append('')
     for label, seq in [('正文分件', parts), ('附录', extras)]:
         if not seq:
             continue
