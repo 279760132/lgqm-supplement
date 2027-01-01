@@ -36,9 +36,9 @@ def check(book,north,mirror,story,pub,private=None):
  @lru_cache(None)
  def m(i):return read(mirror,sr,f'content/9025/{i:06}.md').splitlines()
  def select(t,seq):return [t[int(i)-1]for i in seq.split(',')]
- add=idx(local('rights-104.csv','733ef5f090cd6ae5fd251e7f8e5c51371b74702caa06521eaabb719296892188'))
- names=local('rights-names-104.csv','f5373e9d1e670fed5c5204e2bdfe0aa0a9899c9ee62157cf57c286611ba8b9ee')
- cases=local('replies-104.csv','779924dfa76a9bf46127e9457723a5f6b10c17676a2b2da65d0b087cad917883')
+ add=idx(local('rights-104.csv','803cf7ebca4dc4d2db52eaba7edceec6326fa465e91d0cdafa9d2cd4cc4eb29e'))
+ names=local('rights-names-104.csv','b6c07fb53a2331fd3b9876969daa778812490dfb54a694d463683440739cbfc6')
+ cases=local('replies-104.csv','e436b132c9aaccdc55ff3ddd6cc17f50a0c4b0601e0a3fffaf4e8864e4174daf')
  ready=idx(records('ready'));full=idx(records('text/index'));scope=idx(records('scope-103'))
  prod=idx(table(read(pub,pr,'production/list.csv')))
  assert set(ready)=={k for k,x in prod.items()if x['可开始制作']=='是'}=={x['编号']for x in records('catalog')if x['分类']=='A'}
