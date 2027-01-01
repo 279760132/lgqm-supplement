@@ -6959,6 +6959,8 @@ def main():
     require(len(r281)==len({x['编号']for x in r281})==14 and sum(x['结果']=='未返回快照'for x in r281)==13,'281查档')
     require(len(read('authors-281.csv'))==20 and len(read('search-281.csv'))==10,'281对照')
     require(set(by_id(read('queue-281.csv')))==set(by_id(read('queue-280.csv'))),'281待核')
+    require(set(by_id(read('queue-282.csv')))==set(by_id(read('queue-281.csv'))),'282待核')
+    require(len(read('kinship-282.csv'))==4 and len(read('access-282.csv'))==8 and len(read('illustration-282.csv'))==1,'282查档与图位')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
