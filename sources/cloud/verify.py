@@ -6453,6 +6453,12 @@ def main():
     require(len(read('receipts-178.csv'))==17 and len(read('branch-178.csv'))==3,'178存页')
     toc178=read('toc-178.csv')
     require(len(toc178)==186 and len({r['编号'] for r in toc178})==70,'178分件出处')
+    e179,=read('editions-179.csv')
+    require(e179['编号']=='N0004-24' and e179['整理字符']=='2978' and e179['基线字符']=='2977' and e179['整理SHA256']==checks['N0004-24']['原存本SHA256'],'179选本')
+    require(set(by_id(read('scope-179.csv')))==set(by_id(read('scope-176.csv')))|{'N0004-24'},'179转载范围')
+    require([x['发文号']for x in read('guangzhou-179.csv')]==['10808163','10808169','10808179','10808194','10808196'],'179发文顺序')
+    require([x['最长同文'] for x in read('paired-179.csv')]==['8','7','560','1792','7'],'179异版')
+    require(len(read('edits-179.csv'))==3 and len(read('chapters-179.csv'))==len(read('annex-179.csv'))==2,'179分件')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
