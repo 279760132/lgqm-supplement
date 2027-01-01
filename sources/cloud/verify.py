@@ -6616,6 +6616,14 @@ def main():
     x202,=read('release-additions-202.csv')
     require(x202['编号']=='2514-02' and x202['选本SHA256']==catalog['2514-02']['存本SHA256'] and x202['依据分类']=='项目负责人确认作者已授权转载','202转载')
     require(len(read('cigar-reply-202.csv'))==5 and len(read('flight-202.csv'))==20,'202定位')
+    e203=by_id(read('editions-203.csv'))
+    require(set(e203)==set('2338 2427 2673'.split()) and all(r['整理SHA256']==checks[k]['原存本SHA256']for k,r in e203.items()),'203恢复')
+    for name,n in [('chapters',9),('annex',2),('links',3),('edits',42),('ranges',8),('nodes',849)]:
+        require(len(read(name+'-203.csv'))==n,'203'+name)
+    require(sum(int(r['非空白字符']) for r in read('chapters-203.csv'))==44152 and [r['页行'] for r in read('nodes-203.csv')if r['节点']=='pre']==['740'],'203正文')
+    require(Counter(r['编号']for r in read('chapters-203.csv'))=={'2338':1,'2427':1,'2673':7},'203分件')
+    q203=by_id(read('queue-203.csv'))
+    require(set(q203)==set(q202) and {k for k in q203 if q203[k]['底稿依据']!=q202[k]['底稿依据']}=={'2294'},'203待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
