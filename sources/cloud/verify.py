@@ -39,6 +39,14 @@ def main():
     pending = re.findall(r'^\| (S\d{4}(?:-\d+)?|N\d{4}-\d{2}) \|', (base/'leads.md').read_text(), re.M)
     require(len(original)==506 and original=={k for k,x in catalog.items() if x['基线']=='十四辑线索'}, '原线索')
     require(len(pending)==len(set(pending)) and set(pending)=={k for k,x in catalog.items() if x['云端存档']=='仅线索'}, '待取表')
+    original_pending = len(original.intersection(pending))
+    for directory in (base.parent, base.parent.parent):
+        overview = (directory/'README.md').read_text()
+        require(f'[{len(pending)} 条未取稿]' in overview, '首页未取数与线索表不符')
+    require(f'{original_pending} 条未归档对应正文' in (base/'leads.md').read_text(), '原506条未取数')
+    next_steps = (base/'next.md').read_text()
+    require(f'尚有{original_pending}条未取得对应正文' in next_steps and
+            f'[未取稿](leads.md)共{len(pending)}条' in next_steps, '下一批未取数')
     require(sum(x['基线']=='十四辑待核' for x in catalog.values())==89, '待核组')
     editions=by_id(read('editions-003.csv')+read('editions-005.csv')+read('editions-006.csv')+read('editions-007.csv')+read('editions-008.csv')+read('editions-009.csv')+read('editions-010.csv')+read('editions-011.csv')+read('editions-012.csv')+read('editions-013.csv')+read('quotes-013.csv')+read('editions-014.csv')+read('editions-015.csv')+read('editions-016.csv')+read('editions-017.csv')+read('editions-018.csv')+read('editions-019.csv')+read('editions-020.csv')+read('editions-021.csv'))
     for k,r in by_id(read('editions-022.csv')).items():
@@ -6096,6 +6104,13 @@ def main():
     para=read('fenghuang-paragraphs-117.csv')
     require([int(r['原帖段序']) for r in para]==[i for i in range(1,49)if i not in (8,46)] and [int(r['整理行']) for r in para]==list(range(3,94,2)),'117段序')
     require([r['原帖段序']for r in para if r['原段SHA256']!=r['转存段SHA256']]==['48'],'117末署')
+    q118=by_id(read('queue-118.csv'))
+    gallery=read('gallery-118.csv')
+    require(set(q118)==set(q116) and all(r['118批末']=='待核' for r in q118.values()),'118待核')
+    require({k for k,x in q118.items() if x['本批处理']!='沿用旧记录'}=={r['编号'] for r in gallery}==
+            {'2159','2178','2218','2435','2625','2654','2804'},'118查图')
+    require(len(gallery)==61 and len({r['文件名SHA256'] for r in gallery})==55 and all(re.fullmatch('[a-f0-9]{64}',r['文件名SHA256']) for r in gallery),'118图位')
+    require(all(x['版本指纹']==q116[k]['版本指纹'] and x['底稿范围']==q116[k]['底稿范围'] for k,x in q118.items()),'118保留选本')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
