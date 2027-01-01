@@ -6351,6 +6351,8 @@ def main():
     require(set(w159)==set('S0073 S0465 S0556 S0571 S0587 S0203'.split()) and set(a159)==set(w159)|{'S0581','S0633'},'159异题')
     require(all(a159[k]['灰机序']==x['灰机序'] and a159[k]['官坛入口']==catalog[k]['来源']for k,x in w159.items()),'159入口')
     require(len(read('post-audit-159.csv'))==6 and all(x['492条同平台原发号命中数']=='0' for x in read('post-audit-159.csv')),'159原发号')
+    require(len(read('page-pairs-160.csv'))==41 and len(read('page-files-160.csv'))==4,'160配画及附记')
+    require(set(by_id(read('page-rights-160.csv')))=={'2701','2372','S0905','S0906','S0908'},'160转载范围')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
