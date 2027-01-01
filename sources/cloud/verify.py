@@ -6332,6 +6332,11 @@ def main():
     q154=by_id(read('queue-154.csv'))
     require(set(q154)==set(q153) and {k for k,x in q154.items() if x['底稿依据']!=q153[k]['底稿依据']}=={'S0049','S0897','S0768','S0907-02'},'154待核依据')
     require(all(q154[k]['版本指纹']==q153[k]['版本指纹'] for k in q154) and len(read('orange-edits-154.csv'))==4 and len(read('crosspages-154.csv'))==112,'154指纹与对照')
+    e155,=read('editions-155.csv')
+    require(e155['编号']=='N0005-01' and e155['整理SHA256']==checks['N0005-01']['原存本SHA256'] and e155['整理字符']=='2436','155讲演')
+    require(len(read('dream-pairs-155.csv'))==42 and len(read('dream-reserved-155.csv'))==2,'155讲演和新闻位置')
+    q155=by_id(read('queue-155.csv'))
+    require(set(q155)==set(q154)|{'N0005-01'},'155新增待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
