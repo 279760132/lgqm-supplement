@@ -6467,6 +6467,12 @@ def main():
     q180=by_id(read('queue-180.csv'))
     require(set(q180)==set(q178) and {k for k in q180 if q180[k]['底稿依据']!=q178[k]['底稿依据']}=={'2159'},'180复核')
     require(len({(r['编号'],r['附录序号'])for r in read('annexlinks-180.csv')})==168,'180附录补链')
+    e181,=read('editions-181.csv')
+    require(e181['编号']=='S0918' and e181['整理字符']=='377' and e181['整理SHA256']==checks['S0918']['原存本SHA256'],'181选本')
+    require(set(by_id(read('scope-181.csv')))==set(by_id(read('scope-179.csv')))|{'S0918'},'181转载范围')
+    require([x['发文号']for x in read('posts-181.csv')]==['11142887','11143239','11143355'],'181发文')
+    require([x['归一最长同文']for x in read('comparisons-181.csv')]==['4','3','7','3'],'181同文')
+    require(len(read('chapters-181.csv'))==len(read('picture-181.csv'))==1 and len(read('annex-181.csv'))==2,'181分件')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
