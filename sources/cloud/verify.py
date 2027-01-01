@@ -6780,6 +6780,9 @@ def main():
     require(len(r234)==len({x['原入口']for x in r234})==len({x['编号']for x in r234})==24 and all(x['结果']=='未返回快照'for x in r234),'234回执')
     require([int(x['选本行'])for x in read('patrol-234.csv')]==list(range(285,298,2))and len(read('search-234.csv'))==11,'234巡逻段')
     require(set(by_id(read('queue-234.csv')))==set(by_id(read('queue-233.csv'))),'234待核')
+    q235=by_id(read('queue-235.csv'))
+    require(set(q235)==set(by_id(read('queue-234.csv'))),'235待核')
+    require(q235['2916']['版本指纹']=='9bccffe47746' and len(read('excerpt-compare-235.csv'))==16 and len(read('excerpt-lines-235.csv'))==13,'235同署核查')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
