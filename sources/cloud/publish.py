@@ -36,6 +36,7 @@ history168 = group('counterpart-168.csv')
 postmarks170 = group('postmarks-170.csv')
 postranges174 = group('postranges-174.csv')
 annexlinks180 = group('annexlinks-180.csv')
+figures182 = group('figures-182.csv')
 mastheads176 = group('mastheads-176.csv')
 
 
@@ -205,6 +206,8 @@ def section(k, entry, book, tag, parts, extras):
         lines.extend(['[核稿依据](../review-179.md) · [转载范围](../release-additions-179.csv)', ''])
     if tag == '181':
         lines.extend(['[核稿依据](../review-181.md) · [转载范围](../release-additions-181.csv)', ''])
+    if tag == '182':
+        lines.extend(['[核稿依据](../review-182.md) · [转载范围](../release-additions-182.csv)', ''])
     if tag == '125':
         lines.extend(['[原帖与异文](../replies-125.md) · [转载范围](../release-additions-125.csv)', ''])
     if tag == '120':
@@ -413,6 +416,17 @@ def section(k, entry, book, tag, parts, extras):
     if fixes:
         lines.extend(['[目录页码复核](../release-056.md) · [原辑及分件证据](../release-056.csv)', ''])
     previous = {}
+    refs182 = [r for r in figures182.get(k, ()) if r['选本SHA256'] == digest]
+    if refs182:
+        lines.extend([f"**原帖图位**　[图位与使用范围](../figures-182.md) · [图件指纹](../figures-182.csv) · 共{len(refs182)}处", ''])
+        if k == 'S0763':
+            lines.extend(['[两件正文与两件附录的16处段落定位](../meeting-182.csv) · 下列链接按发文号分组，指向每组首图所在行。', ''])
+            for pid182 in dict.fromkeys(r['发文号'] for r in refs182):
+                group182 = [r for r in refs182 if r['发文号'] == pid182]
+                lines.append(f"- [PID {pid182}](<{group182[0]['原帖行链']}>) · {len(group182)}处")
+        else:
+            lines.extend(f"- [第{r['图序']}图所在行](<{r['原帖行链']}>) · PID {r['发文号']} · {clean(r['选本位置'])}" for r in refs182)
+        lines.append('')
     refs180 = [r for r in annexlinks180.get(k, ()) if r['选本SHA256'] == digest and r['核稿批次'] == tag]
     if refs180:
         lines.extend(['**附录出处补录**　[发文及行段对照](../annexlinks-180.md)', ''])
