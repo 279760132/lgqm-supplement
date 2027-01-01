@@ -3138,7 +3138,7 @@ def main():
     require(Counter(x['分类']for x in batch.values())=={'A':19,'G':1},'052分类')
     require(Counter(x['编号']for x in read('names-052.csv'))=={k:11 for k in set(batch)|{'S0816'}},'052项目核查')
     require(all(x['项目号'] in production for x in read('related-052.csv')) and len(read('related-052.csv'))==14,'052关联')
-    require(catalog['S0816']['来源'] in (base/'leads.md').read_text() and 'S0816' in pending,'052前作')
+    require(catalog['S0816']['来源'] in (base/'leads.md').read_text() and read('review-144.csv')[1]['编号']=='S0816' and 'S0816' not in pending,'052前作已取')
     loc={(x['编号'],x['起行']):x for x in parts52}
     for x in read('pending-scope-052.csv'):
         require(x['选本指纹']==batch[x['编号']]['存本SHA256'],'052正文')
@@ -6283,6 +6283,11 @@ def main():
     q143=by_id(read('queue-143.csv'))
     require(set(q143)==set(q141)|{'S0739'} and q143['S0739']['分类']=='B' and q143['S0739']['版本指纹']=='e072a512edcc','143待核')
     require(len(read('lamp-143.csv'))==12 and len(read('volumes-143.csv'))==8,'143分卷')
+    e144=by_id(read('editions-144.csv'))
+    require(set(e144)=={'S0555','S0816','S0858'} and all(x['整理SHA256']==checks[k]['原存本SHA256']for k,x in e144.items()),'144指纹')
+    require(Counter(x['编号']for x in read('chapters-144.csv'))=={'S0555':2,'S0816':1,'S0858':3} and len(read('annex-144.csv'))==5 and sum(int(z['非空白字符'])for z in read('chapters-144.csv'))==11805,'144分件')
+    require(set(by_id(read('scope-144.csv')))==set(by_id(read('scope-137.csv')))|{'S0816'},'144转载核查')
+    require(len(read('queries-144.csv'))==36 and sum(bool(x['快照UTC'])for x in read('queries-144.csv'))==10,'144回执')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
@@ -6302,10 +6307,11 @@ def main():
     for k in original.intersection(d135):refs[k].append('directory-135.csv')
     for k in e138:refs[k].append('review-138.csv')
     for k in e142:refs[k].append('review-142.csv')
+    refs['S0555'].append('review-144.csv')
     for k,x in progress.items():
         require(x['类别']==catalog[k]['分类'] and x['作品']==catalog[k]['作品'],k)
         require(x['证据表']==('、'.join(refs[k]) or 'leads.md'),k)
-        state='已取旧页连载' if k in e122 or k in e138 or k in e142 else '已取完篇待校' if k=='S0724' else '已取完篇并核准' if k=='S0722' else '已取连载两版' if k=='S0033' else '仅取得已制旧版' if k=='S0631' else '有专项核查记录' if refs[k] else '题录初筛'
+        state='已取旧页连载' if k in e122 or k in e138 or k in e142 or k=='S0555' else '已取完篇待校' if k=='S0724' else '已取完篇并核准' if k=='S0722' else '已取连载两版' if k=='S0033' else '仅取得已制旧版' if k=='S0631' else '有专项核查记录' if refs[k] else '题录初筛'
         require(x['进度']==state,k)
     print(len(catalog), Counter(x['分类'] for x in catalog.values()), '未取',len(pending))
 
