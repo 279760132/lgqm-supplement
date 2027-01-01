@@ -6991,6 +6991,8 @@ def main():
     require(set(by_id(read('queue-291.csv')))==set(by_id(read('queue-290.csv'))),'291待核')
     require(len(read('scenes-lines-292.csv'))==13 and len(read('scenes-project-292.csv'))==27,'292逐行及项目记录')
     require(set(by_id(read('queue-292.csv')))==set(by_id(read('queue-291.csv'))),'292待核')
+    require(set(by_id(read('queue-293.csv')))==set(by_id(read('queue-292.csv'))),'293待核')
+    require(len(read('nodes-293.csv'))==6 and len(read('node-places-293.csv'))==13,'293原文及校记')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
