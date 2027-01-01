@@ -6312,6 +6312,11 @@ def main():
     require(e150['编号']=='S0896' and e150['整理SHA256']==checks['S0896']['原存本SHA256'] and e150['整理字符']=='4228','150选本')
     require(len(read('chapters-150.csv'))==5 and len(read('annex-150.csv'))==1 and len(read('hailing-edits-150.csv'))==15,'150分件及订正')
     require(set(by_id(read('scope-150.csv')))==set(by_id(read('scope-149.csv')))|{'S0896'},'150转载范围')
+    e151,=read('editions-151.csv')
+    require(e151['编号']=='S0897' and e151['整理SHA256']==checks['S0897']['原存本SHA256'] and e151['整理字符']=='11306','151指纹')
+    require(len(read('chapters-151.csv'))==4 and len(read('annex-151.csv'))==5 and len(read('orange-reserved-151.csv'))==6,'151分件')
+    q151=by_id(read('queue-151.csv'))
+    require(set(q151)==set(q149)|{'S0897'} and q151['S0897']['分类']=='B','151新增待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
