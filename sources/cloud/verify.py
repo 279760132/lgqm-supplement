@@ -6856,6 +6856,8 @@ def main():
     require(len(r254)==len({x['原入口']for x in r254})==len({x['编号']for x in r254})==24 and all(x['结果']=='未返回快照'for x in r254),'254回执')
     require(len(read('authors-254.csv'))==28 and len({x['线索']for x in read('authors-254.csv')})==10,'254同署对照')
     require(set(by_id(read('queue-254.csv')))==set(by_id(read('queue-253.csv'))),'254待核')
+    require(set(by_id(read('queue-255.csv')))==set(by_id(read('queue-254.csv'))),'255待核')
+    require(len(read('readings-255.csv'))==5 and len(read('readings-map-255.csv'))==33,'255试校')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
