@@ -6236,6 +6236,10 @@ def main():
     require(set(by_id(read('release-additions-130.csv')))==set(by_id(read('review-130.csv')))=={'2278-04'},'130核准')
     require([len(read(n+'-130.csv'))for n in ('chapters','annex','witnesses','names','align','overlap')]==[2,3,1,12,82,4],'130分件')
     require([int(x['非空白字符'])for x in read('chapters-130.csv')]==[2817,1036] and sum(int(x['非空白字符'])for x in read('annex-130.csv'))==142,'130字数')
+    e131,=read('editions-131.csv')
+    require(e131['编号']=='2278-06-03' and e131['整理字符']=='13093' and e131['整理SHA256']==checks['2278-06-03']['原存本SHA256'],'131选本')
+    require([int(r['非空白字符']) for r in read('chapters-131.csv')]==[6842,6251] and sum(int(r['非空白字符']) for r in read('annex-131.csv'))==93,'131分件')
+    require([int(r['总集行']) for r in read('align-131.csv')]==list(range(747,1194,2)),'131对照表')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
