@@ -6980,6 +6980,10 @@ def main():
     require(e288['编号']=='S0924' and e288['整理字符']=='3544' and e288['整理SHA256']==checks['S0924']['原存本SHA256'],'288右路军')
     require(len(read('preface-288.csv'))==5 and len(read('chapters-288.csv'))==2 and len(read('annex-288.csv'))==3,'288发文及附注')
     require(set(by_id(read('queue-288.csv')))==set(by_id(read('queue-287.csv'))),'288待核')
+    e289,=read('editions-289.csv')
+    require(e289['编号']=='S0925' and e289['整理SHA256']==catalog['S0925']['存本SHA256'],'289受勋')
+    require(len(read('chapters-289.csv'))==1 and len(read('medal-edits-289.csv'))==4 and len(read('annex-289.csv'))==1,'289受勋分件')
+    require(set(by_id(read('queue-289.csv')))==set(by_id(read('queue-288.csv'))),'289待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
