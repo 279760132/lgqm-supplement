@@ -41,6 +41,7 @@ sections184 = group('sections-184.csv')
 proposal185 = group('proposal-185.csv')
 headings189 = group('headings-189.csv')
 origins192 = group('origins-192.csv')
+series194 = group('series-194.csv')
 mastheads176 = group('mastheads-176.csv')
 
 
@@ -220,6 +221,8 @@ def section(k, entry, book, tag, parts, extras):
         lines.extend(['[核稿依据](../review-187.md) · [转载范围](../release-additions-187.csv)', ''])
     if tag == '190':
         lines.extend(['[核稿依据](../review-190.md) · [转载范围](../release-additions-190.csv)', ''])
+    if tag == '194':
+        lines.extend(['[核稿依据](../review-194.md) · [转载范围](../release-additions-194.csv)', ''])
     if tag == '125':
         lines.extend(['[原帖与异文](../replies-125.md) · [转载范围](../release-additions-125.csv)', ''])
     if tag == '120':
@@ -459,6 +462,16 @@ def section(k, entry, book, tag, parts, extras):
                 label192 += '，第485至490行'
             lines.append(f"- [{label192}](<{r['分件位置']}>)")
         lines.append('')
+    if k in ('2178-81', '2178-95', '2178-89'):
+        refs194 = [r for r in series194[k] if r['选本SHA256'] == digest and r['核稿批次'] == tag]
+        if refs194:
+            check(len(refs194) == len(parts), k)
+            lines.extend(['**分题与署名**　[母集95题位置](../series-194.csv) · [分题署名和权属说明](../series-194.md)', ''])
+            for r in refs194:
+                idx194 = int(r['顺序'])
+                check(parts[idx194 - 1]['SHA256'] == r['分件SHA256'], k)
+                lines.append(f"- 第{idx194}件 · [灰机目录第{r['存页目录序']}项](<{r['存页直达']}>) · [原书库行段](<{r['旧页']}>)")
+            lines.append('')
     refs189 = [r for r in headings189.get(k, ()) if r['选本SHA256'] == digest and r['核稿批次'] == tag]
     if refs189:
         first189 = refs189[0]

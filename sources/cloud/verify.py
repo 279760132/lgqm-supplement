@@ -6556,6 +6556,15 @@ def main():
     require(sum(int(r['非空白字符'])for r in read('chapters-193.csv'))==28708,'193正文')
     q193=by_id(read('queue-193.csv'))
     require(set(q193)==set(q190) and {k for k in q193 if q193[k]['底稿依据']!=q190[k]['底稿依据']}=={'S0863','2178','2318'},'193复查')
+    e194,=read('editions-194.csv')
+    require(e194['编号']=='2178-89' and e194['整理字符']=='346' and e194['整理SHA256']==checks['2178-89']['原存本SHA256'],'194选本')
+    q194=by_id(read('queue-194.csv'))
+    require(set(q194)==set(q193) and {k for k in q194 if q194[k]['底稿依据']!=q193[k]['底稿依据']}=={'2178'},'194母号')
+    require(set(by_id(read('scope-194.csv')))==set(by_id(read('scope-190.csv')))|{'2178-89'},'194转载范围')
+    for f194,col194 in [('levy-coverage','选本'),('series','编号')]:
+        seq194=read(f194+'-194.csv')
+        require(len(seq194)==95 and [r['原序位']for r in seq194 if r[col194]=='2178-89']==['89','92'] and sum(bool(r[col194])for r in seq194)==46,'194分选范围')
+    require(sum(int(r['非空白字符'])for r in read('chapters-194.csv'))==346 and len(read('levy-overlap-194.csv'))==33,'194分章')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
