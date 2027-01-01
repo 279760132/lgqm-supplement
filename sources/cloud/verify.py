@@ -6585,6 +6585,15 @@ def main():
     require(sum(int(r['非空白字符'])for r in read('chapters-198.csv'))==12277 and checks['2773']['正篇覆盖']=='914','198正文')
     q198=by_id(read('queue-198.csv'))
     require(set(q198)==set(q195) and {k for k in q198 if q198[k]['底稿依据']!=q195[k]['底稿依据']}=={'S0585'},'198复查')
+    r199=by_id(read('receipts-199.csv'))
+    require(set(r199)=={'S0004','S0008'} and set(r199)<=original and all(catalog[k]['来源']==r['原入口']for k,r in r199.items()),'199双址')
+    p199=read('../parts.csv')
+    for k,z199 in r199.items():
+        rows199=[r for r in p199 if r['编号']==k and r['类型']=='分章或分帖']
+        ids199=[r['定位'].split('cid=')[1]for r in rows199]
+        require(len(set(ids199))==len(rows199)==int(z199['已知目录项']) and hashlib.sha256(''.join(i+'\n'for i in ids199).encode()).hexdigest()==z199['目录序列SHA256'],k)
+    q199=by_id(read('queue-199.csv'))
+    require(set(q199)==set(q198) and {k for k in q199 if q199[k]['底稿依据']!=q198[k]['底稿依据']}=={'S0358'} and len(read('cigar-199.csv'))==15,'199待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
@@ -6610,6 +6619,7 @@ def main():
     refs['S0465'].append('review-161.csv')
     for k in original.intersection(by_id(read('receipts-189.csv'))):refs[k].append('receipts-189.csv')
     for k in original.intersection(by_id(read('receipts-196.csv'))):refs[k].append('receipts-196.csv')
+    for k in original.intersection(by_id(read('receipts-199.csv'))):refs[k].append('receipts-199.csv')
     for k,x in progress.items():
         require(x['类别']==catalog[k]['分类'] and x['作品']==catalog[k]['作品'],k)
         require(x['证据表']==('、'.join(refs[k]) or 'leads.md'),k)
