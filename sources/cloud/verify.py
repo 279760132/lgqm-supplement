@@ -6256,6 +6256,11 @@ def main():
     require(len(read('volume-134.csv'))==29 and len(read('image-refs-134.csv'))==10 and all(r['状态']=='404' for r in read('image-refs-134.csv')),'134异文及图位')
     d135=by_id(read('directory-135.csv'))
     require(len(d135)==58 and sum(x['目录状态']=='完结' for x in d135.values())==13 and sum(x['署名核对']=='同署'for x in d135.values())==48,'135目录对照')
+    q136=by_id(read('queue-136.csv'))
+    require(set(q136)==set(q132)-{'S0877'} and len(q136)==55,'136待核')
+    require(set(by_id(read('scope-136.csv')))==set(by_id(read('scope-133.csv')))|{'S0877'},'136转载范围')
+    require(read('chapters-136.csv')==[x for x in read('chapters-104.csv')if x['编号']=='S0877']and len(read('readings-136.csv'))==16,'136原件')
+    require(read('editions-136.csv')==[e104['S0877']] and read('review-136.csv')[0]['分类']=='A','136原字')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
