@@ -6692,6 +6692,10 @@ def main():
     v214=read('relief-coverage-214.csv')
     require(len(v214)==95 and sum(bool(x['选本'])for x in v214)==50 and [x['原序位'] for x in v214 if x['选本']=='2178-40']==['40','41'],'214分选')
     require([x['非空白字符']for x in read('chapters-214.csv')]==['181','38'] and len(read('search-214.csv'))==8,'214分章与查档')
+    a215=by_id(read('reply-215.csv'))
+    require(set(a215)=={'2803-02','2029-02'}==set(by_id(read('release-additions-215.csv'))) and all(catalog[k]['存本SHA256']==r['选本SHA256']for k,r in a215.items()),'215选本')
+    require([r['非空白字符']for r in read('chapters-215.csv')]==['249','486'] and len(read('positions-215.csv'))==8 and a215['2029-02']['发文PID']=='8185927','215原位')
+    require(set(by_id(read('queue-215.csv')))==set(by_id(read('queue-214.csv'))) and len(read('queue-215.csv'))==60,'215待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
