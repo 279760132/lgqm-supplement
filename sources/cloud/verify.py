@@ -6996,6 +6996,10 @@ def main():
     require(len(read('chapters-294.csv'))==5 and sum(int(r['非空白字符'])for r in read('chapters-294.csv'))==1080,'294五件资料')
     require(set(by_id(read('crosslinks-294.csv')))=={'S0471','S0506'},'294回帖')
     require(set(by_id(read('queue-294.csv')))==set(by_id(read('queue-293.csv'))),'294待核')
+    e295,=read('editions-295.csv')
+    require(e295['编号']=='S0095-38' and e295['整理SHA256']==catalog['S0095-38']['存本SHA256'],'295回帖')
+    require(len(read('ginkgo-lines-295.csv'))==8 and len(read('ginkgo-project-295.csv'))==30 and len(read('ginkgo-source-295.csv'))==5,'295项目及来源')
+    require(set(by_id(read('queue-295.csv')))==set(by_id(read('queue-294.csv'))),'295待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
