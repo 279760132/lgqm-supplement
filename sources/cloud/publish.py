@@ -234,6 +234,8 @@ def section(k, entry, book, tag, parts, extras):
         lines.extend(['[核稿依据](../review-207.md) · [转载范围](../release-additions-207.csv)', ''])
     if tag == '210':
         lines.extend(['[核稿依据](../review-210.md) · [转载范围](../release-additions-210.csv)', ''])
+    if tag == '214':
+        lines.extend(['[核稿依据](../review-214.md) · [转载范围](../release-additions-214.csv)', ''])
     if tag == '125':
         lines.extend(['[原帖与异文](../replies-125.md) · [转载范围](../release-additions-125.csv)', ''])
     if tag == '120':

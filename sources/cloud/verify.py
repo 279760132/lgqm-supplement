@@ -6685,6 +6685,13 @@ def main():
     i213=by_id(read('inventory-213.csv'))
     require(set(i213)=={'2533','2624'} and all(x['状态']=='未完结' and x['总集SHA256']==x['续校SHA256'] if k=='2624' else x['状态']=='未完结' and x['总集SHA256']!=x['续校SHA256'] for k,x in i213.items()),'213存本')
     require(set(by_id(read('queue-213.csv')))==set(by_id(read('queue-212.csv'))),'213待核')
+    q214=by_id(read('queue-214.csv'))
+    require(set(q214)==set(by_id(read('queue-213.csv'))) and len(q214)==60,'214待核')
+    x214,=read('release-additions-214.csv')
+    require(x214['编号']=='2178-40' and x214['选本SHA256']==catalog['2178-40']['存本SHA256'],'214选本')
+    v214=read('relief-coverage-214.csv')
+    require(len(v214)==95 and sum(bool(x['选本'])for x in v214)==50 and [x['原序位'] for x in v214 if x['选本']=='2178-40']==['40','41'],'214分选')
+    require([x['非空白字符']for x in read('chapters-214.csv')]==['181','38'] and len(read('search-214.csv'))==8,'214分章与查档')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
