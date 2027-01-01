@@ -7035,6 +7035,8 @@ def main():
     require(set(by_id(read('queue-304.csv')))==set(by_id(read('queue-303.csv'))),'304待核')
     require(set(by_id(read('queue-305.csv')))==set(by_id(read('queue-304.csv'))),'305待核')
     require(len(read('earlier-access-305.csv'))==12 and len(read('earlier-parts-305.csv'))==19,'305旧域名对照')
+    require(set(by_id(read('queue-306.csv')))==set(by_id(read('queue-305.csv'))),'306待核')
+    require(len(read('early-306.csv'))==12 and len(read('early-points-306.csv'))==16 and len(read('early-chapters-306.csv'))==21 and len(read('source-heads-306.csv'))==8,'306旧页及来源')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
