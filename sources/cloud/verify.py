@@ -6223,6 +6223,12 @@ def main():
     require(set(by_id(read('release-additions-128.csv')))==set(e128)==set(by_id(read('review-128.csv'))),'128核准')
     require([len(read(n+'-128.csv'))for n in ('chapters','annex','witnesses','names')]==[2,6,2,24],'128分件')
     require([int(x['非空白字符'])for x in read('chapters-128.csv')]==[637,195] and sum(int(x['非空白字符'])for x in read('annex-128.csv'))==278,'128字数')
+    lookup129 = by_id(read('lookups-129.csv'))
+    assert len(lookup129)==12 and set(lookup129)<=set(catalog)
+    assert [sum(int(r[f]) for r in lookup129.values()) for f in ('段数','长段数','未整段命中')]==[8119,6984,15]
+    assert len(read('variants-129.csv'))==16
+    pictures129=read('picture-check-129.csv')
+    assert len(pictures129)==13 and all(r['状态']=='404' for r in pictures129)
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
