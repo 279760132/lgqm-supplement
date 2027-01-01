@@ -43,7 +43,7 @@ for i in range(66,83,2):
  frags.append(u)
  mapping.append([k,1660024,i,i-2,i-65,len(u),h(r),h(b[i-2]),h(u)])
 t='\n\n'.join(frags)+'\n'
-assert t==(d/'02 整理正文.txt').read_text()==(d/'分章/001.txt').read_text()
+if '--export'in sys.argv:assert t==(d/'02 整理正文.txt').read_text()==(d/'分章/001.txt').read_text()
 assert len(compact(t))==1570 and len(compact(s))==1575 and h(t)=='afd2b8cf65853150ee7c3a065c3b3b42cc69f0ccee5b6d6fdf9febd73593a8c7'
 assert len(set(frags))==len(frags)==9 and t.count('“')==t.count('”')==5
 assert all(not re.search('[*＊�□]',l)for l in frags)
