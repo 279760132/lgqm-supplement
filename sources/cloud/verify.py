@@ -6649,6 +6649,12 @@ def main():
     require(len(read('chapters-207.csv'))==5 and sum(int(x['非空白字符'])for x in read('chapters-207.csv'))==1041,'207分件')
     require({k for k in a207 if int(checks[k]['正篇覆盖'])}=={'S0832-02','S0832-03','S0832-04'},'207正篇对照')
     require(set(by_id(read('queue-207.csv')))==set(by_id(read('queue-206.csv'))),'207待核')
+    e208=by_id(read('editions-208.csv'))
+    require({k:x['整理字符'] for k,x in e208.items()}=={'2252':'22060','2268':'15294','2458':'37874'} and all(r['整理SHA256']==checks[k]['原存本SHA256']for k,r in e208.items()),'208存稿')
+    require(len(read('nodes-208.csv'))==1294 and len(read('edits-208.csv'))==16 and len(read('ranges-208.csv'))==36,'208校记')
+    require(Counter(x['编号'] for x in read('chapters-208.csv'))=={'2252':1,'2268':1,'2458':5} and len(read('annex-208.csv'))==4,'208分件')
+    require(sum(int(x['非空白字符']) for x in read('annex-208.csv') if x['编号']=='2268')==3999,'208另署')
+    require(set(by_id(read('queue-208.csv')))==set(by_id(read('queue-207.csv'))),'208待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
