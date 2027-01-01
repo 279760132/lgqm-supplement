@@ -38,6 +38,7 @@ postranges174 = group('postranges-174.csv')
 annexlinks180 = group('annexlinks-180.csv')
 figures182 = group('figures-182.csv')
 sections184 = group('sections-184.csv')
+proposal185 = group('proposal-185.csv')
 mastheads176 = group('mastheads-176.csv')
 
 
@@ -426,6 +427,13 @@ def section(k, entry, book, tag, parts, extras):
             address184 = src184['来源']
             label184 = '发文与范围' if k == 'S0919' else '知乎原页快照'
             lines.extend([f"**转载依据**　[{label184}](<{address184}>) · [{src184['依据分类']}](../{detail184}) · [复核范围](../sections-184.md)", ''])
+    if k == 'S0920':
+        chain185 = [r for r in proposal185[k] if r['选本SHA256'] == digest]
+        if chain185:
+            lines.extend(['**原帖提议、回引与使用声明**　[发文范围](../proposal-185.md) · [发文核验表](../proposal-185.csv) · [同版对照](../bounds-185.csv)', ''])
+            for r in chain185:
+                lines.append(f"- [PID {r['发文号']}](<{r['固定链接']}>) · {clean(r['署名'])} · {clean(r['范围'])}")
+            lines.append('')
     refs184 = [r for r in sections184.get(k, ()) if r['选本SHA256'] == digest and r['核稿批次'] == tag]
     if refs184:
         links184 = []

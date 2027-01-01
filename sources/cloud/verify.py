@@ -6493,6 +6493,13 @@ def main():
     q184=by_id(read('queue-184.csv'))
     require(set(q184)==set(q182) and {k for k in q184 if q184[k]['底稿依据']!=q182[k]['底稿依据']}=={'S0600'},'184学社')
     require(len(read('society-184.csv'))==40 and len(read('sections-184.csv'))==20 and '同作者 S0171 有已制记录' not in catalog['S0204']['复核说明'],'184同署核查')
+    e185=by_id(read('editions-185.csv'))
+    require(set(e185)=={'2814-18','2873'} and all(r['整理SHA256']==checks[k]['原存本SHA256'] for k,r in e185.items()),'185选本')
+    for name,n in [('edits',28),('chapters',3),('annex',5),('moves',24),('posts',7),('nodes',50),('afterword',14),('bounds',4),('proposal',6)]:
+        require(len(read(name+'-185.csv'))==n,'185'+name)
+    require(sum(int(r['非空白字符']) for r in read('chapters-185.csv'))==6783 and checks['2873']['正篇覆盖']=='1061','185核字')
+    q185=by_id(read('queue-185.csv'))
+    require(set(q185)==set(q184) and {k for k in q185 if q184[k]['底稿依据']!=q185[k]['底稿依据']}=={'2599'},'185船期')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
