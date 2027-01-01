@@ -691,6 +691,9 @@ def main():
     for k,x in e128.items():
         require(k not in editions and x['整理SHA256']==checks[k]['原存本SHA256']==catalog[k]['存本SHA256'] and x['归一SHA256']==checks[k]['归一SHA256'],k)
         editions[k]=x
+    e130,=read('editions-130.csv')
+    require(e130['编号']=='2278-04' and e130['整理SHA256']==catalog['2278-04']['存本SHA256']==checks['2278-04']['原存本SHA256'],'130选本')
+    editions['2278-04']=e130
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -6229,6 +6232,10 @@ def main():
     assert len(read('variants-129.csv'))==16
     pictures129=read('picture-check-129.csv')
     assert len(pictures129)==13 and all(r['状态']=='404' for r in pictures129)
+    require(set(by_id(read('scope-130.csv')))==set(by_id(read('scope-128.csv')))|{'2278-04'},'130转载范围')
+    require(set(by_id(read('release-additions-130.csv')))==set(by_id(read('review-130.csv')))=={'2278-04'},'130核准')
+    require([len(read(n+'-130.csv'))for n in ('chapters','annex','witnesses','names','align','overlap')]==[2,3,1,12,82,4],'130分件')
+    require([int(x['非空白字符'])for x in read('chapters-130.csv')]==[2817,1036] and sum(int(x['非空白字符'])for x in read('annex-130.csv'))==142,'130字数')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
