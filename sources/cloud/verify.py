@@ -6272,6 +6272,8 @@ def main():
     require(set(q139)==set(q136) and {k for k,x in q139.items() if x['底稿依据']!=q136[k]['底稿依据']}=={'2395','S0049'},'139待核')
     require('《澳宋四百年》仍两处双星' in q139['2395']['底稿依据'] and len(read('heading-139.csv'))==86,'139题签')
     require(sum(int(x['非空白字符'])for x in read('epilogues-139.csv'))==17977,'139尾声')
+    pairs140=by_id(read('wiki-pairs-140.csv'))
+    require(set(pairs140)=={'S0857','S0679','S0730'} and pairs140['S0857']['已有项目']=='S0856' and pairs140['S0679']['已有项目']=='2182第3件','140同题比对')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
