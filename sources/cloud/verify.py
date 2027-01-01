@@ -6831,6 +6831,13 @@ def main():
     require(len(r248)==len({x['原入口']for x in r248})==len({x['编号']for x in r248})==24 and all(x['结果']=='未返回快照'for x in r248),'248回执')
     require(len(read('authors-248.csv'))==14 and len({x['线索']for x in read('authors-248.csv')})==8,'248同署对照')
     require(set(by_id(read('queue-248.csv')))==set(by_id(read('queue-247.csv'))),'248待核')
+    q249=by_id(read('queue-249.csv'))
+    require(set(q249)==set(by_id(read('queue-248.csv'))) and len(q249)==58,'249待核')
+    x249,=read('release-additions-249.csv')
+    require(x249['编号']=='2178-15' and x249['选本SHA256']==catalog['2178-15']['存本SHA256'],'249选本')
+    v249=read('ranks-coverage-249.csv')
+    require(len(v249)==95 and sum(bool(x['选本'])for x in v249)==52 and [x['原序位'] for x in v249 if x['选本']=='2178-15']==['15','59'],'249分选')
+    require([x['非空白字符']for x in read('chapters-249.csv')]==['106','132'],'249分章')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
