@@ -6889,6 +6889,11 @@ def main():
     require(e262['编号']=='N0004-29'and e262['整理SHA256']==catalog['N0004-29']['存本SHA256'],'262三章')
     require(len(read('chapters-262.csv'))==3 and len(read('return-quotes-262.csv'))==3,'262原位及引号')
     require(set(by_id(read('queue-262.csv')))==set(by_id(read('queue-261.csv'))),'262待核')
+    src263=read('return-sources-262.csv')
+    url263=src263[0]['来源'].split('#')[0]+'#L'+src263[0]['发文头']+'-L'+src263[-1]['正文末行']
+    require(catalog['N0004-29']['来源']==url263 and url263.endswith('#L1768-L1980'),'返程篇来源')
+    require(len(read('boundaries-263.csv'))==21 and len(read('positions-263.csv'))==26,'263主线')
+    require(set(by_id(read('queue-263.csv')))==set(by_id(read('queue-262.csv'))),'263待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))

@@ -2,7 +2,7 @@
 
 **表情生动泰瑞尔**　·　N0004-29　·　6,907 字　·　3 件
 
-[阅读完整正文](manuscript.txt)　·　[作品来源](<https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/724328.md#L4854-L5232>)　·　[校记与附录索引](../../ready/262.md#n0004-29)　·　[全部作品](../README.md)
+[阅读完整正文](manuscript.txt)　·　[作品来源](<https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/724328.md#L1768-L1980>)　·　[校记与附录索引](../../ready/262.md#n0004-29)　·　[全部作品](../README.md)
 
 原二十九至三十一章，收束为编辑判断，分题编拟。战报中图表按原作省叙，见[校记](../../return-262.md)。
 
