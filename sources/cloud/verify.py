@@ -591,7 +591,7 @@ def main():
     require(set(e108)=={'2795'},'108选本')
     for k,r in e108.items():
         require(r['基线SHA256']==editions[k]['整理SHA256'] and r['基线字符']==editions[k]['整理字符'],k)
-        require(r['整理SHA256']==catalog[k]['存本SHA256'] and r['整理字符']=='76839',k)
+        require(r['整理SHA256']==by_id(read('editions-297.csv'))[k]['基线SHA256'] and r['整理字符']=='76839',k)
         editions[k]=r
     require(set(e109)=={'S0102','S0880','S0881'},'109版本')
     for k,r in e109.items():
@@ -709,6 +709,9 @@ def main():
     power258,=read('editions-258.csv')
     require(power258['编号']=='2627' and '2627' not in editions and power258['基线SHA256']==checks['2627']['原存本SHA256'] and power258['基线字符']==checks['2627']['非空白字符'],'258基线')
     editions['2627']=power258
+    e297,=read('editions-297.csv')
+    require(e297['编号']=='2795' and editions['2795']['整理SHA256']==e297['基线SHA256'] and e297['整理SHA256']==catalog['2795']['存本SHA256'] and e297['基线字符']=='76839' and e297['整理字符']=='76838','297版本链')
+    editions['2795']=e297
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -7004,6 +7007,9 @@ def main():
     require(e296['编号']=='2342-01' and e296['整理SHA256']==catalog['2342-01']['存本SHA256'],'296自立')
     require(len(read('chapters-296.csv'))==9 and len(read('inn-lines-296.csv'))==133 and len(read('inn-project-296.csv'))==41,'296分件')
     require(set(by_id(read('queue-296.csv')))==set(by_id(read('queue-295.csv'))),'296待核')
+    require(set(by_id(read('queue-297.csv')))==set(by_id(read('queue-296.csv'))),'297待核')
+    require(len(read('twins-297.csv'))==5 and len(read('repeat-sites-297.csv'))==11,'297校据')
+    require([i for i,(a,b) in enumerate(zip(read('chapters-108.csv'),read('chapters-297.csv'),strict=True),1) if a!=b]==[2],'297章序')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
