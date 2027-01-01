@@ -6963,6 +6963,10 @@ def main():
     require(len(read('kinship-282.csv'))==4 and len(read('access-282.csv'))==8 and len(read('illustration-282.csv'))==1,'282查档与图位')
     require(set(by_id(read('queue-283.csv')))==set(by_id(read('queue-282.csv'))),'283待核')
     require(len(read('bridge-283.csv'))==34 and len(read('bridge-trials-283.csv'))==2,'283边界和重字')
+    e284,=read('editions-284.csv')
+    require(e284['编号']=='2675-03' and e284['整理SHA256']==catalog['2675-03']['存本SHA256'],'284吕宋的故事')
+    require(len(read('chapters-284.csv'))==1 and len(read('luzon-lines-284.csv'))==54 and len(read('luzon-project-284.csv'))==81,'284吕宋的故事分件')
+    require(set(by_id(read('queue-284.csv')))==set(by_id(read('queue-283.csv'))),'284待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
