@@ -6717,6 +6717,10 @@ def main():
     r219=read('receipts-219.csv')
     require(len(r219)==len({x['原入口']for x in r219})==34 and len({x['编号']for x in r219})==32 and all(x['结果']=='未返回快照'for x in r219),'219回执')
     require(set(by_id(read('queue-219.csv')))==set(by_id(read('queue-218.csv'))),'219待核')
+    q220=by_id(read('queue-220.csv'))
+    require(set(q220)==set(by_id(read('queue-219.csv'))),'220待核')
+    require({x['编号']for x in read('review-220.csv')}=={'2294','S0738'} and all(q220[x['编号']]['版本指纹']==x['选本SHA256'][:12]for x in read('review-220.csv')),'220指纹')
+    require(len(read('allusions-220.csv'))==9 and len(read('lamp-220.csv'))==7 and len(read('search-220.csv'))==6,'220复核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
