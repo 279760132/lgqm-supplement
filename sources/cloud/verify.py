@@ -6390,6 +6390,10 @@ def main():
     require(len(vv168)==70 and len({(x['编号'],x['疑点行'],x['疑点列'])for x in vv168})==34,'168存疑位置')
     rows168=read('counterpart-168.csv')
     require(len(rows168)==58 and len({x['编号']for x in rows168})==28,'168完整同文')
+    e169=by_id(read('editions-169.csv'))
+    require(set(e169)=={'2049','2094'} and all(r['整理SHA256']==checks[k]['原存本SHA256'] for k,r in e169.items()),'169选本')
+    for name,n in [('edits',136),('annex',6),('chapters',45),('images',46),('nodes',1116),('related-parts',14),('related-quotes',7),('media',4)]:
+        require(len(read(name+'-169.csv'))==n,'169'+name)
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
