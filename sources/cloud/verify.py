@@ -6772,6 +6772,10 @@ def main():
     require(len(r232)==len({x['原入口']for x in r232})==28 and len({x['编号']for x in r232})==26 and all(x['结果']=='未返回快照'for x in r232),'232回执')
     require({x['主题号']for x in r232 if x['编号']=='S0338'}=={'11015','14163'}and len(read('search-232.csv'))==8,'232分帖')
     require(set(by_id(read('queue-232.csv')))==set(by_id(read('queue-231.csv'))),'232待核')
+    e233,=read('editions-233.csv')
+    require(e233['编号']=='S0736' and e233['整理SHA256']==catalog['S0736']['存本SHA256']==by_id(read('editions-006.csv'))['S0736']['整理SHA256'] and catalog['S0736']['分类']=='A','233选本')
+    require(set(by_id(read('queue-233.csv')))==set(by_id(read('queue-232.csv'))),'233待核')
+    require(len(read('chapters-233.csv'))==52 and len(read('annex-233.csv'))==6,'233分件')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
