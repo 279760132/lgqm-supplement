@@ -6762,6 +6762,9 @@ def main():
     require(set(q229)==set(by_id(read('queue-228.csv'))),'229待核')
     require({x['编号']:x['分类']for x in read('review-229.csv')}=={'2625':'H','2804':'B'} and all(q229[x['编号']]['版本指纹']==x['选本SHA256'][:12]for x in read('review-229.csv')),'229指纹')
     require([len(read(f+'-229.csv'))for f in ('caption','zhaogui-figures','zhaogui-words')]==[37,27,8],'229复核')
+    e230,=read('editions-230.csv')
+    require(e230['编号']=='2216' and e230['整理SHA256']==catalog['2216']['存本SHA256']==by_id(read('review-040.csv'))['2216']['存本SHA256'] and catalog['2216']['分类']=='A','230选本')
+    require(set(by_id(read('queue-230.csv')))==set(by_id(read('queue-229.csv'))),'230待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
