@@ -6293,6 +6293,9 @@ def main():
     require(Counter(x['编号']for x in read('chapters-145.csv'))=={'S0826':2,'S0828':1} and not read('annex-145.csv') and sum(int(z['非空白字符'])for z in read('chapters-145.csv'))==3079,'145分件')
     require(set(by_id(read('scope-145.csv')))==set(by_id(read('scope-144.csv')))|set(e145),'145转载核查')
     require(sum(int(z['归一命中并集'])for z in read('overlap-145.csv'))==int(checks['S0826']['正篇覆盖'])==488,'145引文')
+    q146=by_id(read('queue-146.csv'))
+    require(set(q146)==set(q143) and {k for k,x in q146.items() if x['底稿依据']!=q143[k]['底稿依据']}=={'S0294','S0600','S0768'},'146待核')
+    require(all(q146[k]['版本指纹']==q143[k]['版本指纹'] for k in q146) and set(by_id(read('originals-146.csv')))=={'S0826','S0828','S0768'},'146指纹与回执')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
