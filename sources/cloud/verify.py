@@ -6758,6 +6758,10 @@ def main():
     old228={f:by_id([r for r in read(f)if r['署名']=='乐在其中2'])for f in {x['回执表']for x in series228}}
     require(all(all(x[c]==old228[x['回执表']][x['编号']][c] for c in ['原入口','结果','回执SHA256'])for x in series228),'228回执')
     require(set(by_id(read('queue-228.csv')))==set(by_id(read('queue-227.csv'))),'228待核')
+    q229=by_id(read('queue-229.csv'))
+    require(set(q229)==set(by_id(read('queue-228.csv'))),'229待核')
+    require({x['编号']:x['分类']for x in read('review-229.csv')}=={'2625':'H','2804':'B'} and all(q229[x['编号']]['版本指纹']==x['选本SHA256'][:12]for x in read('review-229.csv')),'229指纹')
+    require([len(read(f+'-229.csv'))for f in ('caption','zhaogui-figures','zhaogui-words')]==[37,27,8],'229复核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
