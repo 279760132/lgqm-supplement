@@ -6364,6 +6364,10 @@ def main():
     require(e163['编号']=='S0910' and e163['整理字符']=='992' and e163['整理SHA256']==checks['S0910']['原存本SHA256'],'163兰度三则')
     require(len(read('positions-163.csv'))==6 and len(read('queries-163.csv'))==22 and sum(bool(x['快照UTC'])for x in read('queries-163.csv'))==12,'163分题与存页')
     require(set(by_id(read('scope-163.csv')))==set(by_id(read('scope-156.csv')))|{'S0910'},'163范围')
+    e164=by_id(read('editions-164.csv'))
+    require(set(e164)=={'S0911','S0912'} and all(v['整理SHA256']==checks[k]['原存本SHA256']for k,v in e164.items()),'164指纹')
+    require(e164['S0912']['整理字符']=='2664' and e164['S0911']['整理字符']=='7110' and len(read('marks-164.csv'))==5 and len(read('stone-164.csv'))==10,'164校记')
+    require(set(by_id(read('scope-164.csv')))==set(by_id(read('scope-163.csv')))|{'S0912'},'164范围')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
