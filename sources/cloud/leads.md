@@ -2,6 +2,8 @@
 
 原 506 条逐号列示。495 条未归档对应正文。[S0555](review-144.md)已取连载。[S0508和S0515](review-142.md)已取连载。[S0042和S0258](review-138.md)已取连载。[S0469与S0560](review-122.md)已取连载。[S0724集体婚礼](review-120.md)已取完篇待校。[S0722凤凰山庄短篇](review-117.md)已取完篇。[S0033《经略东北亚》](lushun-115.md)已转连载，旧序33提纲及官坛异本仍待补。S0631 已定位旧版三篇，转到[已制表](excluded.csv)，仍需核官坛增量。原始标题、18 组目录和题注见[十四辑线索](../remaining-leads-14.md)。本批比对私库题录、制作表、补遗及北朝 5,400 条标题。单站限制只记站级，未逐帖访问。位置数含题注，不等同章数。
 
+145 [两篇完结存页](review-145.md)已取，原线索[S0826](https://lgqmonline.top/thread-875-1-1.html)、[S0828](https://lgqmonline.top/thread-894-1-1.html)。原帖有无增量待比。未取507条。
+
 144 [高山岭气象中心、契卡楼档案之熊出没、江南战役南京部分](review-144.md)已取得底稿。[S0816原线索](https://tieba.baidu.com/p/5008643478?pid=104909061105&cid=0#104909061105)已核独立完篇。熊出没待第三节，江南战役仍待[官坛901](https://lgqmonline.top/thread-901-1-1.html)版本核对。未取509条。
 
 140 [三条同名线索](review-140.md)查明两份存页与现有选本相重，一份为社团页。官坛版本未证实，未取仍514条。
@@ -98,8 +100,6 @@
 
 | 编号 | 作品 | 署名 | 平台 | 已知章数 | 完结情况 | 已采取操作与原记录 | 障碍 | 下一步 |
 |---|---|---|---|---|---|---|---|---|
-| S0826 | [常晓夫在元老院二十大上的秘密报告](https://lgqmonline.top/thread-875-1-1.html) | 一坛蒸馏水 | 官坛、灰机旧目录 | 未知 | 未知 | [北朝题录](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/707639.md#L376-L376)与[投票](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/753128.md#L502-L502)，备份目录第19页，核项目别名。[122查档](wayback-leads-122.csv)未返回匹配快照。[135目录](directory-135.csv)序870署一坛蒸馏水（同署），标完结 | 仅有题录，官坛限制自动取帖 | 追作者公开异本或获准的原帖导出，核全篇边界 |
-| S0828 | [临高有意义的一天——在多铆蒸刚协会](https://lgqmonline.top/thread-894-1-1.html) | ziming zhang | 官坛、北朝目录 | 未知 | 未知 | [北朝题录](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/707639.md#L402-L402)与[投票](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/753128.md#L598-L598)，备份目录第18页，核项目别名。[122查档](wayback-leads-122.csv)未返回匹配快照。[135目录](directory-135.csv)序889署zimingzhang（同署），标完结 | 仅有题录，官坛限制自动取帖 | 追作者公开异本或获准的原帖导出，核全篇边界 |
 | S0831 | [黑尔主义革命史（新华出版社1840年版）](https://lgqmonline.top/thread-974-1-1.html) | 署名待核 | 官坛、北朝目录 | 未知 | 未知 | [北朝票目](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/753128.md#L216-L216)与[同源镜像](https://github.com/lzjluzijie/lgqm-sjk/blob/d739be8b7104ac65f39880cc9f0e01a2737dcb7a/content/9025/753128.md#L200-L200)，备份目录第14页，核项目异题。[135目录](directory-135.csv)序969署文革的过来人（原署待核），标未完结 | 仅有题录，未见署名，官坛限制自动取帖 | 追官坛974获准导出或原作者公开稿，核署名、体裁及篇界 |
 | S0782 | [空中浩劫下期·海南航空256号班机](https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E7%A9%BA%E4%B8%AD%E6%B5%A9%E5%8A%AB%E7%AC%AC1%E6%9C%9F%E2%80%94%E2%80%94%E6%8A%98%E6%96%AD%E7%9A%84%E4%B8%89%E5%8F%89%E6%88%9F.txt#L127) | tzx666 | 灰机旧页 | 未知 | 未证实发表 | 核卷2685末行、历史目录及公开备份 [081检索](search-081.csv)。未查到预告下期实际正文。 | 只有预告，没有单发稿 | 按作者、班机号及异题查后续原帖 |
 
