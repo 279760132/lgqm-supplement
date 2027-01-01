@@ -6317,6 +6317,11 @@ def main():
     require(len(read('chapters-151.csv'))==4 and len(read('annex-151.csv'))==5 and len(read('orange-reserved-151.csv'))==6,'151分件')
     q151=by_id(read('queue-151.csv'))
     require(set(q151)==set(q149)|{'S0897'} and q151['S0897']['分类']=='B','151新增待核')
+    e152=by_id(read('editions-152.csv'))
+    require(set(e152)==set('S0898 S0899 S0900 S0901 S0733-01 S0733-02'.split()) and all(x['整理SHA256']==checks[k]['原存本SHA256']for k,x in e152.items()),'152指纹')
+    require(len(read('chapters-152.csv'))==9 and len(read('annex-152.csv'))==1 and sum(int(x['非空白字符'])for x in read('chapters-152.csv'))==11282,'152分件')
+    require(set(by_id(read('scope-152.csv')))==set(by_id(read('scope-150.csv')))|(set(e152)-{'S0733-01'}),'152转载范围')
+    require(len(read('queries-152.csv'))==11 and sum(bool(r['快照UTC'])for r in read('queries-152.csv'))==8 and len(read('overlap-152.csv'))==5,'152回执和对照')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
