@@ -6747,6 +6747,10 @@ def main():
     require(e226['编号']=='S0054' and e226['整理SHA256']==catalog['S0054']['存本SHA256']==by_id(read('editions-206.csv'))['S0054']['整理SHA256'] and catalog['S0054']['分类']=='A','226选本')
     require(set(by_id(read('queue-226.csv')))==set(by_id(read('queue-225.csv'))) - {'S0054'},'226待核')
     require(len(read('chapters-226.csv'))==2 and len(read('annex-226.csv'))==2,'226分件')
+    r227=read('receipts-227.csv')
+    require(len(r227)==len({x['编号']for x in r227})==len({x['原入口']for x in r227})==24 and all(x['结果']=='未返回快照'for x in r227),'227查档')
+    require([(x['编号'],x['卷号'],x['来源行'])for x in read('penglai-227.csv')]==[('S0299','2013','48'),('S0299','2013','151'),('S0299','2013','57'),('S0299','2021','138')],'227同题')
+    require(set(by_id(read('queue-227.csv')))==set(by_id(read('queue-226.csv'))),'227待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
@@ -6790,6 +6794,8 @@ def main():
     for k in {x['编号']for x in r224}&original:refs[k].append('receipts-224.csv')
     refs['S0237'].append('review-224.csv')
     refs['S0054'].append('review-226.csv')
+    for k in {x['编号']for x in r227}&original:refs[k].append('receipts-227.csv')
+    refs['S0299'].append('penglai-227.csv')
     for k,x in progress.items():
         require(x['类别']==catalog[k]['分类'] and x['作品']==catalog[k]['作品'],k)
         require(x['证据表']==('、'.join(refs[k]) or 'leads.md'),k)
