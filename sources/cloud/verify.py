@@ -524,6 +524,12 @@ def main():
         require(k not in editions and r['基线SHA256']==checks[k]['原存本SHA256'] and r['归一SHA256']==checks[k]['归一SHA256'],k)
         require(r['整理SHA256']==catalog[k]['存本SHA256'],k)
         editions[k]=r
+    e98=by_id(read('editions-098.csv'))
+    require(set(e98)==set('2156 2551 2631 2339 2242 2356 2420 2524 2686 2806 2824 2030 2070 2087 2103'.split()),'098存稿')
+    for k,r in e98.items():
+        require(k not in editions and r['基线SHA256']==checks[k]['原存本SHA256'] and r['归一SHA256']==checks[k]['归一SHA256'],k)
+        require(r['整理SHA256']==catalog[k]['存本SHA256'],k)
+        editions[k]=r
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -5256,6 +5262,71 @@ def main():
     require(set(released)=={k for k,x in batch.items()if x['分类']=='A'},'097公开范围')
     for k,x in released.items():
         require(x['选本SHA256']==batch[k]['存本SHA256'] and x['公开范围']=='仅公开书目' and x['分章复验数']==batch[k]['分件数'] and x['附录复验数']==batch[k]['附录数'],k)
+    batch=by_id(read('review-098.csv'))
+    parts98=read('chapters-098.csv')
+    aux98=read('annex-098.csv')
+    require((len(batch),len(parts98),len(aux98))==(15,33,13),'098篇目')
+    require(sum(r['分类']=='A' for r in batch.values())==3,'098开工')
+    for k,x in batch.items():
+        sub=[q for q in parts98 if q['编号']==k]
+        more=[q for q in aux98 if q['编号']==k]
+        require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
+        require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
+        require(x['存本SHA256']==catalog[k]['存本SHA256'] and x['署名']==catalog[k]['署名'],k)
+        start=1
+        for group in (sub,more):
+            for i,q in enumerate(group,1):
+                require(int(q['顺序'])==i and re.fullmatch('[a-f0-9]{64}',q['SHA256']) and q['来源'].startswith('https://'),k)
+                if group is sub:
+                    require(int(q['起行'])==start<=int(q['止行']),k)
+                    start=int(q['止行'])+1
+    e98=by_id(read('editions-098.csv'))
+    require(len(e98)==15 and len(read('edits-098.csv'))==26,'098校记')
+    for k,x in e98.items():
+        require(x['整理字符']==batch[k]['非空白字符'],k)
+        require(x['整理SHA256']==batch[k]['存本SHA256'],k)
+    require(set(by_id(read('project-098.csv')))==set(batch),'098制作核查')
+    require(len(read('witnesses-098.csv'))==15,'098来源')
+    require(sum(int(x['非空白字符'])for x in batch.values()if x['分类']=='A')==13915,'098开工字数')
+
+
+    queue=by_id(read('queue-098.csv'))
+    require(set(queue)=={x['编号']for x in read('queue-097.csv')if x['097批末']=='待核'},'098承接')
+    require(len(queue)==53 and Counter(x['098批末'] for x in queue.values())=={'待核':52,'是':1},'098待核')
+    require(sum(x['指定快照待核']=='是'for x in queue.values())==48,'098快照')
+    require({k for k,x in queue.items()if x['本批处理']!='沿用旧记录'}=={'F19'} and queue['F19']['098批末']=='是','098逐号')
+    require(Counter(x['编号']for x in read('names-098.csv'))=={k:11 for k in batch},'098项目核查')
+    require(set(batch)==set(e98) and all(x['分类']==('A' if k in {'2070','2087','2242'} else 'D')for k,x in batch.items()),'098分级')
+    require([len(read(n+'-098.csv'))for n in ('ranges','search','mapping','history','rights','rights-names','scope','branches')]==[46,19,102,15,16,71,44,21],'098证据')
+    require(catalog['S0855']['来源'].endswith('/4996599430') and catalog['S0855']['署名']=='猫仔很忙SS','098题录')
+    require(sum(int(x['非空白字符'])for x in batch.values())==55855,'098字数')
+    loc=by_id(read('locations-098.csv'))
+    require(set(loc)=={'2845'} and all(x['分类']=='D'for x in loc.values()),'098位置核查')
+    for k,x in loc.items():
+        require(x['原存本SHA256']==catalog[k]['存本SHA256']==checks[k]['原存本SHA256'],k)
+        seq=[r for r in read('spans-098.csv') if r['编号']==k]
+        require(sum(int(r['非空白字符'])for r in seq)==int(x['非空白字符']),k)
+        start=1
+        for j,q in enumerate(seq,1):
+            require(int(q['起行'])==start and j==int(q['序号']) and re.fullmatch('[a-f0-9]{64}',q['SHA256']),k)
+            start=int(q['止行'])+1
+        require(start==int(x['原存行数'])+1,k)
+    require(Counter(x['编号']for x in read('pointer-names-098.csv'))=={k:11 for k in loc},'098位置核查项目')
+    for r in read('history-098.csv'):
+        require(r['续校SHA256']==e98[r['编号']]['基线SHA256'],r['编号'])
+    released=by_id(read('release-additions-098.csv'))
+    require(set(released)=={k for k,x in batch.items()if x['分类']=='A'}|{'F19'},'098公开范围')
+    for k,x in released.items():
+        require(x['选本SHA256']==catalog[k]['存本SHA256'] and x['公开范围']=='仅公开书目',k)
+        if k=='F19':
+            require(x['核稿批次']=='019' and x['分章复验数']=='5' and x['附录复验数']=='0' and catalog[k]['分类']=='A',k)
+        else:
+            require(x['分章复验数']==batch[k]['分件数'] and x['附录复验数']==batch[k]['附录数'],k)
+    earlier98=by_id(read('scope-098.csv'))
+    require(len(set(earlier98)|set(released))==48,'098仅公开书目')
+    count98=sum(int(x['正文分件'])for x in earlier98.values())+sum(int(x['分章复验数'])for x in released.values())
+    chars98=sum(int(x['非空白字符'])for x in earlier98.values())+sum(int(catalog[k]['非空白字符'])for k in released)
+    require((count98,chars98)==(130,226594) and f'共{count98}件、{chars98:,}字' in (base/'review-098.md').read_text(),'098书目分件与字符')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))

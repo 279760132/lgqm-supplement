@@ -2,6 +2,8 @@
 
 原 506 条逐号列示。505 条未归档对应正文。S0631 已定位旧版三篇，转到[已制表](excluded.csv)，仍需核官坛增量。原始标题、18 组目录和题注见[十四辑线索](../remaining-leads-14.md)。本批比对私库题录、制作表、补遗及北朝 5,400 条标题。单站限制只记站级，未逐帖访问。位置数含题注，不等同章数。
 
+098 [十九组检索](search-098.csv)，补录S0855。同题官坛与贴吧尚未取文。未取523条，原506中仍505条。
+
 097 [三十五组检索](search-097.csv)，复查S0720至S0773间12条线索，未取仍522条。2669缺第479节，归[缺章表](missing.csv)，未另编号。
 
 096 [四十一组检索](search-096.csv)，复查S0690至S0719间25条旧线索，未取仍522条。S0695、S0704缺原帖版本依据。
@@ -625,3 +627,4 @@
 | S0772 | [侵略者的悲哀](https://lgqm.huijiwiki.com/wiki/%E4%BE%B5%E7%95%A5%E8%80%85%E7%9A%84%E6%82%B2%E5%93%80) | 月饼异端大五仁 | 灰机 Wiki / 北朝目录 | 待核 | 待核 | [半年表及年度票表](discovery-018.csv)，核旧页库和 GitHub。[097检索](search-097.csv)题录或同词结果，未得独立版本。 | 仅题录，旧页入口受限 | 查月饼异端大五仁原发账号、转载及原帖目录 |
 | S0773 | [历史的阴影](https://lgqm.huijiwiki.com/wiki/%E5%8E%86%E5%8F%B2%E7%9A%84%E9%98%B4%E5%BD%B1) | RogerYan72 | 灰机 Wiki / 北朝目录 | 待核 | 待核 | [半年表及年度票表](discovery-018.csv)，核旧页库和 GitHub。[097检索](search-097.csv)题录或同词结果，未得独立版本。 | 仅题录，旧页入口受限 | 查RogerYan72原发账号、转载及原帖目录 |
 | S0844 | [东林党（同人）](https://tieba.baidu.com/p/3831879838) | 三俗皇帝 | 贴吧 / 北朝转录 | 未知 | 未知 | [北朝目录](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/613300.md#L1774)、镜像及项目题名核对，[084检索](search-084.csv)仍仅同源题录 | 未得正文，目录数字不当章数 | 查作者原帖及同署转载 |
+| S0855 | [澳儒答问](https://tieba.baidu.com/p/4996599430) | 猫仔很忙SS | 贴吧 / 官坛 | 未知 | 未知 | 2017-02-25 [帖号](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/707385.md#L130)、[署名](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/707639.md#L234)、[票目](https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/753128.md#L390)及[检索](search-098.csv) | 同源题录，未得正文，4.5为千字数 | 查原帖、[官坛816](https://lgqmonline.top/thread-816-1-1.html)及同署转载，核小说或资料 |
