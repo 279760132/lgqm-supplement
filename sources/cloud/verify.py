@@ -6337,6 +6337,10 @@ def main():
     require(len(read('dream-pairs-155.csv'))==42 and len(read('dream-reserved-155.csv'))==2,'155讲演和新闻位置')
     q155=by_id(read('queue-155.csv'))
     require(set(q155)==set(q154)|{'N0005-01'},'155新增待核')
+    e156,=read('editions-156.csv')
+    require(e156['编号']=='S0908' and e156['基线字符']=='3572' and e156['整理字符']=='3573' and e156['整理SHA256']==checks['S0908']['原存本SHA256'],'156引号')
+    require(len(read('quotes-156.csv'))==10 and len(read('other-156.csv'))==942 and len(read('queries-156.csv'))==19,'156校记与查档')
+    require(set(by_id(read('scope-156.csv')))==set(by_id(read('scope-153.csv')))|{'S0908'},'156范围')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
