@@ -6428,6 +6428,11 @@ def main():
         require(len(loc)==int(r['处数']) and '、'.join(dict.fromkeys(p['固定阅读位置'].split('#pid')[1] for p in loc))==r['固定发文号'],'174原发页'+k)
     cross174=read('postranges-174.csv')
     require(len(cross174)==81 and len({r['固定发文号'] for r in cross174})==80 and len({r['编号'] for r in cross174})==11,'174跨帖')
+    e175=by_id(read('editions-175.csv'))
+    require(set(e175)=={'2382','2085','2104','2126'} and all(r['整理SHA256']==checks[k]['原存本SHA256'] for k,r in e175.items()),'175选本')
+    for name,n in [('edits',85),('annex',2),('chapters',43),('ranges',31),('nodes',1544),('origins',4),('figures',25)]:
+        require(len(read(name+'-175.csv'))==n,'175'+name)
+    require(sum(int(r['非空白字符']) for r in read('chapters-175.csv'))==110444 and checks['2104']['正篇覆盖']=='934','175正文与同文')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
