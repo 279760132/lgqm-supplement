@@ -6517,6 +6517,13 @@ def main():
     require(len(fol187)==95 and sum(bool(r['选本'])for r in fol187)==44 and {int(r['原序位'])for r in fol187 if r['选本']=='2178-06'}=={6},'187题序')
     require(len(read('chapters-187.csv'))==1 and not read('annex-187.csv') and len(read('battle-overlap-187.csv'))==33,'187分件')
     require(len(read('pair-sources-187.csv'))==4 and len(read('pair-187.csv'))==12,'187存页')
+    e188=by_id(read('editions-188.csv'))
+    require(set(e188)=={'2486','2350','2457','2536'} and all(r['整理SHA256']==checks[k]['原存本SHA256'] for k,r in e188.items()),'188选本')
+    for name,n in [('edits',20),('annex',2),('chapters',9),('ranges',51),('nodes',161),('links',5),('origins',12),('titles',2)]:
+        require(len(read(name+'-188.csv'))==n,'188'+name)
+    require(sum(int(r['非空白字符'])for r in read('chapters-188.csv'))==12629 and checks['2457']['正篇覆盖']=='128','188正文与同文')
+    q188=by_id(read('queue-188.csv'))
+    require(set(q188)==set(q187) and {k for k in q188 if q188[k]['底稿依据']!=q187[k]['底稿依据']}=={'S0897','2575'},'188待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
