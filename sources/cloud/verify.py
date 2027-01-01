@@ -6660,6 +6660,11 @@ def main():
     require(len(read('nodes-209.csv'))==448 and len(read('edits-209.csv'))==4 and len(read('ranges-209.csv'))==7,'209校记')
     require(Counter(x['编号'] for x in read('chapters-209.csv'))=={'2528':7,'2612':6,'2914':1,'2791':1} and len(read('annex-209.csv'))==10,'209分件')
     require(set(by_id(read('queue-209.csv')))==set(by_id(read('queue-208.csv'))),'209待核')
+    a210=by_id(read('reply-210.csv'))
+    require(set(a210)=={'2802-02','2751-02'}==set(by_id(read('release-additions-210.csv'))) and all(catalog[k]['存本SHA256']==r['选本SHA256']for k,r in a210.items()),'210署名分选')
+    require(len(read('chapters-210.csv'))==2 and sum(int(x['非空白字符'])for x in read('chapters-210.csv'))==3212,'210分件')
+    require(len(read('positions-210.csv'))==26 and len(read('echoes-210.csv'))==18 and sum(int(x['连续归一字数'])for x in read('echoes-210.csv'))==777,'210回帖原位')
+    require(set(by_id(read('queue-210.csv')))==set(by_id(read('queue-209.csv'))) and len(read('queue-210.csv'))==59,'210待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
