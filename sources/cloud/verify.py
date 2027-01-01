@@ -6111,6 +6111,13 @@ def main():
             {'2159','2178','2218','2435','2625','2654','2804'},'118查图')
     require(len(gallery)==61 and len({r['文件名SHA256'] for r in gallery})==55 and all(re.fullmatch('[a-f0-9]{64}',r['文件名SHA256']) for r in gallery),'118图位')
     require(all(x['版本指纹']==q116[k]['版本指纹'] and x['底稿范围']==q116[k]['底稿范围'] for k,x in q118.items()),'118保留选本')
+    ledger=by_id(read('ledger-119.csv'))
+    require(Counter(x['项目音频'] for x in ledger.values())=={'是':249,'部分':7},'119音频范围')
+    require(all(x['选本SHA256']==catalog[k]['存本SHA256'] and x['核对日']=='2027-01-01' for k,x in ledger.items()),'119选本')
+    scope119=by_id(read('scope-119.csv'))
+    require(set(scope119)==set(scope117) and {k for k,x in scope119.items() if x!=scope117[k]}=={'S0856'},'119转载范围')
+    require(scope119['S0856']['署名']==catalog['S0856']['署名']=='汪涵（东莞义士转帖）' and scope119['S0856']['依据分类']=='原答明确禁止转载','119署名')
+    require(len(read('search-119.csv'))==9,'119查档')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
