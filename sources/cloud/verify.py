@@ -642,6 +642,12 @@ def main():
             require(r['整理字符']=='186305' and checks[k]['正篇覆盖']=='28',k)
         require(r['归一SHA256']==checks[k]['归一SHA256'] and r['整理SHA256']==catalog[k]['存本SHA256'],k)
         editions[k]=r
+    e117=by_id(read('editions-117.csv'))
+    require(set(e117)=={'S0722'} and 'S0722' not in editions,'117版本')
+    for k,r in e117.items():
+        require(r['基线SHA256']==checks[k]['原存本SHA256']==r['整理SHA256']==catalog[k]['存本SHA256'],k)
+        require(r['归一SHA256']==checks[k]['归一SHA256'] and r['整理字符']=='3312',k)
+        editions[k]=r
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -6077,6 +6083,19 @@ def main():
     require([len(read(t+'-116.csv'))for t in ['memoirs','memoirs-annex','memoirs-project','memoirs-witnesses','pointers']]==[47,2,14,16,12],'116证据')
     m153,=[x for x in read('memoirs-116.csv') if x['第3件行']=='153']
     require(m153['原行SHA256']==m153['排印校读SHA256']==m153['试校SHA256'],'153保留原字')
+    batch=by_id(read('review-117.csv'))
+    rel117=by_id(read('release-additions-117.csv'))
+    require(set(batch)==set(rel117)==set(e117) and batch['S0722']['分类']=='A','117核准')
+    scope117=by_id(read('scope-117.csv'))
+    require(set(scope117)==set(scope115)|set(rel117),'117转载范围')
+    for k,x in rel117.items():
+        require(x['选本SHA256']==batch[k]['存本SHA256']==scope117[k]['选本SHA256'] and x['公开范围']=='仅公开书目',k)
+    ch=read('chapters-117.csv')
+    require(len(ch)==1 and not read('annex-117.csv') and ch[0]['SHA256']==batch['S0722']['存本SHA256'],'117一件')
+    require(ch[0]['非空白字符']=='3312' and ch[0]['止行']=='93' and len(read('names-117.csv'))==12,'117字数')
+    para=read('fenghuang-paragraphs-117.csv')
+    require([int(r['原帖段序']) for r in para]==[i for i in range(1,49)if i not in (8,46)] and [int(r['整理行']) for r in para]==list(range(3,94,2)),'117段序')
+    require([r['原帖段序']for r in para if r['原段SHA256']!=r['转存段SHA256']]==['48'],'117末署')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
@@ -6089,11 +6108,12 @@ def main():
             if name in ('leads-008.csv','leads-009.csv','leads-010.csv','leads-011.csv','leads-012.csv','leads-013.csv','leads-014.csv','leads-015.csv','leads-016.csv','leads-017.csv','leads-018.csv'):
                 require(x['原帖']==catalog[k]['来源'] and x['作品']==catalog[k]['作品'],k)
     refs['S0631'].append('chapters.csv')
+    refs['S0722'].append('review-117.csv')
     refs['S0033'].append('lushun-positions-115.csv')
     for k,x in progress.items():
         require(x['类别']==catalog[k]['分类'] and x['作品']==catalog[k]['作品'],k)
         require(x['证据表']==('、'.join(refs[k]) or 'leads.md'),k)
-        state='已取连载两版' if k=='S0033' else '仅取得已制旧版' if k=='S0631' else '有专项核查记录' if refs[k] else '题录初筛'
+        state='已取完篇并核准' if k=='S0722' else '已取连载两版' if k=='S0033' else '仅取得已制旧版' if k=='S0631' else '有专项核查记录' if refs[k] else '题录初筛'
         require(x['进度']==state,k)
     print(len(catalog), Counter(x['分类'] for x in catalog.values()), '未取',len(pending))
 

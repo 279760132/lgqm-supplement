@@ -1497,3 +1497,7 @@ S0261第七件重段首遍另存，后续旧行号减16。旧稿与原分件未�
 ## 116 · [回忆录与旧资料集](review-116.md)
 
 [第三件三版](memoirs-text-116.csv) · [逐行核查](memoirs-116.csv) · [五段](memoirs-parts-116.csv) · [两件附录](memoirs-annex-116.csv)。母稿及指纹不变。
+
+## 117 · [凤凰山庄短篇](review-117.md)
+
+[两版46段](fenghuang-paragraphs-117.csv)差异仅在末署空格，按原帖保留。[版本](editions-117.csv)　8da427f139f7ba400a008305f3288092c91ae1b3f1f47685ad370df455659fbc
