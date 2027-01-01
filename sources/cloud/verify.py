@@ -6644,6 +6644,11 @@ def main():
     r206=read('receipts-206.csv')
     require(len(r206)==25 and len({x['编号']for x in r206})==20 and sum(x['结果']=='已取公开快照'for x in r206)==2,'206回执')
     require(set(by_id(read('queue-206.csv')))==set(q205)|{'S0054'},'206待核')
+    a207=by_id(read('branches-207.csv'))
+    require(len(a207)==5 and set(a207)==set(by_id(read('release-additions-207.csv'))) and all(catalog[k]['存本SHA256']==r['选本SHA256']for k,r in a207.items()),'207分选')
+    require(len(read('chapters-207.csv'))==5 and sum(int(x['非空白字符'])for x in read('chapters-207.csv'))==1041,'207分件')
+    require({k for k in a207 if int(checks[k]['正篇覆盖'])}=={'S0832-02','S0832-03','S0832-04'},'207正篇对照')
+    require(set(by_id(read('queue-207.csv')))==set(by_id(read('queue-206.csv'))),'207待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
