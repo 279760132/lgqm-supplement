@@ -6804,6 +6804,8 @@ def main():
     require(set(by_id(read('queue-240.csv')))==set(by_id(read('queue-239.csv'))),'240待核')
     require(set(by_id(read('queue-241.csv')))==set(by_id(read('queue-240.csv'))),'241待核')
     require(len(read('cannery-map-241.csv'))==38 and len(read('cannery-gaps-241.csv'))==6,'241章节及边界')
+    require(set(by_id(read('queue-242.csv')))==set(by_id(read('queue-241.csv'))),'242待核')
+    require(sum(int(x['非空白字符'])for x in read('cavalry-242.csv'))==42154 and len(read('cavalry-242.csv'))==16,'242卷界')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
