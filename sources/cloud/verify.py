@@ -6743,6 +6743,10 @@ def main():
     require(e225['编号']=='2455' and e225['整理SHA256']==catalog['2455']['存本SHA256']==by_id(read('editions-012.csv'))['2455']['整理SHA256'] and catalog['2455']['分类']=='A','225选本')
     require(set(by_id(read('queue-225.csv')))==set(by_id(read('queue-224.csv'))),'225待核')
     require(len(read('chapters-225.csv'))==21 and len(read('annex-225.csv'))==0,'225分件')
+    e226,=read('editions-226.csv')
+    require(e226['编号']=='S0054' and e226['整理SHA256']==catalog['S0054']['存本SHA256']==by_id(read('editions-206.csv'))['S0054']['整理SHA256'] and catalog['S0054']['分类']=='A','226选本')
+    require(set(by_id(read('queue-226.csv')))==set(by_id(read('queue-225.csv'))) - {'S0054'},'226待核')
+    require(len(read('chapters-226.csv'))==2 and len(read('annex-226.csv'))==2,'226分件')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
@@ -6785,10 +6789,11 @@ def main():
     refs['S0060'].append('review-222.csv')
     for k in {x['编号']for x in r224}&original:refs[k].append('receipts-224.csv')
     refs['S0237'].append('review-224.csv')
+    refs['S0054'].append('review-226.csv')
     for k,x in progress.items():
         require(x['类别']==catalog[k]['分类'] and x['作品']==catalog[k]['作品'],k)
         require(x['证据表']==('、'.join(refs[k]) or 'leads.md'),k)
-        state='已取部分缺章' if k=='S0052' else '已取旧页连载' if k in ('S0095','S0157','S0214') or k in e122 or k in e138 or k in e142 or k=='S0555' or k in e148 or k in ('S0465','S0005') else '已取完篇待校' if k in ['S0724','S0054'] else '已取完篇并核准' if k in ('S0722','S0060','S0237') else '已取连载两版' if k=='S0033' else '仅取得已制旧版' if k=='S0631' else '有专项核查记录' if refs[k] else '题录初筛'
+        state='已取部分缺章' if k=='S0052' else '已取旧页连载' if k in ('S0095','S0157','S0214') or k in e122 or k in e138 or k in e142 or k=='S0555' or k in e148 or k in ('S0465','S0005') else '已取完篇待校' if k=='S0724' else '已取完篇并核准' if k in ('S0722','S0060','S0237','S0054') else '已取连载两版' if k=='S0033' else '仅取得已制旧版' if k=='S0631' else '有专项核查记录' if refs[k] else '题录初筛'
         require(x['进度']==state,k)
     print(len(catalog), Counter(x['分类'] for x in catalog.values()), '未取',len(pending))
 
