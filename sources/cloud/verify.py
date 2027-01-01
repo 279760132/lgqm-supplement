@@ -6624,6 +6624,11 @@ def main():
     require(Counter(r['编号']for r in read('chapters-203.csv'))=={'2338':1,'2427':1,'2673':7},'203分件')
     q203=by_id(read('queue-203.csv'))
     require(set(q203)==set(q202) and {k for k in q203 if q203[k]['底稿依据']!=q202[k]['底稿依据']}=={'2294'},'203待核')
+    q204=by_id(read('queue-204.csv'))
+    require(set(q204)==set(q203) and len(q204)==58,'204待核')
+    x204,=read('release-additions-204.csv')
+    require(x204['编号']=='2477-02' and x204['选本SHA256']==catalog['2477-02']['存本SHA256'] and x204['依据分类']=='项目负责人确认作者已授权转载','204转载')
+    require(len(read('sweets-204.csv'))==5 and int(read('chapters-204.csv')[0]['非空白字符'])==138,'204定位')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
