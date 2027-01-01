@@ -7023,6 +7023,10 @@ def main():
     require(e301['编号']=='S0929' and e301['整理SHA256']==catalog['S0929']['存本SHA256'],'301博铺')
     require(len(read('chapters-301.csv'))==1 and len(read('port-project-301.csv'))==162,'301明细')
     require(set(by_id(read('queue-301.csv')))==set(by_id(read('queue-300.csv'))),'301待核')
+    e302=by_id(read('editions-302.csv'))
+    require(set(e302)=={'S0930','S0931','S0932'} and all(x['整理SHA256']==catalog[k]['存本SHA256']for k,x in e302.items()),'302三组回帖')
+    require(len(read('dispatch-posts-302.csv'))==8 and len(read('chapters-302.csv'))==6 and len(read('dispatch-project-302.csv'))==3,'302对照')
+    require(set(by_id(read('queue-302.csv')))==set(by_id(read('queue-301.csv'))),'302待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
