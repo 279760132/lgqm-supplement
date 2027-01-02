@@ -7227,6 +7227,9 @@ def main():
     require(by_id(read('editions-372.csv'))['S0960']['整理SHA256']==catalog['S0960']['存本SHA256'],'372版本')
     require([len(read('voyage-'+f+'-372.csv'))for f in ('lines','posts','author','project')]==[1,8,4,126],'372原位')
     require(set(by_id(read('queue-372.csv')))==set(by_id(read('queue-371.csv'))),'372待核')
+    require(by_id(read('editions-373.csv'))['N0004-04']['整理SHA256']==catalog['N0004-04']['存本SHA256'],'373版本')
+    require([len(read('work-'+x+'-373.csv')) for x in ('sources','quotes','project')]==[8,25,19],'373原位及校订')
+    require(set(by_id(read('queue-373.csv')))==set(by_id(read('queue-372.csv'))),'373待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
