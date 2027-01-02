@@ -7135,6 +7135,9 @@ def main():
     require(len(read('shengjing-posts-335.csv'))==21 and len(read('shengjing-lines-335.csv'))==68,'335盛京逐行')
     require(set(by_id(read('queue-336.csv')))==set(by_id(read('queue-335.csv'))),'336待核')
     require(len(read('senses-336.csv'))==8 and len(read('evidence-336.csv'))==34,'336姓名与双星')
+    require(by_id(read('editions-337.csv'))['S0947']['整理SHA256']==catalog['S0947']['存本SHA256'],'337版本')
+    require(len(read('field-lines-337.csv'))==6 and len(read('field-posts-337.csv'))==7 and len(read('field-project-337.csv'))==164,'337原位')
+    require(set(by_id(read('queue-337.csv')))==set(by_id(read('queue-336.csv'))),'337待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
