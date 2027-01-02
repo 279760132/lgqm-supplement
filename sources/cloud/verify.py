@@ -7101,6 +7101,9 @@ def main():
     require(len(read('monologue-lines-323.csv'))==22 and len(read('monologue-posts-323.csv'))==5,'323程程独白')
     require(set(by_id(read('queue-324.csv')))==set(by_id(read('queue-323.csv')))-{'S0775'},'324待核')
     require(len(read('interview-324.csv'))==1 and len(read('chapters-324.csv'))==2,'324问答与校记')
+    require(by_id(read('editions-325.csv'))['2637-02']['整理SHA256']==catalog['2637-02']['存本SHA256'],'325版本')
+    require(len(read('ship-lines-325.csv'))==139 and len(read('chapters-325.csv'))==2 and len(read('ship-project-325.csv'))==17,'325逐段')
+    require(set(by_id(read('queue-325.csv')))==set(by_id(read('queue-324.csv'))),'325待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
