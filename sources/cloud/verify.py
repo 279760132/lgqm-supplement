@@ -7177,6 +7177,8 @@ def main():
     require(len(read('serial-ends-350.csv'))==7 and len(read('serial-parts-350.csv'))==71 and len(read('receipts-350.csv'))==23,'350分件与回执')
     require(set(by_id(read('queue-351.csv')))==set(by_id(read('queue-350.csv'))),'351待核')
     require(len(read('chapter-pages-351.csv'))==42 and len(read('branches-351.csv'))==4 and len(read('receipts-351.csv'))==13,'351复核')
+    require(set(by_id(read('queue-352.csv')))==set(by_id(read('queue-351.csv'))),'352待核')
+    require(len(read('jidong-352.csv'))==16 and len(read('lwe-352.csv'))==4 and len(read('readings-352.csv'))==3,'352备校及证据')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
