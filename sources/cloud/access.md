@@ -786,3 +786,7 @@ S0443、2435、S0308的原址未返回快照。2654两处、2178及2218各一处
 ## 312 · 起点历史目录
 
 [九个查询](voyage-access-312.csv)。作者页、目录和五个章节页可查，五个章节的文字资源均未取得。现站规则页返回202及脚本提示，未请求现站正文。
+
+## 331 · 2027-01-02 复查入口
+
+[官坛规则](https://lgqmonline.top/robots.txt)对 ChatGPT-User 和 GPTBot 均为全站禁止，未请求原站帖子。仅用九辑、040与原有21205提取稿复核两帖。[灰机规则](https://lgqm.huijiwiki.com/robots.txt)返回403，[Caho规则](https://caho.ringoer.com/robots.txt)返回503。入口测试不计单篇取稿。

@@ -7120,6 +7120,9 @@ def main():
     require(set(by_id(read('queue-330.csv')))==set(by_id(read('queue-329.csv'))),'330待核')
     require(len(read('sisters-segments-330.csv'))==15 and len(read('sisters-differences-330.csv'))==8 and len(read('sisters-variants-330.csv'))==7,'330分件')
     require(by_id(read('review-330.csv'))['2506']['原选本SHA256']==catalog['2506']['存本SHA256'],'330保留选本')
+    require(set(by_id(read('queue-331.csv')))==set(by_id(read('queue-330.csv'))),'331待核')
+    require(len(read('taihang-lines-331.csv'))==88 and len(read('taihang-compare-331.csv'))==58,'331逐段与同署')
+    require(by_id(read('editions-331.csv'))['S0098-E']['整理SHA256']==catalog['S0098-E']['存本SHA256'],'331选本')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
