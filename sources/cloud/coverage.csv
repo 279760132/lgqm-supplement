@@ -34,7 +34,7 @@ S0052,商山洛水,C,已取部分缺章,leads-014.csv、receipts-206.csv、revie
 S0053,坂上之云（临高启明版）,E,有专项核查记录,leads-014.csv、receipts-206.csv
 S0054,髡事志异之《澳洲尸妓》,A,已取完篇并核准,leads-012.csv、receipts-206.csv、review-206.csv、review-226.csv
 S0055,王琦材传-澳送帝国航空业奠基人,E,有专项核查记录,leads-013.csv、receipts-211.csv
-S0056,铁马启明,E,有专项核查记录,leads-013.csv、receipts-211.csv
+S0056,铁马启明,E,有专项核查记录,leads-013.csv、receipts-211.csv、receipts-457.csv
 S0057,澳宋大调查,E,有专项核查记录,leads-008.csv、receipts-211.csv
 S0058,朝闻道夕死可矣 - 科学篇,E,有专项核查记录,leads-014.csv、receipts-211.csv
 S0059,灰界门,E,有专项核查记录,leads-014.csv、receipts-211.csv
@@ -162,7 +162,7 @@ S0245,海气故事,E,有专项核查记录,leads-016.csv、receipts-224.csv
 S0246,我来，我见，我征服,E,有专项核查记录,leads-012.csv、receipts-224.csv
 S0247,宽永十五年 九州攻略篇,E,有专项核查记录,leads-016.csv、receipts-224.csv
 S0248,统治吧！元老院,E,有专项核查记录,leads-016.csv、receipts-224.csv
-S0249,晟元老在江南,E,有专项核查记录,leads-013.csv、receipts-224.csv
+S0249,晟元老在江南,E,有专项核查记录,leads-013.csv、receipts-224.csv、receipts-457.csv
 S0250,罪恶临高,E,有专项核查记录,leads-016.csv、receipts-224.csv
 S0251,海一般的关怀之——鳗鱼饭二三事,E,有专项核查记录,leads-016.csv、receipts-224.csv
 S0252,永不消逝的电波,E,有专项核查记录,evidence-003.csv、directory-135.csv、directory-219.csv、receipts-224.csv
@@ -226,7 +226,7 @@ S0333,文德嗣和李丝雅,E,有专项核查记录,leads-006.csv、receipts-228
 S0334,帝国的余晖,E,有专项核查记录,leads-010.csv、directory-135.csv、receipts-232.csv
 S0335,东莞计生办---乐老二治理东莞之计划生育,E,有专项核查记录,leads-006.csv、receipts-228.csv
 S0337,京盐南调---乐老二在北洋公司,E,有专项核查记录,leads-006.csv、receipts-228.csv
-S0338,错错令,E,有专项核查记录,leads-013.csv、receipts-232.csv
+S0338,错错令,E,有专项核查记录,leads-013.csv、receipts-232.csv、receipts-457.csv
 S0339,大理寺前的婚礼,E,有专项核查记录,leads-011.csv、receipts-232.csv
 S0340,广州启明1636（湄公河三角洲大开发）,E,有专项核查记录,leads-017.csv、receipts-232.csv
 S0341,牛顿推广澳式英语·牛顿日记,E,有专项核查记录,leads-017.csv、receipts-232.csv
@@ -275,7 +275,7 @@ S0397,海砂浮沉录,E,有专项核查记录,evidence-003.csv、leads-009.csv�
 S0398,诗里亚二期工程,E,有专项核查记录,leads-017.csv、receipts-189.csv
 S0399,兰芳共和国的诞生,E,有专项核查记录,leads-017.csv、receipts-238.csv、receipts-425.csv
 S0403,自行车和人力三轮的诞生,E,有专项核查记录,leads-017.csv、receipts-238.csv
-S0406,海上牧野,E,有专项核查记录,leads-013.csv、receipts-238.csv
+S0406,海上牧野,E,有专项核查记录,leads-013.csv、receipts-238.csv、receipts-457.csv
 S0408,熊的故事,E,有专项核查记录,leads-011.csv、receipts-238.csv
 S0411,临高爱情故事,E,有专项核查记录,leads-011.csv、receipts-238.csv
 S0414,此去临高求真铁,E,有专项核查记录,leads-017.csv、receipts-238.csv
@@ -294,7 +294,7 @@ S0447,儋州纺车风波,E,有专项核查记录,leads-006.csv、receipts-228.cs
 S0448,儋州丈田---乐老二在儋州林场,E,有专项核查记录,leads-006.csv、receipts-228.csv
 S0449,多尔衮三打魏爱文,E,有专项核查记录,leads-012.csv、receipts-238.csv
 S0450,启程于1635,E,有专项核查记录,leads-017.csv、receipts-238.csv
-S0452,黑色黄金,E,有专项核查记录,leads-011.csv、receipts-240.csv、receipts-243.csv
+S0452,黑色黄金,E,有专项核查记录,leads-011.csv、receipts-240.csv、receipts-243.csv、receipts-457.csv
 S0454,“血月事件”崔汉唐的登场,E,有专项核查记录,leads-017.csv、directory-135.csv、directory-219.csv、receipts-240.csv
 S0455,桂林攻略,E,有专项核查记录,leads-017.csv、receipts-238.csv
 S0457,暴风雪行动,E,有专项核查记录,leads-017.csv、receipts-240.csv
@@ -426,7 +426,7 @@ S0612,挣扎,E,有专项核查记录,leads-016.csv、receipts-254.csv
 S0613,粤东战役,E,有专项核查记录,leads-018.csv、receipts-254.csv
 S0614,山巅之城,E,有专项核查记录,leads-011.csv、receipts-254.csv
 S0616,临起高明——假如500废被提前抓获……,E,有专项核查记录,leads-018.csv、receipts-254.csv
-S0617,邢二杂谈,E,有专项核查记录,leads-012.csv、receipts-254.csv、receipts-259.csv
+S0617,邢二杂谈,E,有专项核查记录,leads-012.csv、receipts-254.csv、receipts-259.csv、receipts-457.csv
 S0618,自古以来北风凛冽,E,有专项核查记录,leads-018.csv、receipts-254.csv
 S0619,兽医安化生,E,有专项核查记录,leads-018.csv、receipts-254.csv
 S0620,临高追凶,E,有专项核查记录,leads-018.csv、receipts-254.csv
@@ -469,7 +469,7 @@ S0680,元老院会议记录,E,有专项核查记录,leads-011.csv、receipts-449
 S0681,文德嗣穿越到D日之后的100年了,E,有专项核查记录,tieba-003.csv、evidence-003.csv、leads-008.csv
 S0682,续航1628,E,有专项核查记录,tieba-003.csv、evidence-003.csv、voyage-access-312.csv
 S0684,逐浪者,E,有专项核查记录,tieba-003.csv、evidence-003.csv、leads-008.csv
-S0686,到底谁出的悬赏？,E,有专项核查记录,tieba-003.csv、receipts-285.csv
+S0686,到底谁出的悬赏？,E,有专项核查记录,tieba-003.csv、receipts-285.csv、receipts-457.csv
 S0687,元老的私人订购,E,有专项核查记录,tieba-003.csv
 S0688,DOS（德嗣）与Linux（李丝雅）与Windows（文德嗣）,E,有专项核查记录,tieba-003.csv
 S0689,田横的故事,E,有专项核查记录,tieba-003.csv
