@@ -7125,6 +7125,9 @@ def main():
     require(by_id(read('editions-331.csv'))['S0098-E']['整理SHA256']==catalog['S0098-E']['存本SHA256'],'331选本')
     require(set(by_id(read('queue-332.csv')))==set(by_id(read('queue-331.csv'))),'332待核')
     require(len(read('terms-332.csv'))==9 and len(read('context-332.csv'))==31,'332备校字位')
+    require(by_id(read('editions-333.csv'))['2233-06']['整理SHA256']==catalog['2233-06']['存本SHA256'],'333版本')
+    require(len(read('loan-lines-333.csv'))==31 and len(read('loan-project-333.csv'))==18,'333逐段')
+    require(set(by_id(read('queue-333.csv')))==set(by_id(read('queue-332.csv'))),'333待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
