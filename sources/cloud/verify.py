@@ -7239,6 +7239,8 @@ def main():
     require(set(by_id(read('queue-376.csv')))==set(by_id(read('queue-375.csv'))),'376待核')
     require(set(by_id(read('queue-377.csv')))==set(by_id(read('queue-376.csv'))),'377待核')
     require(len(read('signals-377.csv'))==82 and len(read('receipts-377.csv'))==4,'377发文与查档')
+    require(set(by_id(read('queue-378.csv')))==set(by_id(read('queue-377.csv'))),'378待核')
+    require([len(read('ezo'+x+'-378.csv')) for x in ('parts','scenes','trials')]==[40,16,3] and len(read('receipts-378.csv'))==10,'378发文与试校')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
