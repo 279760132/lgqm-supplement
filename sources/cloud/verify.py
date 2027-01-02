@@ -7297,6 +7297,12 @@ def main():
     require(all(x['整理SHA256']==catalog[x['编号']]['存本SHA256']for x in read('editions-400.csv')),'400指纹')
     require([len(read('sketches-'+x+'-400.csv'))for x in ('posts','lines','audio')]==[4,4,2],'400行界')
     require(set(by_id(read('queue-400.csv')))==set(by_id(read('queue-399.csv'))),'400待核')
+    require(set(by_id(read('queue-401.csv')))==set(by_id(read('queue-400.csv'))),'401待核')
+    e401,=read('editions-401.csv')
+    require(e401['编号']=='2178-05' and e401['整理SHA256']==catalog['2178-05']['存本SHA256'],'401选本')
+    v401=read('stories-coverage-401.csv')
+    require(len(v401)==95 and sum(bool(x['选本'])for x in v401)==78 and sum(x['选本']=='2178-05'for x in v401)==6,'401分选')
+    require(len(read('chapters-401.csv'))==6 and sum(int(x['非空白字符'])for x in read('chapters-401.csv'))==455,'401分章')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
