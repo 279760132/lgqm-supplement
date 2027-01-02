@@ -7475,6 +7475,9 @@ def main():
     require(len(read('chapters-463.csv'))==1 and len(read('annex-463.csv'))==1 and len(read('oration-punctuation-463.csv'))==2,'463依据')
     require(set(by_id(read('queue-464.csv')))==set(by_id(read('queue-463.csv'))),'464待核')
     require(len(read('chapters-464.csv'))==1 and by_id(read('editions-464.csv'))['2098']['整理SHA256']==catalog['2098']['存本SHA256'] and checks['2098']['原存本SHA256']==catalog['2098']['存本SHA256'],'464分件')
+    require(by_id(read('editions-465.csv'))['S0971']['整理SHA256']==catalog['S0971']['存本SHA256'],'465选本')
+    require(len(read('sendoff-lines-465.csv'))==2 and len(read('sendoff-posts-465.csv'))==3 and len(read('sendoff-compare-465.csv'))==6,'465原位')
+    require(set(by_id(read('queue-465.csv')))==set(by_id(read('queue-464.csv'))),'465待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
