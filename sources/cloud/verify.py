@@ -7047,6 +7047,8 @@ def main():
     require(set(e309)=={'S0933','S0934','S0935'} and all(x['整理SHA256']==catalog[k]['存本SHA256']for k,x in e309.items()),'309三组回帖')
     require(len(read('dispatch-posts-309.csv'))==3 and len(read('chapters-309.csv'))==3 and len(read('dispatch-project-309.csv'))==27,'309对照')
     require(set(by_id(read('queue-309.csv')))==set(by_id(read('queue-308.csv'))),'309待核')
+    require(set(by_id(read('queue-310.csv')))==set(by_id(read('queue-309.csv'))),'310待核')
+    require(len(read('chapters-310.csv'))==9 and catalog['S0936']['分类']=='G' and catalog['S0670']['分类']=='A','310八景及梧州')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
