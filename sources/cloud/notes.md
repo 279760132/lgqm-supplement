@@ -2923,3 +2923,7 @@ canius《统治江南后的帝国新秩序》一封4,499字，据灰机目录第
 ## 472 · [焚楼·主线](review-472.md)
 
 fsb《焚楼》主线分存25章87,250字。 基线 SHA-256 099a9d7e71db00e14db9b7e2df3ba8585d9d2438246025aadfd66eaed6b85844，整理稿 SHA-256 01c81a9ac0d72c83e02e7e749960c8dc8be5caaef449e9057b8ddaeb2be065b8。
+
+## 473 · [香港海军士官学校纪实·第三部分](review-473.md)
+
+丘八秀才 / huazai8117050《香港海军士官学校纪实》第三部分存34件59,254字，据原帖补阅兵段195字。 基线 SHA-256 d8d9d2a0491dacab44e98d43dcb98c3aeafc6c86a8cdc8c6aaf4806df6b1a3b9，整理稿 SHA-256 c6ce91ec3eb84a3436645a65553ca253dc6d2a8710792c8fa325a2e55f858f72。
