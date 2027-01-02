@@ -7345,6 +7345,8 @@ def main():
     require([len(read(x+'-416.csv')) for x in ('chapters','petition-lines','petition-compare','petition-receipts','petition-posts')]==[1,48,5,7,13],'416章及附表')
     require(set(by_id(read('queue-417.csv')))==set(by_id(read('queue-416.csv'))),'417待核')
     require([len(read(x+'-417.csv'))for x in ['receipts', 'pages']]==[17, 37],'417核稿')
+    require(set(by_id(read('queue-418.csv')))==set(by_id(read('queue-417.csv'))),'418待核')
+    require([len(read(x+'-418.csv'))for x in ['vanka', 'vanka-cross', 'vanka-trials']]==[27, 38, 4],'418核稿')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
