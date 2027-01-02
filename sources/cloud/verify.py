@@ -7210,6 +7210,9 @@ def main():
     require(len(read('hai-spellings-364.csv'))==55 and len(read('hai-trials-364.csv'))==3 and len(read('receipts-364.csv'))==12,'364异写与查档')
     require(set(by_id(read('queue-365.csv')))==set(by_id(read('queue-364.csv'))),'365待核')
     require([len(read(part+'-365.csv')) for part in ('figures','ratios','positions')]==[5,25,22],'365原图')
+    require(by_id(read('editions-366.csv'))['S0959']['整理SHA256']==catalog['S0959']['存本SHA256'],'366版本')
+    require(len(read('fruit-lines-366.csv'))==7 and len(read('fruit-posts-366.csv'))==15 and len(read('fruit-project-366.csv'))==15,'366原位')
+    require(set(by_id(read('queue-366.csv')))==set(by_id(read('queue-365.csv'))),'366待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))

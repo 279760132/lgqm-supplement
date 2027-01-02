@@ -1,0 +1,8 @@
+﻿编号,发文号,北朝行,镜像行,选本行,非空白字符,位置SHA256,校记,来源
+S0959,9317404,122,120,1,19,10e7f187198922265735a3b93f49c8f3970654c791ce0f756873ea19e84fee07,误带，镜像在D后多一空格,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/676892.md#L122-L122
+S0959,9317404,124,122,3,39,d1439d8d89a3d697342357b6b14788cd1b00e958074c02a0540d1d3f03574a64,发现，D+n保留不定数，镜像在n后多一空格,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/676892.md#L124-L124
+S0959,9317404,126,124,5,40,830cc16bc5151e2590d52557aaa79219d92ab51d47217fbda810e9558b613154,命名，第26字起“红龙果”原样，勿据旧稿互换品种,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/676892.md#L126-L126
+S0959,9317404,128,126,7,31,7475a23d70457f2d888ebf982e42916585238da543b029a66e697665658eff20,特供及远销，第11字起“规划民”原样,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/676892.md#L128-L128
+S0959,9317404,130,128,9,55,c1cf26f9b70e6a6fe741ebeb75cfaa6f03421c2fd0cce867c4da986ad693f9e4,私下说法，第44字“仍”疑同音误写，未改,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/676892.md#L130-L130
+S0959,9317404,132,130,11,23,fb6edfdab523cfc9949d230db015e091ebdc6670e5d57017a00ac18f9b64fa9a,公开说法,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/676892.md#L132-L132
+S0959,9317404,134,132,13,18,9a6a151b3adf59f09cb9dd3ff070ee3173f30e0676651602f878e116d7fddd1c,两人反应，篇末,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/676892.md#L134-L134
