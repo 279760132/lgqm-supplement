@@ -771,6 +771,9 @@ def main():
     e504,=read('editions-504.csv')
     require(e504['编号']=='2599' and e504['基线SHA256']==checks['2599']['原存本SHA256'] and e504['整理SHA256']==catalog['2599']['存本SHA256'] and e504['整理字符']=='40896','504分段稿')
     editions['2599']=e504
+    e508,=read('editions-508.csv')
+    require(e508['编号']=='N0026' and e508['基线SHA256']==checks['N0026']['原存本SHA256']==by_id(read('release-033.csv'))['N0026']['选本SHA256'] and e508['整理SHA256']==catalog['N0026']['存本SHA256'],'508校字')
+    editions['N0026']=e508
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -1711,7 +1714,7 @@ def main():
         more=[q for q in aux23 if q['编号']==k]
         require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
         require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
-        require(x['存本SHA256']==(new24[k]['基线SHA256'] if k=='S0783' else (e44[k]['基线SHA256'] if k in ['2516'] else (e54[k]['基线SHA256'] if k in ['2594'] else (e55[k]['基线SHA256'] if k=='2229' else catalog[k]['存本SHA256'])))) and x['署名']==catalog[k]['署名'],k)
+        require(x['存本SHA256']==(new24[k]['基线SHA256'] if k=='S0783' else (e44[k]['基线SHA256'] if k in ['2516'] else (e54[k]['基线SHA256'] if k in ['2594'] else (e55[k]['基线SHA256'] if k=='2229' else e508['基线SHA256'] if k=='N0026' else catalog[k]['存本SHA256'])))) and x['署名']==catalog[k]['署名'],k)
         start=1
         for group in (sub,more):
             for i,q in enumerate(group,1):
@@ -7628,6 +7631,9 @@ def main():
     require(set(by_id(read('queue-507.csv')))==set(by_id(read('queue-506.csv'))),'507待核')
     require(read('chapters-507.csv')==[x for x in read('chapters-028.csv') if x['编号']=='2815'] and len(read('overlap-507.csv'))==4,'507对照')
     require(by_id(read('editions-507.csv'))['2815']['整理SHA256']==catalog['2815']['存本SHA256']==by_id(read('review-028.csv'))['2815']['存本SHA256'],'507版本')
+    require(set(by_id(read('queue-508.csv')))==set(by_id(read('queue-507.csv'))),'508待核')
+    require([len(read(x+'-508.csv')) for x in ['chapters','annex','fish-excluded','fish-posts','fish-lines','receipts','search']]==[2,1,2,7,8,10,3],'508数量')
+    require([r['选本行']for r in read('fish-lines-508.csv')if r['原行SHA256']!=r['校后行SHA256']]==['9'],'508改一行')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
@@ -7730,6 +7736,7 @@ def main():
     refs['S0508'].append('review-503.csv')
     for r505 in read('review-505.csv'):
         if r505['编号'] in original:refs[r505['编号']].append('review-505.csv')
+    for key508 in sorted({r['编号'] for r in read('receipts-508.csv')} & original):refs[key508].append('receipts-508.csv')
     for k,x in progress.items():
         require(x['类别']==catalog[k]['分类'] and x['作品']==catalog[k]['作品'],k)
         require(x['证据表']==('、'.join(refs[k]) or 'leads.md'),k)
