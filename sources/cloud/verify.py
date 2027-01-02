@@ -7241,6 +7241,8 @@ def main():
     require(len(read('signals-377.csv'))==82 and len(read('receipts-377.csv'))==4,'377发文与查档')
     require(set(by_id(read('queue-378.csv')))==set(by_id(read('queue-377.csv'))),'378待核')
     require([len(read('ezo'+x+'-378.csv')) for x in ('parts','scenes','trials')]==[40,16,3] and len(read('receipts-378.csv'))==10,'378发文与试校')
+    require(set(by_id(read('queue-379.csv')))==set(by_id(read('queue-378.csv'))),'379待核')
+    require([len(read(x+'-379.csv')) for x in ('zoo-posts','zoo-variants')]==[20,6],'379动物园')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
