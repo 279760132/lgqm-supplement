@@ -7323,6 +7323,8 @@ def main():
     require([len(read(x+'-409.csv'))for x in ['night', 'night-files']]==[5, 3],'409核稿')
     require(set(by_id(read('queue-410.csv')))==set(by_id(read('queue-409.csv'))),'410待核')
     require([len(read(x+'-410.csv'))for x in ['flight', 'flight-archives']]==[4, 5],'410核稿')
+    require(set(by_id(read('queue-411.csv')))==set(by_id(read('queue-410.csv'))),'411待核')
+    require([len(read(x+'-411.csv'))for x in ['bunin', 'bunin-usage', 'bunin-trial']]==[12, 5, 1],'411核稿')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
