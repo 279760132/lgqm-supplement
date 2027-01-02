@@ -768,6 +768,9 @@ def main():
     e501=by_id(read('editions-501.csv'))['S0976']
     require(e501['基线SHA256']==checks['S0976']['原存本SHA256'] and e501['整理SHA256']==catalog['S0976']['存本SHA256'] and e501['基线字符']=='247' and e501['整理字符']=='246','501重字')
     editions['S0976']=e501
+    e504,=read('editions-504.csv')
+    require(e504['编号']=='2599' and e504['基线SHA256']==checks['2599']['原存本SHA256'] and e504['整理SHA256']==catalog['2599']['存本SHA256'] and e504['整理字符']=='40896','504分段稿')
+    editions['2599']=e504
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -1098,7 +1101,7 @@ def main():
     loc={}
     for k,n in expected.items():
         e=e11[k]
-        require(e['基线SHA256']==checks[k]['原存本SHA256'] and e['整理SHA256']==(e56[k]['基线SHA256'] if k=='2295' else e109[k]['基线SHA256'] if k=='S0102' else catalog[k]['存本SHA256']),k)
+        require(e['基线SHA256']==checks[k]['原存本SHA256'] and e['整理SHA256']==(e56[k]['基线SHA256'] if k=='2295' else e109[k]['基线SHA256'] if k=='S0102' else 'bbb792073cb1891994137dc621ffa5385f31394eea8a3200553aaab198c7a59e' if k=='2599' else catalog[k]['存本SHA256']),k)
         seq=[x for x in ch11 if x['编号']==k]
         require([int(x['顺序']) for x in seq]==list(range(1,n+1)),k)
         require(sum(int(x['整理字符'])for x in seq)==int(e['整理字符']),k)
@@ -7612,6 +7615,8 @@ def main():
     require([len(read(x+'-502.csv')) for x in ['chapters','overlap']]==[15,6],'502章及同文')
     require(set(by_id(read('queue-503.csv')))==set(by_id(read('queue-502.csv'))),'503待核')
     require(len(read('chapters-503.csv'))==7 and len(read('annex-503.csv'))==2 and by_id(read('editions-503.csv'))['S0508']==by_id(read('editions-142.csv'))['S0508'] and catalog['S0508']['存本SHA256']==read('editions-503.csv')[0]['整理SHA256'],'503沿用142全稿')
+    require(set(by_id(read('queue-504.csv')))==set(by_id(read('queue-503.csv')))-{'2599'},'504待核')
+    require([len(read(x+'-504.csv'))for x in ('chapters','zoo-posts','zoo-links','zoo-lines')]==[11,20,8,264],'504原帖及分章')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
