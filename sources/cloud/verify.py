@@ -7410,6 +7410,10 @@ def main():
     require(by_id(read('editions-442.csv'))['S0966']['整理SHA256']==catalog['S0966']['存本SHA256'],'442选本')
     require(len(read('walnut-lines-442.csv'))==21 and len(read('walnut-compare-442.csv'))==4,'442原位')
     require(set(by_id(read('queue-442.csv')))==set(by_id(read('queue-441.csv'))),'442待核')
+    require(set(by_id(read('queue-443.csv')))==set(by_id(read('queue-442.csv'))),'443待核')
+    e443,=read('editions-443.csv')
+    require(e443['编号']=='S0289-28' and e443['整理SHA256']==catalog['S0289-28']['存本SHA256'],'443选本')
+    require([len(read(x+'-443.csv')) for x in ['chapters','confession-lines','confession-coverage','confession-events','confession-readings','confession-receipts']]==[2,52,30,6,18,7],'443章及附表')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
