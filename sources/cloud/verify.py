@@ -7154,6 +7154,9 @@ def main():
     require(all(by_id(read('editions-342.csv'))[k]['整理SHA256']==catalog[k]['存本SHA256'] for k in ['S0952','S0953']),'342版本')
     require([len(read('voices-'+i+'-342.csv'))for i in ['lines','posts','project','edits']]==[9,10,40,2],'342原位')
     require(set(by_id(read('queue-342.csv')))==set(by_id(read('queue-341.csv'))),'342待核')
+    require(set(by_id(read('queue-343.csv')))==set(by_id(read('queue-342.csv'))),'343待核')
+    require(len(read('revisits-343.csv'))==21 and len(read('review-343.csv'))==9,'343查档')
+    require({x['发文号'] for x in read('replies-343.csv') if x['页号']=='3'}=={'532636072','532636251'},'343第三页')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
