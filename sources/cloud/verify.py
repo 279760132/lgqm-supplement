@@ -7621,6 +7621,10 @@ def main():
     require(len(by_id(read('trace-index-505.csv')))==505 and set(by_id(read('trace-index-505.csv')))==set(by_id(read('annex-count-505.csv'))),'505题名')
     require([len(read(x+'-505.csv'))for x in ('trace-lines','annex-find','receipts','search','review')]==[236,32,7,6,21],'505核查')
     require(sum(bool(x['同署名命中编号'])for x in read('annex-count-505.csv'))==10,'505署名')
+    require(set(by_id(read('queue-506.csv')))==set(by_id(read('queue-505.csv'))),'506待核')
+    e506,=read('editions-506.csv')
+    require(e506['编号']=='S0224-30' and e506['整理SHA256']==catalog['S0224-30']['存本SHA256'],'506选本')
+    require([len(read(x+'-506.csv')) for x in ['chapters','overlap']]==[9,5],'506章及同文')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
