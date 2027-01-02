@@ -744,6 +744,9 @@ def main():
     e462,=read('editions-462.csv')
     require(e462['编号']=='2311-02' and e462['基线SHA256']==checks['2311-02']['原存本SHA256'] and e462['整理SHA256']==catalog['2311-02']['存本SHA256'] and e462['整理字符']=='27061','462支线版本')
     editions['2311-02']=e462
+    e463,=read('editions-463.csv')
+    require(e463['编号']=='N0005-01' and e463['基线SHA256']==checks['N0005-01']['原存本SHA256'] and e463['整理SHA256']==catalog['N0005-01']['存本SHA256'] and e463['整理字符']=='2436','463讲演')
+    editions['N0005-01']=e463
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -7468,6 +7471,8 @@ def main():
     require(len(read('sail-posts-462.csv'))==18 and len(read('sail-lines-462.csv'))==64 and len(read('sail-edits-462.csv'))==11,'462发文')
     require(len(read('chapters-462.csv'))==4 and len(read('annex-462.csv'))==2 and len(read('sail-images-462.csv'))==2,'462支线')
     require(set(by_id(read('queue-462.csv')))==set(by_id(read('queue-461.csv'))),'462待核')
+    require(set(by_id(read('queue-463.csv')))==set(by_id(read('queue-462.csv')))-{'N0005-01'},'463讲演')
+    require(len(read('chapters-463.csv'))==1 and len(read('annex-463.csv'))==1 and len(read('oration-punctuation-463.csv'))==2,'463依据')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
