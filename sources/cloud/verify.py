@@ -7271,6 +7271,8 @@ def main():
     require(e390['编号']=='S0421-01' and e390['整理SHA256']==catalog['S0421-01']['存本SHA256'],'390选本')
     require([len(read('software-'+f+'-390.csv'))for f in ('lines','posts','receipts','compare')]==[10,7,7,8] and catalog['S0421']['分类']=='H','390核合')
     require(set(by_id(read('queue-390.csv')))==set(by_id(read('queue-389.csv'))),'390待核')
+    require(set(by_id(read('queue-391.csv')))==set(by_id(read('queue-390.csv'))),'391待核')
+    require([len(read(x+'-391.csv')) for x in ('doctor','doctor-trials')]==[23,10],'391神灯计划')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
