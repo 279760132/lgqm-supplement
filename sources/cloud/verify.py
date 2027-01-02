@@ -7287,6 +7287,8 @@ def main():
     require([len(read(x+'-395.csv'))for x in ('clock','scenes','characters','search','access')]==[17,10,7,7,7],'395行界和查证')
     require(set(by_id(read('queue-396.csv')))==set(by_id(read('queue-395.csv'))),'396待核')
     require([len(read(x+'-396.csv'))for x in ['islands', 'islands-trial']]==[8, 1],'396核稿')
+    require(set(by_id(read('queue-397.csv')))==set(by_id(read('queue-396.csv'))),'397待核')
+    require([len(read(x+'-397.csv'))for x in ['bonus-posts', 'bonus-lines', 'bonus-receipts']]==[10, 18, 7],'397核稿')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))

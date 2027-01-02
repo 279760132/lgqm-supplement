@@ -94,6 +94,8 @@ def section(k, entry, book, tag, parts, extras):
              f"选本 SHA-256　`{digest}`", '']
     if (root / 'text' / k / 'manuscript.txt').is_file():
         lines[4:4] = [f"[阅读完整正文](../text/{k}/manuscript.txt) · [分章阅读](../text/{k}/README.md)", '']
+    if (root / 'text' / k / 'bonus' / 'index.csv').is_file():
+        lines[4] = f"[主稿](../text/{k}/manuscript.txt) · [含番外的合读顺序](../text/{k}/README.md) · [番外与校记](../bonus-397.md)"
     links165 = [r for r in links_by_id165.get(k, ()) if r['选本SHA256'] == digest]
     if links165:
         lines.extend(['**旧页所列回链**　[出处与范围](../byline-165.md)', ''])
