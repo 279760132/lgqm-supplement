@@ -7313,6 +7313,8 @@ def main():
     require([len(read(x+'-405.csv'))for x in ['xinan-posts', 'chapters', 'xinan-changes', 'editions', 'award']]==[35, 20, 3, 1, 1],'405核稿')
     require(set(by_id(read('queue-406.csv')))==set(by_id(read('queue-405.csv'))),'406待核')
     require([len(read(x+'-406.csv'))for x in ['trade']]==[8],'406核稿')
+    require(set(by_id(read('queue-407.csv')))==set(by_id(read('queue-406.csv'))),'407待核')
+    require([len(read(x+'-407.csv'))for x in ['codes', 'codes-quotes']]==[7, 16],'407核稿')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
