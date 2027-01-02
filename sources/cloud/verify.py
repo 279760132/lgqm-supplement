@@ -7541,6 +7541,10 @@ def main():
     require(set(by_id(read('queue-484.csv')))==set(by_id(read('queue-483.csv'))),'484待核')
     require(set(by_id(read('queue-485.csv')))==set(by_id(read('queue-484.csv'))),'485待核')
     require([len(read(x+'-485.csv'))for x in ('receipts','clue-oil','clue-kim')]==[9,8,10],'485复核')
+    require(set(by_id(read('queue-486.csv')))==set(by_id(read('queue-485.csv'))),'486待核')
+    e486,=read('editions-486.csv')
+    require(e486['编号']=='S0289-20' and e486['整理SHA256']==catalog['S0289-20']['存本SHA256'],'486选本')
+    require([len(read(x+'-486.csv')) for x in ['chapters','overlap']]==[3,12],'486章及同文')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
