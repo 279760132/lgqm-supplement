@@ -7075,6 +7075,9 @@ def main():
     require(len(read('chapters-316.csv'))==7 and len(read('annex-316.csv'))==4,'316分件')
     require(set(by_id(read('queue-317.csv')))==set(by_id(read('queue-316.csv'))),'317待核')
     require(len(read('lamp-317.csv'))==4 and len(read('mask-317.csv'))==3,'317遮字对照')
+    require(by_id(read('editions-318.csv'))['S0944']['整理SHA256']==catalog['S0944']['存本SHA256'],'318仿新闻')
+    require(len(read('reform-lines-318.csv'))==13 and len(read('reform-posts-318.csv'))==7 and len(read('reform-project-318.csv'))==23,'318逐段')
+    require(set(by_id(read('queue-318.csv')))==set(by_id(read('queue-317.csv'))),'318待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
