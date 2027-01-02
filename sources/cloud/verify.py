@@ -7234,6 +7234,9 @@ def main():
     require([len(read('interview-'+x+'-374.csv')) for x in ('cues','parts','witnesses')]==[226,6,19],'374引子')
     require(set(by_id(read('queue-375.csv')))==set(by_id(read('queue-374.csv'))),'375待核')
     require([len(read(x+'-375.csv')) for x in ('sonia','sonia-breaks','sonia-posts')]==[46,6,47],'375索尼娅')
+    require(by_id(read('editions-376.csv'))['S0961']['整理SHA256']==catalog['S0961']['存本SHA256'],'376版本')
+    require([len(read('parade-'+f+'-376.csv'))for f in ('lines','posts','author','project')]==[2,9,4,26] and len(read('annex-376.csv'))==1,'376原位')
+    require(set(by_id(read('queue-376.csv')))==set(by_id(read('queue-375.csv'))),'376待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
