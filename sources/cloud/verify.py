@@ -7092,6 +7092,8 @@ def main():
     require(by_id(read('editions-321.csv'))['S0092-01']['整理SHA256']==catalog['S0092-01']['存本SHA256']==catalog['S0092']['存本SHA256'],'321前两节原指纹')
     require(len(read('garrison-lines-321.csv'))==96 and len(read('chapters-321.csv'))==2 and len(read('garrison-project-321.csv'))==50,'321逐段')
     require(set(by_id(read('queue-321.csv')))==set(by_id(read('queue-320.csv'))),'321待核')
+    require(set(by_id(read('queue-322.csv')))==set(by_id(read('queue-321.csv'))),'322待核')
+    require(len(read('bridge-pieces-322.csv'))==57 and len(read('bridge-sites-322.csv'))==16,'322接续核查')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
