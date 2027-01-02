@@ -7179,6 +7179,9 @@ def main():
     require(len(read('chapter-pages-351.csv'))==42 and len(read('branches-351.csv'))==4 and len(read('receipts-351.csv'))==13,'351复核')
     require(set(by_id(read('queue-352.csv')))==set(by_id(read('queue-351.csv'))),'352待核')
     require(len(read('jidong-352.csv'))==16 and len(read('lwe-352.csv'))==4 and len(read('readings-352.csv'))==3,'352备校及证据')
+    require(by_id(read('editions-353.csv'))['S0956']['整理SHA256']==catalog['S0956']['存本SHA256'],'353版本')
+    require(len(read('seal-lines-353.csv'))==12 and len(read('seal-posts-353.csv'))==3 and len(read('seal-project-353.csv'))==23,'353原位')
+    require(set(by_id(read('queue-353.csv')))==set(by_id(read('queue-352.csv'))),'353待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
