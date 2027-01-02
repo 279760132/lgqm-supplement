@@ -7267,6 +7267,10 @@ def main():
     require(set(by_id(read('queue-389.csv')))==set(by_id(read('queue-388.csv'))),'389待核')
     require([len(read(x+'-389.csv')) for x in ('corpus','shared','volume2013','crosscheck','receipts')]==[1608,6,3,10,4],'389全库指纹')
     require(len({x['归一SHA256']for x in read('corpus-389.csv')})==1605 and len({x['存本SHA256']for x in read('corpus-389.csv')})==1605,'389归一')
+    e390,=read('editions-390.csv')
+    require(e390['编号']=='S0421-01' and e390['整理SHA256']==catalog['S0421-01']['存本SHA256'],'390选本')
+    require([len(read('software-'+f+'-390.csv'))for f in ('lines','posts','receipts','compare')]==[10,7,7,8] and catalog['S0421']['分类']=='H','390核合')
+    require(set(by_id(read('queue-390.csv')))==set(by_id(read('queue-389.csv'))),'390待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))

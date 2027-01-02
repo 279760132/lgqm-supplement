@@ -7,3 +7,4 @@ SHA256SUMS text eol=lf
 S0418-01/manuscript.txt whitespace=-blank-at-eof
 S0887/manuscript.txt whitespace=-blank-at-eol
 S0887/chapters/001.txt whitespace=-blank-at-eol,-blank-at-eof
+S0421-01/manuscript.txt whitespace=-blank-at-eof
