@@ -7273,6 +7273,8 @@ def main():
     require(set(by_id(read('queue-390.csv')))==set(by_id(read('queue-389.csv'))),'390待核')
     require(set(by_id(read('queue-391.csv')))==set(by_id(read('queue-390.csv'))),'391待核')
     require([len(read(x+'-391.csv')) for x in ('doctor','doctor-trials')]==[23,10],'391神灯计划')
+    require(set(by_id(read('queue-392.csv')))==set(by_id(read('queue-391.csv'))),'392待核')
+    require([len(read(x+'-392.csv')) for x in ('matches','receipts')]==[6,6],'392题名近句')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
