@@ -125,6 +125,15 @@ def main():
                 check(appendix['编号'] == key and f'({name})' in toc, key + '附录链接')
                 check(digest(data) == appendix['SHA256'] and len(''.join(data.decode().split())) == int(appendix['非空白字符']), key + '附录正文')
                 expected[name] = digest(data)
+        if key == '2661':
+            aa = publish.load('annex-499.csv')
+            check(len(aa) == 1, key + '附录件数')
+            for ix, appendix in enumerate(aa, 1):
+                name = f'annex/{ix:03}.txt'
+                data = (folder / name).read_bytes()
+                check(appendix['编号'] == key and f'({name})' in toc, key + '附录链接')
+                check(digest(data) == appendix['SHA256'] and len(''.join(data.decode().split())) == int(appendix['非空白字符']), key + '附录正文')
+                expected[name] = digest(data)
         sums = (folder / 'SHA256SUMS').read_text(encoding='utf-8').splitlines()
         check({f'{sha}  {name}' for name, sha in expected.items()} ==
               {s for s in sums if not s.startswith('#')}, key + '校验清单')
