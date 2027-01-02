@@ -7051,6 +7051,8 @@ def main():
     require(len(read('chapters-310.csv'))==9 and catalog['S0936']['分类']=='G' and catalog['S0670']['分类']=='A','310八景及梧州')
     require(set(by_id(read('queue-311.csv')))==set(by_id(read('queue-310.csv'))),'311待核')
     require(len(read('chapters-311.csv'))==10 and len(read('annex-311.csv'))==1 and all(catalog[k]['分类']=='G'for k in ('S0937','S0938','S0939','S0940')),'311资料')
+    require(set(by_id(read('queue-312.csv')))==set(by_id(read('queue-311.csv'))),'312待核')
+    require(len(read('voyage-312.csv'))==66 and sum(int(v['站方字数'])for v in read('voyage-312.csv'))==333439 and catalog['S0682']['分类']=='E','312目录')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
@@ -7110,6 +7112,7 @@ def main():
     for k in {x['编号']for x in r281}&original:refs[k].append('receipts-281.csv')
     for k in {x['编号']for x in r285}&original:refs[k].append('receipts-285.csv')
     for k in {x['编号']for x in read('crosslinks-294.csv')}&original:refs[k].append('crosslinks-294.csv')
+    for k in {x['编号']for x in read('voyage-access-312.csv')}&original:refs[k].append('voyage-access-312.csv')
     for k,x in progress.items():
         require(x['类别']==catalog[k]['分类'] and x['作品']==catalog[k]['作品'],k)
         require(x['证据表']==('、'.join(refs[k]) or 'leads.md'),k)
