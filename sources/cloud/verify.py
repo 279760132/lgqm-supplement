@@ -7255,6 +7255,8 @@ def main():
     require(set(by_id(read('queue-383.csv')))==set(by_id(read('queue-382.csv'))),'383待核')
     require(set(by_id(read('queue-384.csv')))==set(by_id(read('queue-383.csv'))),'384待核')
     require([len(read(x+'-384.csv')) for x in ('gaps','hussars','hussars-trials','receipts','search')]==[11,13,2,12,6],'384缺稿与称谓')
+    require(set(by_id(read('queue-385.csv')))==set(by_id(read('queue-384.csv'))),'385待核')
+    require(len(read('bookmarks-385.csv'))==5 and len(read('receipts-385.csv'))==6,'385出处与查档')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
