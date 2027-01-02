@@ -7237,6 +7237,8 @@ def main():
     require(by_id(read('editions-376.csv'))['S0961']['整理SHA256']==catalog['S0961']['存本SHA256'],'376版本')
     require([len(read('parade-'+f+'-376.csv'))for f in ('lines','posts','author','project')]==[2,9,4,26] and len(read('annex-376.csv'))==1,'376原位')
     require(set(by_id(read('queue-376.csv')))==set(by_id(read('queue-375.csv'))),'376待核')
+    require(set(by_id(read('queue-377.csv')))==set(by_id(read('queue-376.csv'))),'377待核')
+    require(len(read('signals-377.csv'))==82 and len(read('receipts-377.csv'))==4,'377发文与查档')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
