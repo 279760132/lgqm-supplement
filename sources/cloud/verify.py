@@ -7363,6 +7363,8 @@ def main():
     e423,=read('editions-423.csv')
     require(e423['编号']=='2184-01' and e423['整理SHA256']==catalog['2184-01']['存本SHA256'],'423选本')
     require([len(read(x+'-423.csv')) for x in ['chapters', 'temple-compare', 'temple-lines', 'temple-trial', 'temple-posts', 'temple-receipts']]==[1, 8, 21, 7, 7, 7],'423章及附表')
+    require(set(by_id(read('queue-424.csv')))==set(by_id(read('queue-423.csv'))),'424待核')
+    require([len(read(x+'-424.csv'))for x in ['outline', 'outline-posts', 'outline-author', 'outline-search']]==[15, 9, 223, 4],'424核稿')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
