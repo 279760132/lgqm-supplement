@@ -7208,6 +7208,8 @@ def main():
     require([len(read('qin-'+part+'-363.csv')) for part in ('sources','markers','duplicates','names')]==[4,26,18,7],'363四章')
     require(set(by_id(read('queue-364.csv')))==set(by_id(read('queue-363.csv'))),'364待核')
     require(len(read('hai-spellings-364.csv'))==55 and len(read('hai-trials-364.csv'))==3 and len(read('receipts-364.csv'))==12,'364异写与查档')
+    require(set(by_id(read('queue-365.csv')))==set(by_id(read('queue-364.csv'))),'365待核')
+    require([len(read(part+'-365.csv')) for part in ('figures','ratios','positions')]==[5,25,22],'365原图')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
