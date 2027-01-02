@@ -7432,6 +7432,10 @@ def main():
     require(by_id(read('editions-450.csv'))['S0968']['整理SHA256']==catalog['S0968']['存本SHA256'],'450选本')
     require(len(read('motion-lines-450.csv'))==11 and len(read('motion-compare-450.csv'))==2,'450原位')
     require(set(by_id(read('queue-450.csv')))==set(by_id(read('queue-449.csv'))),'450待核')
+    require(set(by_id(read('queue-451.csv')))==set(by_id(read('queue-450.csv'))),'451待核')
+    e451,=read('editions-451.csv')
+    require(e451['编号']=='S0289-23' and e451['整理SHA256']==catalog['S0289-23']['存本SHA256'],'451选本')
+    require([len(read(x+'-451.csv')) for x in ['chapters','overlap']]==[3,3],'451章及同文')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
