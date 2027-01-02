@@ -7283,6 +7283,8 @@ def main():
     v394=read('stories-coverage-394.csv')
     require(len(v394)==95 and sum(bool(x['选本'])for x in v394)==72 and sum(x['选本']=='2178-04'for x in v394)==20,'394分选')
     require(len(read('chapters-394.csv'))==20 and sum(int(x['非空白字符'])for x in read('chapters-394.csv'))==1930,'394分章')
+    require(set(by_id(read('queue-395.csv')))==set(by_id(read('queue-394.csv'))),'395待核')
+    require([len(read(x+'-395.csv'))for x in ('clock','scenes','characters','search','access')]==[17,10,7,7,7],'395行界和查证')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
