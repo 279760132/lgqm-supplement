@@ -7198,6 +7198,8 @@ def main():
     require(by_id(read('editions-359.csv'))['S0958']['整理SHA256']==catalog['S0958']['存本SHA256'],'359版本')
     require(len(read('patrol-lines-359.csv'))==5 and len(read('patrol-posts-359.csv'))==8 and len(read('patrol-project-359.csv'))==40,'359原位')
     require(set(by_id(read('queue-359.csv')))==set(by_id(read('queue-358.csv'))),'359待核')
+    require(set(by_id(read('queue-360.csv')))==set(by_id(read('queue-359.csv'))),'360待核')
+    require(len(read('author-posts-360.csv'))==33 and len(read('receipts-360.csv'))==7,'360发文与查档')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
