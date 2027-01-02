@@ -7484,6 +7484,8 @@ def main():
     require([len(read(x+'-466.csv')) for x in ['chapters','overlap']]==[1,6],'466章及同文')
     require(set(by_id(read('queue-467.csv')))==set(by_id(read('queue-466.csv'))),'467待核')
     require(len(read('chapters-467.csv'))==2 and by_id(read('editions-467.csv'))['2830']['整理SHA256']==catalog['2830']['存本SHA256'] and read('annex-467.csv')[0]['SHA256']==by_id([x for x in read('annex-103.csv') if x['编号']=='2830'])['2830']['SHA256'],'467正文与简介')
+    require(set(by_id(read('queue-468.csv')))==set(by_id(read('queue-467.csv'))),'468待核')
+    require([len(read(x+'-468.csv'))for x in ['receipts', 'search', 'endlinks', 'lastchapter', 'branches']]==[12, 10, 6, 7, 9],'468核稿')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
@@ -7571,6 +7573,9 @@ def main():
     leads461=set(['S0681', 'S0684', 'S0688', 'S0689', 'S0695', 'S0708', 'S0710', 'S0713', 'S0714'])
     require(leads461<={x['编号']for x in read('receipts-461.csv')}&original,'461原线索回执')
     for k in leads461:refs[k].append('receipts-461.csv')
+    leads468={'S0607','S0684'}
+    require(leads468<={x['编号']for x in read('receipts-468.csv')}&original,'468原线索回执')
+    for k in leads468:refs[k].append('receipts-468.csv')
     for k,x in progress.items():
         require(x['类别']==catalog[k]['分类'] and x['作品']==catalog[k]['作品'],k)
         require(x['证据表']==('、'.join(refs[k]) or 'leads.md'),k)
