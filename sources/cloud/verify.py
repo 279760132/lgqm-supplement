@@ -7315,6 +7315,10 @@ def main():
     require([len(read(x+'-406.csv'))for x in ['trade']]==[8],'406核稿')
     require(set(by_id(read('queue-407.csv')))==set(by_id(read('queue-406.csv'))),'407待核')
     require([len(read(x+'-407.csv'))for x in ['codes', 'codes-quotes']]==[7, 16],'407核稿')
+    require(set(by_id(read('queue-408.csv')))==set(by_id(read('queue-407.csv'))),'408待核')
+    e408,=read('editions-408.csv')
+    require(e408['编号']=='S0829-02' and e408['整理SHA256']==catalog['S0829-02']['存本SHA256'],'408选本')
+    require([len(read(x+'-408.csv')) for x in ('chapters','report-lines','report-compare','report-receipts')]==[1,8,10,7],'408章及附表')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
