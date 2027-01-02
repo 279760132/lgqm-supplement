@@ -774,6 +774,9 @@ def main():
     e508,=read('editions-508.csv')
     require(e508['编号']=='N0026' and e508['基线SHA256']==checks['N0026']['原存本SHA256']==by_id(read('release-033.csv'))['N0026']['选本SHA256'] and e508['整理SHA256']==catalog['N0026']['存本SHA256'],'508校字')
     editions['N0026']=e508
+    e509,=read('editions-509.csv')
+    require(e509['编号']=='2247' and e509['基线SHA256']==checks['2247']['原存本SHA256']==by_id(read('release-033.csv'))['2247']['选本SHA256'] and e509['整理SHA256']==catalog['2247']['存本SHA256'],'509增补')
+    editions['2247']=e509
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -1569,7 +1572,7 @@ def main():
         more=[q for q in aux20 if q['编号']==k]
         require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
         require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
-        require(x['存本SHA256']==(new24[k]['基线SHA256'] if k=='2038' else (e44[k]['基线SHA256'] if k in ['2733'] else e48[k]['基线SHA256'] if k=='2393' else e52[k]['基线SHA256'] if k=='2317' else e53[k]['基线SHA256'] if k in ['2227'] else catalog[k]['存本SHA256'])) and x['署名']==catalog[k]['署名'],k)
+        require(x['存本SHA256']==(new24[k]['基线SHA256'] if k=='2038' else (e44[k]['基线SHA256'] if k in ['2733'] else e48[k]['基线SHA256'] if k=='2393' else e52[k]['基线SHA256'] if k=='2317' else e53[k]['基线SHA256'] if k in ['2227'] else e509['基线SHA256'] if k=='2247' else catalog[k]['存本SHA256'])) and x['署名']==catalog[k]['署名'],k)
         start=1
         for group in (sub,more):
             for i,q in enumerate(group,1):
@@ -7634,6 +7637,11 @@ def main():
     require(set(by_id(read('queue-508.csv')))==set(by_id(read('queue-507.csv'))),'508待核')
     require([len(read(x+'-508.csv')) for x in ['chapters','annex','fish-excluded','fish-posts','fish-lines','receipts','search']]==[2,1,2,7,8,10,3],'508数量')
     require([r['选本行']for r in read('fish-lines-508.csv')if r['原行SHA256']!=r['校后行SHA256']]==['9'],'508改一行')
+    require(set(by_id(read('queue-509.csv')))==set(by_id(read('queue-508.csv'))),'509待核')
+    require([len(read(x+'-509.csv')) for x in ['chapters','annex','battle-posts','battle-sides','battle-lines']]==[5,2,6,2,4],'509数量')
+    require(read('chapters-509.csv')[:4]==[x for x in read('chapters-020.csv')if x['编号']=='2247'][:4] and read('annex-509.csv')==[x for x in read('annex-020.csv')if x['编号']=='2247'],'509沿用')
+    new509=(base/'text/2247/manuscript.txt').read_bytes().splitlines(True)
+    require(len(new509)==297 and hashlib.sha256(b''.join(new509[:278]+new509[286:])).hexdigest()==e509['基线SHA256'],'509复原')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
