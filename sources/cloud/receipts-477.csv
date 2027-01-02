@@ -1,0 +1,6 @@
+﻿时间,请求,快照,响应SHA256,结果
+2027-01-02T17:39:43.231218+08:00,http://bbs.northdy.com/thread-708713-1-2.html,,,无快照
+2027-01-02T17:39:51.235599+08:00,http://bbs.northdy.com/thread-708713-1-1.html,http://web.archive.org/web/20180226014458/http://bbs.northdy.com:80/thread-708713-1-1.html,a886e0a97d9ce32b449c253192b497d9ad19b8ddc989bc4cc7d68ab04d11186d,停机维护提示，无正文
+2027-01-02T17:39:58.879778+08:00,http://bbs.northdy.com/thread-708713-2-2.html,,,timeout
+2027-01-02T17:40:11.237934+08:00,http://bbs.northdy.com/thread-708713-6-2.html,,,无快照
+2027-01-02T17:40:18.640778+08:00,http://bbs.northdy.com/thread-708713-7-2.html,,,无快照
