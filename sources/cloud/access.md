@@ -790,3 +790,7 @@ S0443、2435、S0308的原址未返回快照。2654两处、2178及2218各一处
 ## 331 · 2027-01-02 复查入口
 
 [官坛规则](https://lgqmonline.top/robots.txt)对 ChatGPT-User 和 GPTBot 均为全站禁止，未请求原站帖子。仅用九辑、040与原有21205提取稿复核两帖。[灰机规则](https://lgqm.huijiwiki.com/robots.txt)返回403，[Caho规则](https://caho.ringoer.com/robots.txt)返回503。入口测试不计单篇取稿。
+
+## 334 · 两条查档与续篇检索
+
+[南明黄昏转载索引所列贴吧帖](https://tieba.baidu.com/p/2767458931)及[澳宋故事会第四页](https://lgqmonline.top/thread-21205-4-1.html)向 Internet Archive 查询均未返回快照。未向受限原站取文。GitHub代码按登洲新军营地与孙元化、100MM血液与刘茂虞、周春兰与张锆及新永平、元老院航空与玎某人、面首与乌云花及第七章检索，每组最多15条。项目外仅见北朝522458已存的相同单位，未取得新章节。
