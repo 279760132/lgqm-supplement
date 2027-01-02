@@ -7579,6 +7579,10 @@ def main():
     e495,=read('editions-495.csv')
     require(e495['编号']=='S0777-01' and e495['整理SHA256']==catalog['S0777-01']['存本SHA256'],'495选本')
     require([len(read(x+'-495.csv')) for x in ['chapters','overlap']]==[3,50],'495章及同文')
+    require(set(by_id(read('queue-496.csv')))==set(by_id(read('queue-495.csv'))),'496待核')
+    e496,=read('editions-496.csv')
+    require(e496['编号']=='S0401-01' and e496['整理SHA256']==catalog['S0401-01']['存本SHA256'],'496选本')
+    require([len(read(x+'-496.csv')) for x in ['chapters','overlap']]==[1,6],'496章及同文')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
@@ -7675,6 +7679,8 @@ def main():
     leads485={'S0562', 'S0398', 'S0513'}
     require(leads485<={x['编号']for x in read('receipts-485.csv')}&original,'485原线索回执')
     for k in leads485:refs[k].append('receipts-485.csv')
+    require(len(read('receipts-496.csv'))==5 and len(read('shore-titles-496.csv'))==2,'496查档与后记')
+    for k in ('S0094','S0383'):refs[k].append('receipts-496.csv')
     for k,x in progress.items():
         require(x['类别']==catalog[k]['分类'] and x['作品']==catalog[k]['作品'],k)
         require(x['证据表']==('、'.join(refs[k]) or 'leads.md'),k)
