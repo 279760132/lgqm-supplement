@@ -741,6 +741,9 @@ def main():
     e432,=read('editions-432.csv')
     require(e432['编号']=='S0635' and e432['基线SHA256']==checks['S0635']['原存本SHA256'] and e432['整理字符']=='13977' and e432['整理SHA256']==catalog['S0635']['存本SHA256'],'432校读')
     editions['S0635']=e432
+    e462,=read('editions-462.csv')
+    require(e462['编号']=='2311-02' and e462['基线SHA256']==checks['2311-02']['原存本SHA256'] and e462['整理SHA256']==catalog['2311-02']['存本SHA256'] and e462['整理字符']=='27061','462支线版本')
+    editions['2311-02']=e462
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -7462,6 +7465,9 @@ def main():
     require(len(read('chapters-460.csv'))==1 and by_id(read('editions-460.csv'))['2931']['整理SHA256']==catalog['2931']['存本SHA256'] and read('annex-460.csv')==[x for x in read('annex-047.csv') if x['编号']=='2931'],'460正文与背景')
     require(set(by_id(read('queue-461.csv')))==set(by_id(read('queue-460.csv'))),'461待核')
     require([len(read(x+'-461.csv'))for x in ['entry', 'receipts', 'search', 'routes', 'islands', 'gaps']]==[9, 16, 15, 6, 4, 4],'461核稿')
+    require(len(read('sail-posts-462.csv'))==18 and len(read('sail-lines-462.csv'))==64 and len(read('sail-edits-462.csv'))==11,'462发文')
+    require(len(read('chapters-462.csv'))==4 and len(read('annex-462.csv'))==2 and len(read('sail-images-462.csv'))==2,'462支线')
+    require(set(by_id(read('queue-462.csv')))==set(by_id(read('queue-461.csv'))),'462待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
