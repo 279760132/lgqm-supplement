@@ -7418,6 +7418,9 @@ def main():
     require(len(read('chapters-444.csv'))==2 and by_id(read('editions-444.csv'))['2113']['整理SHA256']==catalog['2113']['存本SHA256'] and by_id(read('editions-444.csv'))['2113']['基线SHA256']==checks['2113']['原存本SHA256'],'444分件')
     require(set(by_id(read('queue-445.csv')))==set(by_id(read('queue-444.csv'))),'445待核')
     require([len(read(x+'-445.csv'))for x in ['entry', 'receipts', 'search', 'heroes', 'net-edits']]==[317, 16, 17, 11, 2],'445核稿')
+    require(by_id(read('editions-446.csv'))['S0967']['整理SHA256']==catalog['S0967']['存本SHA256'],'446选本')
+    require(len(read('fiction-lines-446.csv'))==17 and len(read('fiction-compare-446.csv'))==2,'446原位')
+    require(set(by_id(read('queue-446.csv')))==set(by_id(read('queue-445.csv'))),'446待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
