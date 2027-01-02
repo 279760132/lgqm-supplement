@@ -7293,6 +7293,10 @@ def main():
     require([len(read(x+'-398.csv'))for x in ['map-layout', 'map-ships', 'map-trial']]==[121, 14, 1],'398核稿')
     require(set(by_id(read('queue-399.csv')))==set(by_id(read('queue-398.csv'))),'399待核')
     require([len(read(x+'-399.csv'))for x in ['bonus', 'bonus-lines', 'bonus-posts', 'bonus-receipts']]==[3, 27, 3, 7],'399核稿')
+    require([x['编号']for x in read('editions-400.csv')]==['S0965','2504-01'],'400选本')
+    require(all(x['整理SHA256']==catalog[x['编号']]['存本SHA256']for x in read('editions-400.csv')),'400指纹')
+    require([len(read('sketches-'+x+'-400.csv'))for x in ('posts','lines','audio')]==[4,4,2],'400行界')
+    require(set(by_id(read('queue-400.csv')))==set(by_id(read('queue-399.csv'))),'400待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
