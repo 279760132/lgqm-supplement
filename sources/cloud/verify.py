@@ -7193,6 +7193,8 @@ def main():
     require(e357['编号']=='S0289-02' and e357['整理SHA256']==catalog['S0289-02']['存本SHA256'],'357选本')
     require(len(read('chapters-357.csv'))==1 and len(read('group-lines-357.csv'))==19 and len(read('group-receipts-357.csv'))==7 and catalog['S0289']['分类']=='B','357核合')
     require(set(by_id(read('queue-357.csv')))==set(by_id(read('queue-356.csv'))),'357待核')
+    require(set(by_id(read('queue-358.csv')))==set(by_id(read('queue-357.csv'))),'358待核')
+    require([len(read('pan'+part+'-358.csv')) for part in ('','-posts','-readings','-length')]==[11,5,3,2],'358称谓、北朝和版本')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
