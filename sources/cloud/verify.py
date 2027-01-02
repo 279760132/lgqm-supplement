@@ -7165,6 +7165,9 @@ def main():
     require(len(read('review-345.csv'))==21 and len(read('context-345.csv'))==110 and len(read('context-hits-345.csv'))==14 and len(read('receipts-345.csv'))==28,'345原位及查档')
     require(set(by_id(read('queue-346.csv')))==set(by_id(read('queue-345.csv'))),'346待核')
     require(len(read('wards-346.csv'))==6 and len(read('usage-346.csv'))==28,'346备校及证据')
+    require(by_id(read('editions-347.csv'))['S0954']['整理SHA256']==catalog['S0954']['存本SHA256'],'347版本')
+    require(len(read('banquet-lines-347.csv'))==3 and len(read('banquet-posts-347.csv'))==17 and len(read('banquet-project-347.csv'))==25,'347原位')
+    require(set(by_id(read('queue-347.csv')))==set(by_id(read('queue-346.csv'))),'347待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
