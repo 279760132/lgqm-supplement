@@ -7646,6 +7646,9 @@ def main():
     e510,=read('editions-510.csv')
     require(e510['编号']=='2178-01' and e510['整理SHA256']==catalog['2178-01']['存本SHA256'],'510选本')
     require([len(read(x+'-510.csv')) for x in ['chapters','overlap']]==[3,4],'510章及同文')
+    require(set(by_id(read('queue-511.csv')))==set(by_id(read('queue-510.csv'))),'511待核')
+    require(len(read('chapters-511.csv'))==1 and len(read('overlap-511.csv'))==9,'511对照')
+    require(by_id(read('editions-511.csv'))['2791']['整理SHA256']==catalog['2791']['存本SHA256']==by_id(read('review-209.csv'))['2791']['存本SHA256'],'511版本')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
