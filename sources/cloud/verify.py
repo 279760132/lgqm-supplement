@@ -712,6 +712,9 @@ def main():
     e297,=read('editions-297.csv')
     require(e297['编号']=='2795' and editions['2795']['整理SHA256']==e297['基线SHA256'] and e297['整理SHA256']==catalog['2795']['存本SHA256'] and e297['基线字符']=='76839' and e297['整理字符']=='76838','297版本链')
     editions['2795']=e297
+    e314,=read('editions-314.csv')
+    require(e314['编号']=='S0739' and editions['S0739']['整理SHA256']==e314['基线SHA256'] and e314['整理字符']=='39125' and e314['整理SHA256']==catalog['S0739']['存本SHA256'],'314选本承接')
+    editions['S0739']=e314
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -796,7 +799,7 @@ def main():
         part = [x for x in seq if x['编号']==k]
         ed = current[k]
         require(ed['基线SHA256']==checks[k]['原存本SHA256'] and ed['基线字符']==checks[k]['非空白字符'], k)
-        require(ed['整理SHA256']==(editions[k]['基线SHA256'] if k in ('S0737','S0359','S0601','S0738') else catalog[k]['存本SHA256']) and int(ed['分件数'])==n, k)
+        require(ed['整理SHA256']==(editions[k]['基线SHA256'] if k in ('S0737','S0359','S0601','S0738','S0739') else catalog[k]['存本SHA256']) and int(ed['分件数'])==n, k)
         require([int(x['章序']) for x in part]==list(range(1,n+1)),k)
         require(sum(int(x['非空白字符']) for x in part)==int(ed['整理字符']), k)
         require(len({x['来源'] for x in part})==n, k)
@@ -7057,6 +7060,9 @@ def main():
     require(set(e313)=={'S0941','S0942','S0943'} and all(x['整理SHA256']==catalog[k]['存本SHA256']for k,x in e313.items()),'313三组回帖')
     require(len(read('dispatch-posts-313.csv'))==3 and len(read('chapters-313.csv'))==3 and len(read('dispatch-project-313.csv'))==27,'313对照')
     require(set(by_id(read('queue-313.csv')))==set(by_id(read('queue-312.csv'))),'313待核')
+    require(set(by_id(read('queue-314.csv')))==set(by_id(read('queue-313.csv')))-{'S0739'},'314待核')
+    require(len(read('chapters-314.csv'))==12 and len(read('lamp-314.csv'))==3 and len(read('annex-314.csv'))==1,'314第三部')
+    require(by_id(read('editions-314.csv'))['S0739']['整理SHA256']==catalog['S0739']['存本SHA256'],'314选本')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
