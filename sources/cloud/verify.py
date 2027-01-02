@@ -7642,6 +7642,10 @@ def main():
     require(read('chapters-509.csv')[:4]==[x for x in read('chapters-020.csv')if x['编号']=='2247'][:4] and read('annex-509.csv')==[x for x in read('annex-020.csv')if x['编号']=='2247'],'509沿用')
     new509=(base/'text/2247/manuscript.txt').read_bytes().splitlines(True)
     require(len(new509)==297 and hashlib.sha256(b''.join(new509[:278]+new509[286:])).hexdigest()==e509['基线SHA256'],'509复原')
+    require(set(by_id(read('queue-510.csv')))==set(by_id(read('queue-509.csv'))),'510待核')
+    e510,=read('editions-510.csv')
+    require(e510['编号']=='2178-01' and e510['整理SHA256']==catalog['2178-01']['存本SHA256'],'510选本')
+    require([len(read(x+'-510.csv')) for x in ['chapters','overlap']]==[3,4],'510章及同文')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
