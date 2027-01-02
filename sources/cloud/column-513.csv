@@ -1,0 +1,5 @@
+﻿编号,核查时间北京时间,原址,查询入口,HTTP,结果,响应SHA256
+2575,2027-01-02 20:02:48,https://zhuanlan.zhihu.com/robots.txt,https://zhuanlan.zhihu.com/robots.txt,200,规则限制直接采集,5dba3aab634beacf020be441bcc7f71cfb854464d5b7cdfa24b4d90ba3ff3369
+2575,2027-01-02 20:02:50,https://zhuanlan.zhihu.com/p/34144475,https://archive.org/wayback/available?url=https%3A%2F%2Fzhuanlan.zhihu.com%2Fp%2F34144475&timestamp=20180101,200,未返回快照,70e9c5701961974ae6466d872c40aaaf31971e3387da8bcdcd11280c2ec8365a
+2575,2027-01-02 20:02:57,https://zhuanlan.zhihu.com/p/29856574,https://archive.org/wayback/available?url=https%3A%2F%2Fzhuanlan.zhihu.com%2Fp%2F29856574&timestamp=20180101,200,未返回快照,3db96ed64cfaf51592bf624d5b6dd19c1609cfa97c66e6e72f09ff93667f9469
+2575,2027-01-02 20:03:06,https://zhuanlan.zhihu.com/p/29914533,https://archive.org/wayback/available?url=https%3A%2F%2Fzhuanlan.zhihu.com%2Fp%2F29914533&timestamp=20180101,200,未返回快照,136b4982d16b17d84692cf34ab18a258a40ca503911b703858861731313fc569
