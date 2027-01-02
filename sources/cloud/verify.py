@@ -7407,6 +7407,9 @@ def main():
     require(len(read('chapters-440.csv'))==2 and by_id(read('editions-440.csv'))['2065']['整理SHA256']==catalog['2065']['存本SHA256']==checks['2065']['原存本SHA256'],'440分件')
     require(set(by_id(read('queue-441.csv')))==set(by_id(read('queue-440.csv'))),'441待核')
     require([len(read(x+'-441.csv'))for x in ['world-map', 'world-parts', 'receipts']]==[20, 4, 10],'441核稿')
+    require(by_id(read('editions-442.csv'))['S0966']['整理SHA256']==catalog['S0966']['存本SHA256'],'442选本')
+    require(len(read('walnut-lines-442.csv'))==21 and len(read('walnut-compare-442.csv'))==4,'442原位')
+    require(set(by_id(read('queue-442.csv')))==set(by_id(read('queue-441.csv'))),'442待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
