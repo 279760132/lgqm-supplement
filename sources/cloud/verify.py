@@ -747,6 +747,9 @@ def main():
     e463,=read('editions-463.csv')
     require(e463['编号']=='N0005-01' and e463['基线SHA256']==checks['N0005-01']['原存本SHA256'] and e463['整理SHA256']==catalog['N0005-01']['存本SHA256'] and e463['整理字符']=='2436','463讲演')
     editions['N0005-01']=e463
+    e469,=read('editions-469.csv')
+    require(e469['编号']=='2149-01' and e469['基线SHA256']==checks['2149-01']['原存本SHA256'] and e469['整理SHA256']==catalog['2149-01']['存本SHA256'] and e469['整理字符']=='58015','469支线版本')
+    editions['2149-01']=e469
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -7486,6 +7489,8 @@ def main():
     require(len(read('chapters-467.csv'))==2 and by_id(read('editions-467.csv'))['2830']['整理SHA256']==catalog['2830']['存本SHA256'] and read('annex-467.csv')[0]['SHA256']==by_id([x for x in read('annex-103.csv') if x['编号']=='2830'])['2830']['SHA256'],'467正文与简介')
     require(set(by_id(read('queue-468.csv')))==set(by_id(read('queue-467.csv'))),'468待核')
     require([len(read(x+'-468.csv'))for x in ['receipts', 'search', 'endlinks', 'lastchapter', 'branches']]==[12, 10, 6, 7, 9],'468核稿')
+    require(len(read('case-parts-469.csv'))==25 and len(read('chapters-469.csv'))==21 and len(read('annex-469.csv'))==10,'469主线')
+    require(set(by_id(read('queue-469.csv')))==set(by_id(read('queue-468.csv'))),'469待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
