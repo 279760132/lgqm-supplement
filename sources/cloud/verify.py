@@ -7351,6 +7351,8 @@ def main():
     e419,=read('editions-419.csv')
     require(e419['编号']=='2576-02' and e419['整理SHA256']==catalog['2576-02']['存本SHA256'],'419选本')
     require([len(read(x+'-419.csv')) for x in ('chapters','wreck-lines','wreck-compare','wreck-receipts','wreck-crosscheck')]==[1,4,6,7,2],'419章及附表')
+    require(set(by_id(read('queue-420.csv')))==set(by_id(read('queue-419.csv'))),'420待核')
+    require([len(read(x+'-420.csv'))for x in ['trace-index', 'trace-lines', 'trace-names', 'intern', 'receipts', 'access']]==[504, 233, 3, 11, 6, 3],'420核稿')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
