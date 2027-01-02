@@ -7414,6 +7414,8 @@ def main():
     e443,=read('editions-443.csv')
     require(e443['编号']=='S0289-28' and e443['整理SHA256']==catalog['S0289-28']['存本SHA256'],'443选本')
     require([len(read(x+'-443.csv')) for x in ['chapters','confession-lines','confession-coverage','confession-events','confession-readings','confession-receipts']]==[2,52,30,6,18,7],'443章及附表')
+    require(set(by_id(read('queue-444.csv')))==set(by_id(read('queue-443.csv'))),'444待核')
+    require(len(read('chapters-444.csv'))==2 and by_id(read('editions-444.csv'))['2113']['整理SHA256']==catalog['2113']['存本SHA256'] and by_id(read('editions-444.csv'))['2113']['基线SHA256']==checks['2113']['原存本SHA256'],'444分件')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
