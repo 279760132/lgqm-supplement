@@ -7534,6 +7534,8 @@ def main():
     e482,=read('editions-482.csv')
     require(e482['编号']=='S0289-18' and e482['整理SHA256']==catalog['S0289-18']['存本SHA256'],'482选本')
     require([len(read(x+'-482.csv')) for x in ['chapters','overlap']]==[2,11],'482章及同文')
+    require(set(by_id(read('queue-483.csv')))==set(by_id(read('queue-482.csv')))-{'2776'},'483仅移出2776')
+    require(len(read('chapters-483.csv'))==1 and by_id(read('editions-483.csv'))['2776']==by_id(read('editions-026.csv'))['2776'] and catalog['2776']['存本SHA256']==read('editions-483.csv')[0]['整理SHA256'],'483沿用026整稿')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
