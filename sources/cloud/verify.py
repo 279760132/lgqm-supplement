@@ -7343,6 +7343,8 @@ def main():
     e416,=read('editions-416.csv')
     require(e416['编号']=='2233-10' and e416['整理SHA256']==catalog['2233-10']['存本SHA256'],'416选本')
     require([len(read(x+'-416.csv')) for x in ('chapters','petition-lines','petition-compare','petition-receipts','petition-posts')]==[1,48,5,7,13],'416章及附表')
+    require(set(by_id(read('queue-417.csv')))==set(by_id(read('queue-416.csv'))),'417待核')
+    require([len(read(x+'-417.csv'))for x in ['receipts', 'pages']]==[17, 37],'417核稿')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
