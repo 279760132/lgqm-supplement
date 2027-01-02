@@ -723,6 +723,9 @@ def main():
     e319,=read('editions-319.csv')
     require(e319['编号']=='2642' and editions['2642']['整理SHA256']==e319['基线SHA256'] and catalog['2642']['存本SHA256']==e319['整理SHA256'] and e319['整理字符']=='3695','319版本承接')
     editions['2642']=e319
+    e320,=read('editions-320.csv')
+    require(e320['编号']=='S0633' and by_id(read('editions-012.csv'))['S0633']['整理SHA256']==e320['基线SHA256'] and e320['整理字符']=='12142' and e320['整理SHA256']==catalog['S0633']['存本SHA256'],'320版本承接')
+    editions['S0633']=e320
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -1106,7 +1109,7 @@ def main():
     loc={}
     for k,n in expected.items():
         e=e12[k]
-        require(e['基线SHA256']==checks[k]['原存本SHA256'] and e['整理SHA256']==catalog[k]['存本SHA256'],k)
+        require(e['基线SHA256']==checks[k]['原存本SHA256'] and e['整理SHA256']==(e320['基线SHA256'] if k=='S0633' else catalog[k]['存本SHA256']),k)
         seq=[x for x in ch12 if x['编号']==k]
         require([int(x['顺序']) for x in seq]==list(range(1,n+1)),k)
         require(sum(int(x['整理字符'])for x in seq)==int(e['整理字符']),k)
@@ -7084,6 +7087,8 @@ def main():
     require(set(by_id(read('queue-319.csv')))==set(by_id(read('queue-318.csv'))),'319待核')
     require(len(read('ridge-posts-319.csv'))==28 and len(read('ridge-names-319.csv'))==7,'319署名与时序')
     require([i for i,(a,b) in enumerate(zip([x for x in read('chapters-018.csv')if x['编号']=='2642'],read('chapters-319.csv'),strict=True),1) if a!=b]==[2],'319章序')
+    require(set(by_id(read('queue-320.csv')))==set(by_id(read('queue-319.csv')))-{'S0633'},'320待核')
+    require(len(read('annex-320.csv'))==3 and [x['分件名']for x in read('chapters-320.csv')]==[x['题名']for x in read('titles-085.csv')],'320四节及附录')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
