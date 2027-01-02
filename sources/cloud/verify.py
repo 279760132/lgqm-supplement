@@ -7421,6 +7421,10 @@ def main():
     require(by_id(read('editions-446.csv'))['S0967']['整理SHA256']==catalog['S0967']['存本SHA256'],'446选本')
     require(len(read('fiction-lines-446.csv'))==17 and len(read('fiction-compare-446.csv'))==2,'446原位')
     require(set(by_id(read('queue-446.csv')))==set(by_id(read('queue-445.csv'))),'446待核')
+    require(set(by_id(read('queue-447.csv')))==set(by_id(read('queue-446.csv'))),'447待核')
+    e447,=read('editions-447.csv')
+    require(e447['编号']=='S0289-30' and e447['整理SHA256']==catalog['S0289-30']['存本SHA256'],'447选本')
+    require([len(read(x+'-447.csv')) for x in ['chapters','council-lines','council-coverage','council-events','council-readings','council-receipts','council-cross','council-matches']]==[1,47,30,6,13,7,2,4],'447章及附表')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
