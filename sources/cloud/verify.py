@@ -7309,6 +7309,8 @@ def main():
     require([len(read(x+'-403.csv'))for x in ['bonus', 'bonus-lines', 'bonus-posts', 'bonus-receipts', 'coverage']]==[2, 3, 1, 7, 3],'403核稿')
     require(set(by_id(read('queue-404.csv')))==set(by_id(read('queue-403.csv'))),'404待核')
     require([len(read(x+'-404.csv'))for x in ['lamp-chapters', 'lamp-overlap', 'lamp-posts', 'lamp-trial']]==[38, 8, 10, 1],'404核稿')
+    require(set(by_id(read('queue-405.csv')))==set(by_id(read('queue-404.csv'))),'405待核')
+    require([len(read(x+'-405.csv'))for x in ['xinan-posts', 'chapters', 'xinan-changes', 'editions', 'award']]==[35, 20, 3, 1, 1],'405核稿')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
