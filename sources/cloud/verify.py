@@ -7539,6 +7539,8 @@ def main():
     require(by_id(read('editions-484.csv'))['S0972']['整理SHA256']==catalog['S0972']['存本SHA256'],'484选本')
     require([len(read('science-'+x+'-484.csv'))for x in ('lines','posts','compare')]==[3,9,2],'484发文')
     require(set(by_id(read('queue-484.csv')))==set(by_id(read('queue-483.csv'))),'484待核')
+    require(set(by_id(read('queue-485.csv')))==set(by_id(read('queue-484.csv'))),'485待核')
+    require([len(read(x+'-485.csv'))for x in ('receipts','clue-oil','clue-kim')]==[9,8,10],'485复核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
@@ -7632,6 +7634,9 @@ def main():
     leads472={'S0086'}
     require(leads472<={x['编号']for x in read('receipts-472.csv')}&original,'472原线索回执')
     for k in leads472:refs[k].append('receipts-472.csv')
+    leads485={'S0562', 'S0398', 'S0513'}
+    require(leads485<={x['编号']for x in read('receipts-485.csv')}&original,'485原线索回执')
+    for k in leads485:refs[k].append('receipts-485.csv')
     for k,x in progress.items():
         require(x['类别']==catalog[k]['分类'] and x['作品']==catalog[k]['作品'],k)
         require(x['证据表']==('、'.join(refs[k]) or 'leads.md'),k)
