@@ -74,6 +74,13 @@ def main():
             if key in ('2044', 'N0051'):
                 proof = next(x['合读SHA256'] for x in publish.load('bonus-403.csv') if x['编号'] == key)
             check(digest(joined) == proof, key + '含附页合读本')
+        if key == '2931':
+            appendix, = publish.load('annex-460.csv')
+            name = 'annex/001.txt'
+            data = (folder / name).read_bytes()
+            check(appendix['编号'] == key and f'({name})' in toc, key + '附录链接')
+            check(digest(data) == appendix['SHA256'] and len(''.join(data.decode().split())) == int(appendix['非空白字符']), key + '附录正文')
+            expected[name] = digest(data)
         sums = (folder / 'SHA256SUMS').read_text(encoding='utf-8').splitlines()
         check({f'{sha}  {name}' for name, sha in expected.items()} ==
               {s for s in sums if not s.startswith('#')}, key + '校验清单')
