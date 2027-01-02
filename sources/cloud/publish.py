@@ -98,6 +98,10 @@ def section(k, entry, book, tag, parts, extras):
         lines[4] = f"[主稿](../text/{k}/manuscript.txt) · [含番外的合读顺序](../text/{k}/README.md) · [番外与校记](../bonus-397.md)"
     if k in ('2285', '2296', '2828'):
         lines[4] = f"[主稿](../text/{k}/manuscript.txt) · [附件位置](../text/{k}/README.md) · [来源与校读](../bonus-399.md)"
+    if k in ('2044', 'N0051'):
+        lines[4] = f"[主稿](../text/{k}/manuscript.txt) · [附件位置](../text/{k}/README.md) · [来源与校读](../bonus-403.md)"
+    if k == 'N0051':
+        lines[2] += '（转帖保存，原作者待核）'
     links165 = [r for r in links_by_id165.get(k, ()) if r['选本SHA256'] == digest]
     if links165:
         lines.extend(['**旧页所列回链**　[出处与范围](../byline-165.md)', ''])
@@ -763,7 +767,7 @@ def render():
         by_batch[tag].extend(section(k, x, production[k], tag, parts, extras))
         n += len(parts)
         m += len(extras)
-        links.append(f"| [{k}]({tag}.md#{k.lower()}) | {clean(x['作品'])} | {clean(x['署名'])} | {len(parts)} | {len(extras)} | {int(x['非空白字符']):,} |")
+        links.append(f"| [{k}]({tag}.md#{k.lower()}) | {clean(x['作品'])} | {clean(x['署名'])}{'（转帖保存，原作者待核）' if k=='N0051' else ''} | {len(parts)} | {len(extras)} | {int(x['非空白字符']):,} |")
     intro = ['# 达标作品完整书目', '',
              f'{len(records)} 项 · {n:,} 个正文分件 · {m:,} 件附录 · 选本共 {total:,} 个非空白字符', '',
              '按原编号打开条目，可查选本、署名、校记、分章、附录、来源和完整 SHA-256。分件按校读目录计，可能是跨楼的一部分或合并的几章。附录不计入选本总字数。', '',

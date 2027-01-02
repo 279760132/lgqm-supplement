@@ -7305,6 +7305,8 @@ def main():
     require(len(read('chapters-401.csv'))==6 and sum(int(x['非空白字符'])for x in read('chapters-401.csv'))==455,'401分章')
     require(set(by_id(read('queue-402.csv')))==set(by_id(read('queue-401.csv'))),'402待核')
     require([len(read(x+'-402.csv'))for x in ['roll', 'roll-variants', 'roll-trials']]==[45, 4, 8],'402核稿')
+    require(set(by_id(read('queue-403.csv')))==set(by_id(read('queue-402.csv'))),'403待核')
+    require([len(read(x+'-403.csv'))for x in ['bonus', 'bonus-lines', 'bonus-posts', 'bonus-receipts', 'coverage']]==[2, 3, 1, 7, 3],'403核稿')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))

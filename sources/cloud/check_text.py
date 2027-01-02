@@ -52,7 +52,7 @@ def main():
             expected[name] = part['SHA256']
             parts.append(data)
         check(b''.join(parts) == full, key + '拼接')
-        if key in ('S0484', 'S0553', '2285', '2296', '2828'):
+        if key in ('S0484', 'S0553', '2285', '2296', '2828', '2044', 'N0051'):
             records = publish.load(f'text/{key}/bonus/index.csv')
             check(len(records) == (2 if key == 'S0553' else 1), key + '附页数')
             expected['bonus/index.csv'] = digest((folder / 'bonus/index.csv').read_bytes())
@@ -71,6 +71,8 @@ def main():
             proof = publish.load('bonus-018.csv')[0]['合读SHA256'] if key == 'S0484' else publish.load('sequence-017.csv')[0]['合读本SHA256']
             if key in ('2285', '2296', '2828'):
                 proof = next(x['合读SHA256'] for x in publish.load('bonus-399.csv') if x['编号'] == key)
+            if key in ('2044', 'N0051'):
+                proof = next(x['合读SHA256'] for x in publish.load('bonus-403.csv') if x['编号'] == key)
             check(digest(joined) == proof, key + '含附页合读本')
         sums = (folder / 'SHA256SUMS').read_text(encoding='utf-8').splitlines()
         check({f'{sha}  {name}' for name, sha in expected.items()} ==
