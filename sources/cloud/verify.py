@@ -7325,6 +7325,10 @@ def main():
     require([len(read(x+'-410.csv'))for x in ['flight', 'flight-archives']]==[4, 5],'410核稿')
     require(set(by_id(read('queue-411.csv')))==set(by_id(read('queue-410.csv'))),'411待核')
     require([len(read(x+'-411.csv'))for x in ['bunin', 'bunin-usage', 'bunin-trial']]==[12, 5, 1],'411核稿')
+    require(set(by_id(read('queue-412.csv')))==set(by_id(read('queue-411.csv'))),'412待核')
+    e412,=read('editions-412.csv')
+    require(e412['编号']=='2570-03' and e412['整理SHA256']==catalog['2570-03']['存本SHA256'],'412选本')
+    require([len(read(x+'-412.csv')) for x in ('chapters','chronicle-lines','chronicle-compare','chronicle-receipts')]==[1,16,10,7],'412章及附表')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
