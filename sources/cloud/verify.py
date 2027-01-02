@@ -7053,6 +7053,10 @@ def main():
     require(len(read('chapters-311.csv'))==10 and len(read('annex-311.csv'))==1 and all(catalog[k]['分类']=='G'for k in ('S0937','S0938','S0939','S0940')),'311资料')
     require(set(by_id(read('queue-312.csv')))==set(by_id(read('queue-311.csv'))),'312待核')
     require(len(read('voyage-312.csv'))==66 and sum(int(v['站方字数'])for v in read('voyage-312.csv'))==333439 and catalog['S0682']['分类']=='E','312目录')
+    e313=by_id(read('editions-313.csv'))
+    require(set(e313)=={'S0941','S0942','S0943'} and all(x['整理SHA256']==catalog[k]['存本SHA256']for k,x in e313.items()),'313三组回帖')
+    require(len(read('dispatch-posts-313.csv'))==3 and len(read('chapters-313.csv'))==3 and len(read('dispatch-project-313.csv'))==27,'313对照')
+    require(set(by_id(read('queue-313.csv')))==set(by_id(read('queue-312.csv'))),'313待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
