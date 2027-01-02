@@ -7339,6 +7339,10 @@ def main():
     v415=read('stories-coverage-415.csv')
     require(len(v415)==95 and sum(bool(x['选本'])for x in v415)==79 and sum(x['选本']=='2178-56'for x in v415)==1,'415分选')
     require(len(read('chapters-415.csv'))==1 and sum(int(x['非空白字符'])for x in read('chapters-415.csv'))==168,'415分章')
+    require(set(by_id(read('queue-416.csv')))==set(by_id(read('queue-415.csv'))),'416待核')
+    e416,=read('editions-416.csv')
+    require(e416['编号']=='2233-10' and e416['整理SHA256']==catalog['2233-10']['存本SHA256'],'416选本')
+    require([len(read(x+'-416.csv')) for x in ('chapters','petition-lines','petition-compare','petition-receipts','petition-posts')]==[1,48,5,7,13],'416章及附表')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
