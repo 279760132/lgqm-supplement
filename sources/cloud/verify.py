@@ -7200,6 +7200,8 @@ def main():
     require(set(by_id(read('queue-359.csv')))==set(by_id(read('queue-358.csv'))),'359待核')
     require(set(by_id(read('queue-360.csv')))==set(by_id(read('queue-359.csv'))),'360待核')
     require(len(read('author-posts-360.csv'))==33 and len(read('receipts-360.csv'))==7,'360发文与查档')
+    require(set(by_id(read('queue-361.csv')))==set(by_id(read('queue-360.csv'))),'361待核')
+    require([len(read(part+'-361.csv')) for part in ('terms','usage','trial')]==[14,11,3],'361用词及试校')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
