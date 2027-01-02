@@ -52,24 +52,26 @@ def main():
             expected[name] = part['SHA256']
             parts.append(data)
         check(b''.join(parts) == full, key + '拼接')
-        if key in ('S0484', 'S0553'):
+        if key in ('S0484', 'S0553', '2285', '2296', '2828'):
             records = publish.load(f'text/{key}/bonus/index.csv')
-            check(len(records) == (1 if key == 'S0484' else 2), key + '番外数')
+            check(len(records) == (2 if key == 'S0553' else 1), key + '附页数')
             expected['bonus/index.csv'] = digest((folder / 'bonus/index.csv').read_bytes())
-            check('(bonus/index.csv)' in toc, key + '番外索引')
+            check('(bonus/index.csv)' in toc, key + '附页索引')
             joint = parts.copy()
             for i, item in enumerate(records, 1):
                 name = f'bonus/{i:03d}.txt'
                 text = (folder / name).read_bytes()
                 after = int(item['接在正文章后'])
                 check(item['编号'] == key and item['文件'] == name[6:] and digest(text) == item['SHA256'], key + name)
-                check(after + i == int(item['合读次序']) and f'({name})' in toc, key + '番外位置')
-                check(len(''.join(text.decode().split())) == int(item['非空白字符']), key + '番外字数')
+                check(after + i == int(item['合读次序']) and f'({name})' in toc, key + '附页位置')
+                check(len(''.join(text.decode().split())) == int(item['非空白字符']), key + '附页字数')
                 joint.insert(after+i-1, text)
                 expected[name] = item['SHA256']
             joined = b'\n'.join(x.rstrip(b'\n') + b'\n' for x in joint)
             proof = publish.load('bonus-018.csv')[0]['合读SHA256'] if key == 'S0484' else publish.load('sequence-017.csv')[0]['合读本SHA256']
-            check(digest(joined) == proof, key + '含番外合读本')
+            if key in ('2285', '2296', '2828'):
+                proof = next(x['合读SHA256'] for x in publish.load('bonus-399.csv') if x['编号'] == key)
+            check(digest(joined) == proof, key + '含附页合读本')
         sums = (folder / 'SHA256SUMS').read_text(encoding='utf-8').splitlines()
         check({f'{sha}  {name}' for name, sha in expected.items()} ==
               {s for s in sums if not s.startswith('#')}, key + '校验清单')
