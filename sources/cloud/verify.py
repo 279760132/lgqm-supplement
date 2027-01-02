@@ -7259,6 +7259,8 @@ def main():
     require(len(read('bookmarks-385.csv'))==5 and len(read('receipts-385.csv'))==6,'385出处与查档')
     require(set(by_id(read('queue-386.csv')))==set(by_id(read('queue-385.csv'))),'386待核')
     require([len(read(x+'-386.csv')) for x in ('umikey-timeline','umikey-links','umikey-other','receipts','search')]==[46,11,2,7,7],'386过年')
+    require(set(by_id(read('queue-387.csv')))==set(by_id(read('queue-386.csv'))),'387待核')
+    require([len(read(x+'-387.csv')) for x in ('duty','duty-trials')]==[22,6],'387白大褂')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
