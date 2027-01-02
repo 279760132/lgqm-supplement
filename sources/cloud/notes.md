@@ -2919,3 +2919,7 @@ KIDSS433《临高启明 楔子 张天师祈禳天灾 庞公公误开封印》十
 ## 471 · [统治江南后的帝国新秩序](review-471.md)
 
 canius《统治江南后的帝国新秩序》一封4,499字，据灰机目录第164项及书信起结，原号2728转A。 选本 SHA-256 f428cb06c0d324d6b9abfbe14985e5a70a15a7e2b0b829c1a918a8d18ddacd2d
+
+## 472 · [焚楼·主线](review-472.md)
+
+fsb《焚楼》主线分存25章87,250字。 基线 SHA-256 099a9d7e71db00e14db9b7e2df3ba8585d9d2438246025aadfd66eaed6b85844，整理稿 SHA-256 01c81a9ac0d72c83e02e7e749960c8dc8be5caaef449e9057b8ddaeb2be065b8。
