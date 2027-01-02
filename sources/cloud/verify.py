@@ -7367,6 +7367,10 @@ def main():
     require([len(read(x+'-424.csv'))for x in ['outline', 'outline-posts', 'outline-author', 'outline-search']]==[15, 9, 223, 4],'424核稿')
     require(set(by_id(read('queue-425.csv')))==set(by_id(read('queue-424.csv'))),'425待核')
     require([len(read(x+'-425.csv'))for x in ['lin', 'receipts', 'search']]==[5, 7, 10],'425核稿')
+    require(set(by_id(read('queue-426.csv')))==set(by_id(read('queue-425.csv'))),'426待核')
+    e426,=read('editions-426.csv')
+    require(e426['编号']=='S0289-08' and e426['整理SHA256']==catalog['S0289-08']['存本SHA256'],'426选本')
+    require([len(read(x+'-426.csv')) for x in ['chapters', 'wedding-lines', 'wedding-coverage', 'wedding-readings', 'wedding-receipts']]==[3, 52, 30, 11, 7],'426章及附表')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
