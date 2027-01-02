@@ -7218,6 +7218,8 @@ def main():
     require(set(by_id(read('queue-367.csv')))==set(by_id(read('queue-366.csv'))),'367待核')
     require(set(by_id(read('queue-368.csv')))==set(by_id(read('queue-367.csv'))),'368待核')
     require(len(read('serial-posts-368.csv'))==11 and len(read('receipts-368.csv'))==12,'368发文与查档')
+    require(set(by_id(read('queue-369.csv')))==set(by_id(read('queue-368.csv'))),'369待核')
+    require(len(read('release-status-369.csv'))==30 and sum(int(x['正文分件']) for x in read('release-status-369.csv'))==105,'369公开稿')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
