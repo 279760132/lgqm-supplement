@@ -7043,6 +7043,10 @@ def main():
     require(set(e308)=={'S0009-01'} and all(catalog[k]['存本SHA256']==r['整理SHA256'] for k,r in e308.items()),'308铁路')
     require(len(read('rail-edits-308.csv'))==25 and len(read('chapters-308.csv'))==3 and len(read('rail-project-308.csv'))==11,'308逐章')
     require(set(by_id(read('queue-308.csv')))==set(by_id(read('queue-307.csv'))),'308待核')
+    e309=by_id(read('editions-309.csv'))
+    require(set(e309)=={'S0933','S0934','S0935'} and all(x['整理SHA256']==catalog[k]['存本SHA256']for k,x in e309.items()),'309三组回帖')
+    require(len(read('dispatch-posts-309.csv'))==3 and len(read('chapters-309.csv'))==3 and len(read('dispatch-project-309.csv'))==27,'309对照')
+    require(set(by_id(read('queue-309.csv')))==set(by_id(read('queue-308.csv'))),'309待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
