@@ -7547,6 +7547,9 @@ def main():
     require([len(read(x+'-486.csv')) for x in ['chapters','overlap']]==[3,12],'486章及同文')
     require(set(by_id(read('queue-487.csv')))==set(by_id(read('queue-486.csv'))),'487待核')
     require(len(read('chapters-487.csv'))==1 and by_id(read('editions-487.csv'))['2031']==by_id(read('editions-012.csv'))['2031'] and catalog['2031']['存本SHA256']==read('editions-487.csv')[0]['整理SHA256'],'487沿用012全段')
+    require(by_id(read('editions-488.csv'))['S0973']['整理SHA256']==catalog['S0973']['存本SHA256'],'488选本')
+    require([len(read('telegram-'+x+'-488.csv'))for x in ('lines','posts','compare','links')]==[3,11,9,4],'488发文')
+    require(set(by_id(read('queue-488.csv')))==set(by_id(read('queue-487.csv'))),'488待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
