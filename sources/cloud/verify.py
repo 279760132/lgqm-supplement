@@ -7429,6 +7429,9 @@ def main():
     require(len(read('chapters-448.csv'))==1 and by_id(read('editions-448.csv'))['2290']['整理SHA256']==catalog['2290']['存本SHA256'] and by_id(read('editions-448.csv'))['2290']['基线SHA256']==checks['2290']['原存本SHA256'],'448分件')
     require(set(by_id(read('queue-449.csv')))==set(by_id(read('queue-448.csv'))),'449待核')
     require([len(read(x+'-449.csv'))for x in ['entry', 'receipts', 'search', 'references', 'qiong']]==[16, 13, 7, 10, 8],'449核稿')
+    require(by_id(read('editions-450.csv'))['S0968']['整理SHA256']==catalog['S0968']['存本SHA256'],'450选本')
+    require(len(read('motion-lines-450.csv'))==11 and len(read('motion-compare-450.csv'))==2,'450原位')
+    require(set(by_id(read('queue-450.csv')))==set(by_id(read('queue-449.csv'))),'450待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
