@@ -599,7 +599,7 @@ def main():
             require(k not in editions and r['基线SHA256']==checks[k]['原存本SHA256'],k)
         else:
             require(r['基线SHA256']==editions[k]['整理SHA256'] and r['基线字符']==editions[k]['整理字符'],k)
-        require(r['归一SHA256']==checks[k]['归一SHA256'] and r['整理SHA256']==catalog[k]['存本SHA256'],k)
+        require(r['归一SHA256']==checks[k]['归一SHA256'] and r['整理SHA256']==(by_id(read('editions-327.csv'))[k]['基线SHA256'] if k=='S0102' else catalog[k]['存本SHA256']),k)
         editions[k]=r
     e110=by_id(read('editions-110.csv'))
     require(set(e110)=={'S0378','S0882','S0883','S0884'},'110版本')
@@ -729,6 +729,9 @@ def main():
     e324,=read('editions-324.csv')
     require(e324['编号']=='S0775' and by_id(read('editions-037.csv'))['S0775']['整理SHA256']==e324['基线SHA256'] and e324['整理字符']=='2227' and e324['整理SHA256']==catalog['S0775']['存本SHA256'],'324版本承接')
     editions['S0775']=e324
+    e327,=read('editions-327.csv')
+    require(e327['编号']=='S0102' and e109['S0102']['整理SHA256']==e327['基线SHA256'] and e327['整理字符']=='212010' and e327['整理SHA256']==catalog['S0102']['存本SHA256'],'327版本承接')
+    editions['S0102']=e327
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -7107,6 +7110,8 @@ def main():
     require(set(by_id(read('queue-326.csv')))==set(by_id(read('queue-325.csv'))),'326待核')
     require(len(read('files-parts-326.csv'))==12 and len(read('files-lines-326.csv'))==448 and len(read('files-notes-326.csv'))==10,'326连载')
     require(by_id(read('review-326.csv'))['2680']['原选本SHA256']==catalog['2680']['存本SHA256'],'326保留选本')
+    require(set(by_id(read('queue-327.csv')))==set(by_id(read('queue-326.csv')))-{'S0102'},'327待核')
+    require(len(read('chapters-327.csv'))==28 and len(read('annex-327.csv'))==2 and len(read('pieces-327.csv'))==28,'327分件')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
