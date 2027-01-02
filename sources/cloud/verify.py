@@ -7277,6 +7277,12 @@ def main():
     require([len(read(x+'-392.csv')) for x in ('matches','receipts')]==[6,6],'392题名近句')
     require(set(by_id(read('queue-393.csv')))==set(by_id(read('queue-392.csv'))),'393待核')
     require([len(read(x+'-393.csv')) for x in ('deng-toc','deng-posts','deng-trial','receipts')]==[19,22,1,8],'393目录及实收')
+    require(set(by_id(read('queue-394.csv')))==set(by_id(read('queue-393.csv'))),'394待核')
+    e394,=read('editions-394.csv')
+    require(e394['编号']=='2178-04' and e394['整理SHA256']==catalog['2178-04']['存本SHA256'],'394选本')
+    v394=read('stories-coverage-394.csv')
+    require(len(v394)==95 and sum(bool(x['选本'])for x in v394)==72 and sum(x['选本']=='2178-04'for x in v394)==20,'394分选')
+    require(len(read('chapters-394.csv'))==20 and sum(int(x['非空白字符'])for x in read('chapters-394.csv'))==1930,'394分章')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
