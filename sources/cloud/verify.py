@@ -7606,6 +7606,10 @@ def main():
     require([len(read(z+'-501.csv'))for z in ('reply-posts','reply-lines','platforms')]==[9,14,7],'501来源')
     require(set(by_id(read('queue-501.csv')))==set(by_id(read('queue-500.csv'))),'501待核')
     require(sum(int(x['整理字符'])for x in read('editions-501.csv'))==483,'501两篇')
+    require(set(by_id(read('queue-502.csv')))==set(by_id(read('queue-501.csv')))-{'S0049'} and catalog['S0049']['分类']=='F' and len(read('treaty-map-502.csv'))==41,'502待核')
+    e502,=read('editions-502.csv')
+    require(e502['编号']=='S0049-24' and e502['整理SHA256']==catalog['S0049-24']['存本SHA256'],'502选本')
+    require([len(read(x+'-502.csv')) for x in ['chapters','overlap']]==[15,6],'502章及同文')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
