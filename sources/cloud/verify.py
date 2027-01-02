@@ -7451,6 +7451,9 @@ def main():
     require(len(read('chapters-456.csv'))==1 and by_id(read('editions-456.csv'))['2834']['整理SHA256']==catalog['2834']['存本SHA256'] and by_id(read('editions-456.csv'))['2834']==by_id(read('editions-195.csv'))['2834'] and checks['2834']['原存本SHA256']==catalog['2834']['存本SHA256'],'456分件')
     require(set(by_id(read('queue-457.csv')))==set(by_id(read('queue-456.csv'))),'457待核')
     require([len(read(x+'-457.csv'))for x in ['entry', 'receipts', 'search', 'chapters-map', 'trial', 'cross']]==[14, 34, 17, 17, 1, 5],'457核稿')
+    require(by_id(read('editions-458.csv'))['S0970']['整理SHA256']==catalog['S0970']['存本SHA256'],'458选本')
+    require(len(read('parcel-lines-458.csv'))==7 and len(read('parcel-images-458.csv'))==3 and len(read('parcel-compare-458.csv'))==6,'458原位')
+    require(set(by_id(read('queue-458.csv')))==set(by_id(read('queue-457.csv'))),'458待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
