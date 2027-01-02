@@ -7393,6 +7393,8 @@ def main():
     require([len(read(x+'-433.csv'))for x in ['liu-lines', 'liu-links', 'receipts', 'project']]==[4, 4, 6, 2],'433核稿')
     require(set(by_id(read('queue-434.csv')))==set(by_id(read('queue-433.csv'))),'434待核')
     require([len(read(x+'-434.csv'))for x in ['post-map', 'post-evidence', 'receipts']]==[191, 23, 15],'434核稿')
+    require(set(by_id(read('queue-435.csv')))==set(by_id(read('queue-434.csv'))),'435待核')
+    require([len(read(x+'-435.csv'))for x in ['clerks-positions', 'clerks-usage', 'clerks-discussion', 'clerks-readings']]==[39, 27, 8, 2],'435核稿')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
