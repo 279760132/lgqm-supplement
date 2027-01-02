@@ -7371,6 +7371,8 @@ def main():
     e426,=read('editions-426.csv')
     require(e426['编号']=='S0289-08' and e426['整理SHA256']==catalog['S0289-08']['存本SHA256'],'426选本')
     require([len(read(x+'-426.csv')) for x in ['chapters', 'wedding-lines', 'wedding-coverage', 'wedding-readings', 'wedding-receipts']]==[3, 52, 30, 11, 7],'426章及附表')
+    require(set(by_id(read('queue-427.csv')))==set(by_id(read('queue-426.csv'))),'427待核')
+    require([len(read(x+'-427.csv'))for x in ['river-parts', 'river-posts', 'river-review', 'river-receipts']]==[7, 10, 15, 7],'427核稿')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
