@@ -738,6 +738,9 @@ def main():
     e430,=read('editions-430.csv')
     require(e430['编号']=='S0638' and e430['基线SHA256']==checks['S0638']['原存本SHA256'] and e430['整理字符']=='6778' and e430['整理SHA256']==catalog['S0638']['存本SHA256'],'430校读')
     editions['S0638']=e430
+    e432,=read('editions-432.csv')
+    require(e432['编号']=='S0635' and e432['基线SHA256']==checks['S0635']['原存本SHA256'] and e432['整理字符']=='13977' and e432['整理SHA256']==catalog['S0635']['存本SHA256'],'432校读')
+    editions['S0635']=e432
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -1340,7 +1343,7 @@ def main():
         more=[q for q in aux16 if q['编号']==k]
         require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
         require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
-        require(x['存本SHA256']==(e45[k]['基线SHA256'] if k in ['2246'] else (e55[k]['基线SHA256'] if k=='S0654' else e79[k]['基线SHA256'] if k in ('S0416','S0443') else e338['基线SHA256'] if k=='2440' else catalog[k]['存本SHA256'])) and x['署名']==('挣扎的一生 / 举个栗子' if k=='2440' else ('伊格德拉修' if k=='2246' else catalog[k]['署名'])),k)
+        require(x['存本SHA256']==(e45[k]['基线SHA256'] if k in ['2246'] else (e55[k]['基线SHA256'] if k=='S0654' else e79[k]['基线SHA256'] if k in ('S0416','S0443') else by_id(read('editions-432.csv'))[k]['基线SHA256'] if k=='S0635' else e338['基线SHA256'] if k=='2440' else catalog[k]['存本SHA256'])) and x['署名']==('挣扎的一生 / 举个栗子' if k=='2440' else ('伊格德拉修' if k=='2246' else catalog[k]['署名'])),k)
         start=1
         for group in (sub,more):
             for i,q in enumerate(group,1):
@@ -7384,6 +7387,8 @@ def main():
     require(len(read('chapters-430.csv'))==5 and len(read('annex-430.csv'))==1,'430分件')
     require(set(by_id(read('queue-431.csv')))==set(by_id(read('queue-430.csv'))),'431待核')
     require(len(read('chapters-431.csv'))==5 and by_id(read('editions-431.csv'))['2080']['整理SHA256']==catalog['2080']['存本SHA256']==checks['2080']['原存本SHA256'],'431分件')
+    require(set(by_id(read('queue-432.csv')))==set(by_id(read('queue-431.csv')))-{'S0635'},'432待核')
+    require(len(read('chapters-432.csv'))==10 and len(read('annex-432.csv'))==2,'432分件')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
