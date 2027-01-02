@@ -720,6 +720,9 @@ def main():
     for key,item in e316.items():
         require(item['基线SHA256']==by_id(read('release-033.csv'))[key]['选本SHA256'] and item['整理SHA256']==catalog[key]['存本SHA256'],'316版本承接')
         editions[key]=item
+    e319,=read('editions-319.csv')
+    require(e319['编号']=='2642' and editions['2642']['整理SHA256']==e319['基线SHA256'] and catalog['2642']['存本SHA256']==e319['整理SHA256'] and e319['整理字符']=='3695','319版本承接')
+    editions['2642']=e319
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -1427,7 +1430,7 @@ def main():
         more=[q for q in aux18 if q['编号']==k]
         require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
         require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
-        require(x['存本SHA256']==(editions[k]['基线SHA256'] if k=='S0451' else (e42[k]['基线SHA256'] if k in ['S0259', 'S0282', 'S0322'] else (e46[k]['基线SHA256'] if k in ['2182'] else (e54[k]['基线SHA256'] if k in ['S0238'] else e58[k]['基线SHA256'] if k=='S0124' else e82[k]['基线SHA256'] if k=='S0768' else catalog[k]['存本SHA256'])))) and x['署名']==catalog[k]['署名'],k)
+        require(x['存本SHA256']==(editions[k]['基线SHA256'] if k in ('S0451','2642') else (e42[k]['基线SHA256'] if k in ['S0259', 'S0282', 'S0322'] else (e46[k]['基线SHA256'] if k in ['2182'] else (e54[k]['基线SHA256'] if k in ['S0238'] else e58[k]['基线SHA256'] if k=='S0124' else e82[k]['基线SHA256'] if k=='S0768' else catalog[k]['存本SHA256'])))) and x['署名']==catalog[k]['署名'],k)
         start=1
         for group in (sub,more):
             for i,q in enumerate(group,1):
@@ -7078,6 +7081,9 @@ def main():
     require(by_id(read('editions-318.csv'))['S0944']['整理SHA256']==catalog['S0944']['存本SHA256'],'318仿新闻')
     require(len(read('reform-lines-318.csv'))==13 and len(read('reform-posts-318.csv'))==7 and len(read('reform-project-318.csv'))==23,'318逐段')
     require(set(by_id(read('queue-318.csv')))==set(by_id(read('queue-317.csv'))),'318待核')
+    require(set(by_id(read('queue-319.csv')))==set(by_id(read('queue-318.csv'))),'319待核')
+    require(len(read('ridge-posts-319.csv'))==28 and len(read('ridge-names-319.csv'))==7,'319署名与时序')
+    require([i for i,(a,b) in enumerate(zip([x for x in read('chapters-018.csv')if x['编号']=='2642'],read('chapters-319.csv'),strict=True),1) if a!=b]==[2],'319章序')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
