@@ -1,0 +1,5 @@
+﻿编号,发文号,位置段,首位,末位,非空白字符,位置SHA256,校记,来源
+S0951,12084522,1,1,19,19,afd66a174f0350e65fbbb2ef72966f1aba0128e9fdb12d2a9838222b57a02714,时间、地点和人物,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/765621.md#L36-L38
+S0951,12084522,2,20,68,49,0de8a2777b5a4c5975a128bf79c03af342a75a219f686f975958f6bcbab80c34,第一名毕业生,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/765621.md#L36-L38
+S0951,12084522,3,69,111,43,5d7a2d896a091bb7e7da7058ba75d271ee6ddcb5a7208ebbb09146d2586cfa9b,第二名毕业生,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/765621.md#L36-L38
+S0951,12084522,4,112,162,51,a084b4eca99c5d3bf41493b3216a8c601ed32dd2992858eeb12ecbe71ebe6493,第三名毕业生，末句收束,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/765621.md#L36-L38
