@@ -1,8 +1,8 @@
 ﻿编号,作品,类别,进度,证据表
-S0001,元老院的牛马,E,有专项核查记录,leads-011.csv
-S0004,黑尔之役,E,有专项核查记录,leads-013.csv、receipts-199.csv、receipts-428.csv
+S0001,元老院的牛马,E,有专项核查记录,leads-011.csv、receipts-445.csv
+S0004,黑尔之役,E,有专项核查记录,leads-013.csv、receipts-199.csv、receipts-428.csv、receipts-445.csv
 S0005,面首,D,已取旧页连载,leads-013.csv、review-200.csv
-S0008,辽东攻略,E,有专项核查记录,leads-013.csv、receipts-199.csv
+S0008,辽东攻略,E,有专项核查记录,leads-013.csv、receipts-199.csv、receipts-445.csv
 S0015,平越事记,E,有专项核查记录,evidence-003.csv、receipts-206.csv
 S0016,华中风云,E,有专项核查记录,leads-014.csv、receipts-206.csv
 S0017,吴明晋自述：我的后半生,E,有专项核查记录,leads-013.csv、receipts-196.csv

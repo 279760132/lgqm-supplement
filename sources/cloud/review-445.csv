@@ -1,0 +1,12 @@
+﻿编号,作品,署名,分类,核对事项,选本SHA256,来源
+S0001,元老院的牛马,大口大口吃,E,445复核183个章节ID，182至183由380跳至1210，目录顺接。两端未获快照，题名与作者联合检索未见可用正文,,https://lgqmonline.top/plugin.php?id=novel:work&wid=10
+S0004,黑尔之役,AntonFlyMa,E,445按64个章节ID及首末题名追查，43与64章无快照。咖啡与电波、当文德嗣遇上周文王未发现外部版本,,https://lgqmonline.top/plugin.php?id=novel:work&wid=15
+S0008,辽东攻略,nqstvqefcp,E,445复核70个章节ID。第2与70章未取快照。末段副题联合检索未得正文，旧帖所指71至75章仍需查证,,https://lgqmonline.top/plugin.php?id=novel:work&wid=36
+2113,临高时报的土著写手,深海鱼类,A,445旧页10行北朝33756原址和静态地址查档未返回快照，保留约稿与评稿两件及未完标记,46893736f66b559b77e0f265915ccdcc976f074fed63e7b607d79c85fc6f4e59,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%B4%E9%AB%98%E6%97%B6%E6%8A%A5%E7%9A%84%E5%9C%9F%E8%91%97%E5%86%99%E6%89%8B.txt#L29-L111
+2065,三八节特别篇,zltts1,A,445贴吧2891866229原链及只看楼主地址未返快照，第三节未见,c8e343c8c6f787cc41a46539a70274c0de9ce095234a9c47b0abad6f9cf24d59,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%89%E5%85%AB%E8%8A%82%E7%89%B9%E5%88%AB%E7%AF%87.txt#L33-L94
+2080,东方见闻录（节选）,zltts1,A,445查4372772611和4394513614原链及只看楼主共四址，未见快照。按副题及目的地查，另见两版613300同一题录，仍追4399934968第五节改稿及六七节,914aa037fd37701b7d496c535852ed8f3b6273695e00eb24150922fd3eada46a,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%9C%E6%96%B9%E8%A7%81%E9%97%BB%E5%BD%95%EF%BC%88%E8%8A%82%E9%80%89%EF%BC%89.txt#L37-L163
+2846,阿贵正传,波尔布特,B,445同署2016年7月6日北朝653942第138行提本题及他作借用，早于2019续完，不含三处明字。4068288677两入口未返快照，三项试校不改,cf3fbda194a8577ada1158575bd2dc78e0df8d8835a15ad1d5b928c46ea68122,https://lgqmonline.top/thread-3525-1-1.html#pid532225720
+S0098-F,澳宋故事会·我为什么是一名盗贼,邓子睿,D,445按引题及澳宋共查25项返回，仅见项目内记录，未获周春兰投信后文,c233710c236edb362fbf34bf4d8829ce737e808296c5d1461d992ffe05e69c0f,https://lgqmonline.top/thread-21205-1-1.html#pid532631614
+S0005,面首,lop717211,D,445面首与lop717211合查，前25项仅项目记录，第七章仍追第31楼,26445f6d1f0239d600d0ae5935b5ebbef420d3409c60de2f03a63a239a3eaae4,https://lgqmonline.top/plugin.php?id=novel:work&wid=21
+S0924,与光辉同在——绝地的英雄们·两广攻略中的右路军作战,btiger333,D,445按题名、署名及两广攻略交叉查，两版714962同帖仅见前言、后记和回引。未见简纲对应主文,9eacab2cab3063e7caa8d99a2be86f0abaf7653ad52636ad34811a861c0181d5,https://github.com/lzjluzijie/beichao/blob/d8efbfb93aa4b130e1cdd1b8a41b89b97275bbaa/content/beichao/714962.md#L54-L178
+2434,抗髡义士传,叮当狸 等,A,445原第2题北朝、另排本与集本六段同。引号两处可逆校样，泉国公后三星仍缺明字。第3题引诗前五段三本同，年位和姓名代称未改。两题未混入原六篇,e471935d2efb24296e540ed6464faed3c1a35944a6a7a13c6ec64debeda06ef1,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%8A%97%E9%AB%A1%E4%B9%89%E5%A3%AB%E4%BC%A0.txt#L26
