@@ -7373,6 +7373,8 @@ def main():
     require([len(read(x+'-426.csv')) for x in ['chapters', 'wedding-lines', 'wedding-coverage', 'wedding-readings', 'wedding-receipts']]==[3, 52, 30, 11, 7],'426章及附表')
     require(set(by_id(read('queue-427.csv')))==set(by_id(read('queue-426.csv'))),'427待核')
     require([len(read(x+'-427.csv'))for x in ['river-parts', 'river-posts', 'river-review', 'river-receipts']]==[7, 10, 15, 7],'427核稿')
+    require(set(by_id(read('queue-428.csv')))==set(by_id(read('queue-427.csv'))),'428待核')
+    require([len(read(x+'-428.csv'))for x in ['receipts', 'retry-prior', 'retry-scope']]==[15, 18, 2],'428核稿')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
@@ -7436,6 +7438,9 @@ def main():
     leads425=set(['S0184', 'S0394', 'S0399'])
     require(leads425<={x['编号']for x in read('receipts-425.csv')}&original,'425原线索回执')
     for k in leads425:refs[k].append('receipts-425.csv')
+    leads428=set(['S0004', 'S0144', 'S0493', 'S0505', 'S0518', 'S0643', 'S0723', 'S0184'])
+    require(leads428<={x['编号']for x in read('receipts-428.csv')}&original,'428原线索回执')
+    for k in leads428:refs[k].append('receipts-428.csv')
     for k,x in progress.items():
         require(x['类别']==catalog[k]['分类'] and x['作品']==catalog[k]['作品'],k)
         require(x['证据表']==('、'.join(refs[k]) or 'leads.md'),k)

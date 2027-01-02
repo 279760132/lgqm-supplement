@@ -1,6 +1,6 @@
 ﻿编号,作品,类别,进度,证据表
 S0001,元老院的牛马,E,有专项核查记录,leads-011.csv
-S0004,黑尔之役,E,有专项核查记录,leads-013.csv、receipts-199.csv
+S0004,黑尔之役,E,有专项核查记录,leads-013.csv、receipts-199.csv、receipts-428.csv
 S0005,面首,D,已取旧页连载,leads-013.csv、review-200.csv
 S0008,辽东攻略,E,有专项核查记录,leads-013.csv、receipts-199.csv
 S0015,平越事记,E,有专项核查记录,evidence-003.csv、receipts-206.csv
@@ -91,7 +91,7 @@ S0139,长沙流河,E,有专项核查记录,leads-015.csv、receipts-216.csv
 S0140,第一共和国的兴亡——第一共和国编年史,E,有专项核查记录,leads-015.csv、receipts-216.csv
 S0141,圣船春秋,E,有专项核查记录,leads-015.csv、receipts-216.csv
 S0142,戊寅之变,E,有专项核查记录,leads-015.csv、receipts-216.csv
-S0144,晨星帝国：当核潜艇来到临高,E,有专项核查记录,leads-015.csv、receipts-216.csv
+S0144,晨星帝国：当核潜艇来到临高,E,有专项核查记录,leads-015.csv、receipts-216.csv、receipts-428.csv
 S0145,骗局,E,有专项核查记录,leads-015.csv、receipts-216.csv
 S0146,江华岛之战（丙子胡乱）,E,有专项核查记录,leads-010.csv、receipts-216.csv
 S0147,1635年潮州陷落前的一个月,E,有专项核查记录,leads-015.csv、receipts-216.csv
@@ -118,7 +118,7 @@ S0177,东经122度,E,有专项核查记录,leads-015.csv、receipts-219.csv
 S0180,战国再起计划,E,有专项核查记录,leads-015.csv、receipts-219.csv
 S0181,劳动光荣,E,有专项核查记录,leads-012.csv、receipts-219.csv
 S0182,澳宋征服中亚战争回忆录,E,有专项核查记录,leads-007.csv、receipts-219.csv
-S0184,东路军潮州攻略,E,有专项核查记录,leads-015.csv、receipts-219.csv、receipts-425.csv
+S0184,东路军潮州攻略,E,有专项核查记录,leads-015.csv、receipts-219.csv、receipts-425.csv、receipts-428.csv
 S0185,安汶热作园随笔--农委会橡胶园王蕾鹏,E,有专项核查记录,leads-007.csv、directory-135.csv、directory-219.csv、receipts-219.csv
 S0186,黄海洪波,E,有专项核查记录,leads-015.csv、receipts-219.csv
 S0187,迁都前的十二时辰,E,有专项核查记录,leads-016.csv、receipts-219.csv
@@ -326,7 +326,7 @@ S0489,浮游地私人工作学习日记,E,有专项核查记录,leads-018.csv、
 S0490,恐怖分子阿才------打倒万恶的元老院！,E,有专项核查记录,leads-006.csv、receipts-228.csv
 S0491,知更玫瑰,E,有专项核查记录,leads-012.csv、receipts-240.csv、receipts-243.csv
 S0492,乐老二在梧州---土改剿匪,E,有专项核查记录,leads-006.csv、receipts-228.csv
-S0493,超级奶爸,E,有专项核查记录,leads-018.csv、directory-135.csv、directory-219.csv、receipts-240.csv
+S0493,超级奶爸,E,有专项核查记录,leads-018.csv、directory-135.csv、directory-219.csv、receipts-240.csv、receipts-428.csv
 S0495,护卫总局新来的年轻人,E,有专项核查记录,leads-012.csv、receipts-240.csv
 S0496,大明1644,E,有专项核查记录,leads-018.csv、receipts-240.csv
 S0497,乐老二在东莞--以购代征,E,有专项核查记录,leads-006.csv、receipts-228.csv
@@ -335,7 +335,7 @@ S0500,执剑者们,E,有专项核查记录,leads-018.csv、directory-135.csv、d
 S0501,未曾设想的道路,E,有专项核查记录,leads-010.csv、directory-135.csv、receipts-240.csv
 S0502,A计划,E,有专项核查记录,evidence-003.csv、receipts-247.csv
 S0503,大陆渗透攻略,E,有专项核查记录,leads-018.csv、receipts-247.csv
-S0505,朔州名吃豌豆粥,E,有专项核查记录,leads-018.csv、receipts-247.csv
+S0505,朔州名吃豌豆粥,E,有专项核查记录,leads-018.csv、receipts-247.csv、receipts-428.csv
 S0506,立春号爆炸档案,E,有专项核查记录,leads-012.csv、receipts-247.csv、crosslinks-294.csv
 S0507,轮胎上的澳宋,E,有专项核查记录,leads-018.csv、directory-135.csv、directory-219.csv、receipts-247.csv
 S0508,澳宋华尔街,D,已取旧页连载,evidence-003.csv、directory-135.csv、review-142.csv
@@ -347,7 +347,7 @@ S0513,诗里亚的原油,E,有专项核查记录,leads-018.csv、receipts-189.cs
 S0515,朔方辰星高,D,已取旧页连载,leads-018.csv、directory-135.csv、review-142.csv
 S0516,舌尖上的澳宋—中式澳餐,E,有专项核查记录,leads-012.csv、receipts-247.csv
 S0517,平平无奇的澳宋商馆,E,有专项核查记录,leads-018.csv、receipts-247.csv
-S0518,水天一色,E,有专项核查记录,leads-018.csv、receipts-247.csv
+S0518,水天一色,E,有专项核查记录,leads-018.csv、receipts-247.csv、receipts-428.csv
 S0519,新大西岛2,E,有专项核查记录,leads-018.csv、receipts-247.csv
 S0520,规划民日记,E,有专项核查记录,leads-018.csv、receipts-247.csv
 S0521,解元老接受质询时的上午,E,有专项核查记录,leads-018.csv、receipts-247.csv
@@ -445,7 +445,7 @@ S0636,毕生案谣言四起，王企益乱点鸳鸯,E,有专项核查记录,lead
 S0637,外线博弈,E,有专项核查记录,leads-018.csv、receipts-259.csv
 S0640,临高启明之帝国重生,E,有专项核查记录,leads-018.csv、receipts-259.csv
 S0642,苍穹下的蓝天—澳宋化工精益生产记实,E,有专项核查记录,leads-018.csv、receipts-259.csv
-S0643,新旧之争,E,有专项核查记录,leads-018.csv、receipts-259.csv
+S0643,新旧之争,E,有专项核查记录,leads-018.csv、receipts-259.csv、receipts-428.csv
 S0645,黑旗舰队前传：无名逆流,E,有专项核查记录,leads-012.csv、receipts-259.csv
 S0646,蝴蝶与棋子,E,有专项核查记录,leads-018.csv、receipts-259.csv
 S0648,舌尖上的澳宋·7-11与小老板海苔,E,有专项核查记录,leads-012.csv、receipts-259.csv
@@ -501,7 +501,7 @@ S0719,监狱改革计划(续),E,有专项核查记录,leads-010.csv、receipts-2
 S0720,吴明晋的自述1:海贼乘铁船而来,E,有专项核查记录,leads-010.csv、receipts-281.csv
 S0721,龙傲天在临高,E,有专项核查记录,leads-010.csv、directory-135.csv、receipts-281.csv
 S0722,一场针对凤凰山庄乃至澳宋国家的黑公关狂欢,A,已取完篇并核准,leads-010.csv、leads-011.csv、review-117.csv
-S0723,临高十年,E,有专项核查记录,leads-010.csv、receipts-281.csv
+S0723,临高十年,E,有专项核查记录,leads-010.csv、receipts-281.csv、receipts-428.csv
 S0724,澳宋治下由元老组织主持的第一场小范围集体婚礼,B,已取完篇待校,leads-010.csv、leads-011.csv、review-120.csv
 S0725,王飒在东北,E,有专项核查记录,leads-010.csv、receipts-281.csv
 S0730,格子裙俱乐部,H,有专项核查记录,evidence-003.csv、directory-135.csv
