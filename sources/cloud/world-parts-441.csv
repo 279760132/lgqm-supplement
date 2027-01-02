@@ -1,0 +1,5 @@
+﻿编号,分件,编辑说明题,旧页起,旧页止,非空白字符,原区间SHA256,含件间空行SHA256,来源
+2368,1,田御史赴任途中,25,57,2864,83fc403a69bfd64ece7588eb0c6fef49534ce38acfaae54dbb4ecc8cf39bb269,74214a6422240dd372b5d7d5d0aaff6dec417388d93c713c119fa9490b3ebef5,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/广州大世界2.txt#L25-L57
+2368,2,广州大世界的筹建与回顾,59,83,2232,f7880854d37fc48c4b001c6014548b0d890bb329850c0f1b8ad2bd055c2c9c81,77ba6489ebddc1c01c0cd276b395ca367fab65768c662fa0a636b9743e612448,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/广州大世界2.txt#L59-L83
+2368,3,招工与地下市场,85,97,1577,67b2da82d3427d4234c2654cc9b84749f211b385da87f39026726f5701773b09,67b2da82d3427d4234c2654cc9b84749f211b385da87f39026726f5701773b09,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/广州大世界2.txt#L85-L97
+2368,0,现存全段，未完,25,97,6673,882acbf2a26a95305ef4048a1a5dfc1b7981d10d32119232ca8be42482bfd1f1,882acbf2a26a95305ef4048a1a5dfc1b7981d10d32119232ca8be42482bfd1f1,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/广州大世界2.txt#L25-L97
