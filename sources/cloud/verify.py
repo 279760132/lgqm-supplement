@@ -7321,6 +7321,8 @@ def main():
     require([len(read(x+'-408.csv')) for x in ('chapters','report-lines','report-compare','report-receipts')]==[1,8,10,7],'408章及附表')
     require(set(by_id(read('queue-409.csv')))==set(by_id(read('queue-408.csv'))),'409待核')
     require([len(read(x+'-409.csv'))for x in ['night', 'night-files']]==[5, 3],'409核稿')
+    require(set(by_id(read('queue-410.csv')))==set(by_id(read('queue-409.csv'))),'410待核')
+    require([len(read(x+'-410.csv'))for x in ['flight', 'flight-archives']]==[4, 5],'410核稿')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
