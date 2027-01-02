@@ -726,6 +726,9 @@ def main():
     e320,=read('editions-320.csv')
     require(e320['编号']=='S0633' and by_id(read('editions-012.csv'))['S0633']['整理SHA256']==e320['基线SHA256'] and e320['整理字符']=='12142' and e320['整理SHA256']==catalog['S0633']['存本SHA256'],'320版本承接')
     editions['S0633']=e320
+    e324,=read('editions-324.csv')
+    require(e324['编号']=='S0775' and by_id(read('editions-037.csv'))['S0775']['整理SHA256']==e324['基线SHA256'] and e324['整理字符']=='2227' and e324['整理SHA256']==catalog['S0775']['存本SHA256'],'324版本承接')
+    editions['S0775']=e324
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -1479,7 +1482,7 @@ def main():
         more=[q for q in aux19 if q['编号']==k]
         require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
         require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
-        require(x['存本SHA256']==(by_id(read('editions-036.csv'))[k]['基线SHA256'] if k=='S0380' else e41[k]['基线SHA256'] if k=='S0254' else editions[k]['基线SHA256'] if k in ('S0775','S0153') else (e42[k]['基线SHA256'] if k in ['S0209'] else (e43[k]['基线SHA256'] if k in ['S0043', 'S0228'] else catalog[k]['存本SHA256']))) and x['署名']==catalog[k]['署名'],k)
+        require(x['存本SHA256']==(by_id(read('editions-036.csv'))[k]['基线SHA256'] if k=='S0380' else e41[k]['基线SHA256'] if k=='S0254' else e37[k]['基线SHA256'] if k=='S0775' else editions[k]['基线SHA256'] if k=='S0153' else (e42[k]['基线SHA256'] if k in ['S0209'] else (e43[k]['基线SHA256'] if k in ['S0043', 'S0228'] else catalog[k]['存本SHA256']))) and x['署名']==catalog[k]['署名'],k)
         start=1
         for group in (sub,more):
             for i,q in enumerate(group,1):
@@ -2381,7 +2384,7 @@ def main():
         more=[q for q in aux37 if q['编号']==k]
         require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
         require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
-        require(x['存本SHA256']==catalog[k]['存本SHA256'] and x['署名']==catalog[k]['署名'],k)
+        require(x['存本SHA256']==(e324['基线SHA256'] if k=='S0775' else catalog[k]['存本SHA256']) and x['署名']==catalog[k]['署名'],k)
         start=1
         for group in (sub,more):
             for i,q in enumerate(group,1):
@@ -7096,6 +7099,8 @@ def main():
     require(len(read('bridge-pieces-322.csv'))==57 and len(read('bridge-sites-322.csv'))==16,'322接续核查')
     require(set(by_id(read('queue-323.csv')))==set(by_id(read('queue-322.csv'))),'323待核')
     require(len(read('monologue-lines-323.csv'))==22 and len(read('monologue-posts-323.csv'))==5,'323程程独白')
+    require(set(by_id(read('queue-324.csv')))==set(by_id(read('queue-323.csv')))-{'S0775'},'324待核')
+    require(len(read('interview-324.csv'))==1 and len(read('chapters-324.csv'))==2,'324问答与校记')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
