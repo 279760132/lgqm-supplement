@@ -7520,6 +7520,10 @@ def main():
     require([len(read(x+'-476.csv'))for x in ('receipts','borders','border-matches','border-files','border-corpus')]==[9,4,14,100,2],'476核稿')
     require([len(read(x+'-477.csv'))for x in ('chapters','annex','college-posts','college-edits','college-parts','receipts')]==[4,4,80,45,17,5],'477校勘')
     require(set(by_id(read('queue-477.csv')))==set(by_id(read('queue-476.csv'))),'477待核')
+    require(set(by_id(read('queue-478.csv')))==set(by_id(read('queue-477.csv'))),'478待核')
+    e478,=read('editions-478.csv')
+    require(e478['编号']=='S0289-15' and e478['整理SHA256']==catalog['S0289-15']['存本SHA256'],'478选本')
+    require([len(read(x+'-478.csv')) for x in ['chapters','overlap']]==[1,10],'478章及同文')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
