@@ -759,6 +759,9 @@ def main():
     e477,=read('editions-477.csv')
     require(e477['编号']=='2875-14' and e477['基线SHA256']==checks['2875-14']['原存本SHA256'] and e477['整理SHA256']==catalog['2875-14']['存本SHA256'] and e477['整理字符']=='7211','477支线版本')
     editions['2875-14']=e477
+    e493,=read('editions-493.csv')
+    require(e493['编号']=='2077-01' and e493['基线SHA256']==checks['2077-01']['原存本SHA256'] and e493['整理SHA256']==catalog['2077-01']['存本SHA256'] and e493['整理字符']=='15418','493支线版本')
+    editions['2077-01']=e493
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -7564,6 +7567,10 @@ def main():
     require([len(read(x+'-491.csv')) for x in ['chapters','overlap']]==[3,1],'491章及同文')
     require(set(by_id(read('queue-492.csv')))==set(by_id(read('queue-491.csv'))),'492待核')
     require([len(read(x+'-492.csv'))for x in ('join','false-title','receipts','platforms','tracks-search')]==[4,6,12,6,4],'492交接')
+    require(set(by_id(read('queue-493.csv')))==set(by_id(read('queue-492.csv'))),'493待核')
+    e493,=read('editions-493.csv')
+    require(e493['编号']=='2077-01' and e493['整理SHA256']==catalog['2077-01']['存本SHA256'],'493选本')
+    require([len(read(x+'-493.csv')) for x in ['chapters','overlap']]==[10,3],'493章及同文')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
