@@ -7133,6 +7133,8 @@ def main():
     require(set(by_id(read('queue-334.csv')))==set(by_id(read('queue-333.csv'))),'334待核')
     require(set(by_id(read('queue-335.csv')))==set(by_id(read('queue-334.csv'))),'335待核')
     require(len(read('shengjing-posts-335.csv'))==21 and len(read('shengjing-lines-335.csv'))==68,'335盛京逐行')
+    require(set(by_id(read('queue-336.csv')))==set(by_id(read('queue-335.csv'))),'336待核')
+    require(len(read('senses-336.csv'))==8 and len(read('evidence-336.csv'))==34,'336姓名与双星')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
