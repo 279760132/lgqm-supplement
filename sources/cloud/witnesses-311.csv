@@ -1,0 +1,5 @@
+﻿编号,版本,非空白字符,SHA256,来源
+S0937,旧页所取段落，去除网页标记，保留原字,926,fc5bffdc3e6f50eabf15d326a41e6dbb3b19ab538c910baa7360a61e7e06687c,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%92%B8%E5%8C%85%E5%B1%80%E7%B4%A7%E6%80%A5%E9%80%9A%E5%91%8A.txt#L36-L50
+S0938,旧页所取段落，去除网页标记，保留原字,703,644c4478b6d701891081809b0db1c1b9f967198029b5706de2c36fbbe735632c,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E8%92%B8%E5%8C%85%E5%B1%80%E7%B4%A7%E6%80%A5%E9%80%9A%E5%91%8A.txt#L55-L135
+S0939,旧页所取段落，去除网页标记，保留原字,702,ea1d17ef65e238ecb3066211c6376ee3904f5373cf9aeba617a361ab5c78126e,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%9D%9C%E6%97%AD%E5%AE%87%E5%85%83%E8%80%81%E7%9A%84%E7%90%86%E8%AE%BA%E7%A0%94%E7%A9%B6.txt#L35-L53
+S0940,旧页所取段落，去除网页标记，保留原字,959,a8185650b961b1bdbc6c542bda32ad3bec9476389530ad775bca29b0fd9eea1b,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E6%BE%B3%E5%AE%8B%E5%AE%A3%E4%BC%A0%E6%9C%BA%E5%99%A8%E5%AF%B9%E6%AC%A7%E6%B4%B2%E8%89%BA%E6%9C%AF%E7%9A%84%E5%BD%B1%E5%93%8D.txt#L32-L42

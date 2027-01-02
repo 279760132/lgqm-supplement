@@ -7049,6 +7049,8 @@ def main():
     require(set(by_id(read('queue-309.csv')))==set(by_id(read('queue-308.csv'))),'309待核')
     require(set(by_id(read('queue-310.csv')))==set(by_id(read('queue-309.csv'))),'310待核')
     require(len(read('chapters-310.csv'))==9 and catalog['S0936']['分类']=='G' and catalog['S0670']['分类']=='A','310八景及梧州')
+    require(set(by_id(read('queue-311.csv')))==set(by_id(read('queue-310.csv'))),'311待核')
+    require(len(read('chapters-311.csv'))==10 and len(read('annex-311.csv'))==1 and all(catalog[k]['分类']=='G'for k in ('S0937','S0938','S0939','S0940')),'311资料')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
