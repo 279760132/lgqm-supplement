@@ -7157,6 +7157,10 @@ def main():
     require(set(by_id(read('queue-343.csv')))==set(by_id(read('queue-342.csv'))),'343待核')
     require(len(read('revisits-343.csv'))==21 and len(read('review-343.csv'))==9,'343查档')
     require({x['发文号'] for x in read('replies-343.csv') if x['页号']=='3'}=={'532636072','532636251'},'343第三页')
+    require(len(read('quota-posts-344.csv'))==4 and len(read('quota-lines-344.csv'))==33,'344署名及分段')
+    require(len(read('quota-pages-344.csv'))==10 and len(read('quota-extra-344.csv'))==4,'344查档')
+    require(read('editions-344.csv')[0]['整理SHA256']==catalog['S0005-301']['存本SHA256'],'344番外')
+    require(set(by_id(read('queue-344.csv')))==set(by_id(read('queue-343.csv'))),'344待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
