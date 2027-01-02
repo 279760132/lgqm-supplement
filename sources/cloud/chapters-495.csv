@@ -1,0 +1,4 @@
+﻿编号,顺序,分件名,起行,止行,非空白字符,SHA256,来源
+S0777-01,1,第一集,1,842,12203,1e153cec047ef57bf5e9e1b5a55e8256438eca59b52480fc0d3d22962ed4b1d2,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%B4%E9%AB%98%E5%90%AF%E6%98%8E%EF%BC%88%E7%94%B5%E8%A7%86%E5%89%A7%E7%89%88%EF%BC%89.txt#L38-L881
+S0777-01,2,第二集,843,1778,13880,b9110a7b65126fd9b3f87577b2ecea7ae9574c80dbd1220ee02e7b939d0df1d8,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%B4%E9%AB%98%E5%90%AF%E6%98%8E%EF%BC%88%E7%94%B5%E8%A7%86%E5%89%A7%E7%89%88%EF%BC%89.txt#L882-L1817
+S0777-01,3,第三集,1779,2542,10886,6587c8e45dbb0240a1834b07c560ad4ad2985a36cc8353bf8b4866a1c87bbbdd,https://github.com/lzjluzijie/lgqm/blob/a4f7b3385a6ddd115abd1633f8e205a67c60076f/data/wikitext/%E4%B8%B4%E9%AB%98%E5%90%AF%E6%98%8E%EF%BC%88%E7%94%B5%E8%A7%86%E5%89%A7%E7%89%88%EF%BC%89.txt#L1818-L2595
