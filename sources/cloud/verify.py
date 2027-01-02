@@ -7173,6 +7173,8 @@ def main():
     require(by_id(read('editions-349.csv'))['S0955']['整理SHA256']==catalog['S0955']['存本SHA256'],'349版本')
     require(len(read('clinic-lines-349.csv'))==3 and len(read('clinic-posts-349.csv'))==16 and len(read('clinic-project-349.csv'))==56,'349原位')
     require(set(by_id(read('queue-349.csv')))==set(by_id(read('queue-348.csv'))),'349待核')
+    require(set(by_id(read('queue-350.csv')))==set(by_id(read('queue-349.csv'))),'350待核')
+    require(len(read('serial-ends-350.csv'))==7 and len(read('serial-parts-350.csv'))==71 and len(read('receipts-350.csv'))==23,'350分件与回执')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
