@@ -7073,6 +7073,8 @@ def main():
     require(set(by_id(read('queue-315.csv')))==set(by_id(read('queue-314.csv'))),'315待核')
     require(set(by_id(read('queue-316.csv')))==set(by_id(read('queue-315.csv'))),'316待核')
     require(len(read('chapters-316.csv'))==7 and len(read('annex-316.csv'))==4,'316分件')
+    require(set(by_id(read('queue-317.csv')))==set(by_id(read('queue-316.csv'))),'317待核')
+    require(len(read('lamp-317.csv'))==4 and len(read('mask-317.csv'))==3,'317遮字对照')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
