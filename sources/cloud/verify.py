@@ -7261,6 +7261,9 @@ def main():
     require([len(read(x+'-386.csv')) for x in ('umikey-timeline','umikey-links','umikey-other','receipts','search')]==[46,11,2,7,7],'386过年')
     require(set(by_id(read('queue-387.csv')))==set(by_id(read('queue-386.csv'))),'387待核')
     require([len(read(x+'-387.csv')) for x in ('duty','duty-trials')]==[22,6],'387白大褂')
+    require(by_id(read('editions-388.csv'))['S0964']['整理SHA256']==catalog['S0964']['存本SHA256'],'388版本')
+    require([len(read('roots-'+f+'-388.csv'))for f in ('lines','posts','author','project')]==[3,1,46,12],'388原位')
+    require(set(by_id(read('queue-388.csv')))==set(by_id(read('queue-387.csv'))),'388待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
