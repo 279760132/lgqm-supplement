@@ -7232,6 +7232,8 @@ def main():
     require(set(by_id(read('queue-373.csv')))==set(by_id(read('queue-372.csv'))),'373待核')
     require(set(by_id(read('queue-374.csv')))==set(by_id(read('queue-373.csv'))),'374待核')
     require([len(read('interview-'+x+'-374.csv')) for x in ('cues','parts','witnesses')]==[226,6,19],'374引子')
+    require(set(by_id(read('queue-375.csv')))==set(by_id(read('queue-374.csv'))),'375待核')
+    require([len(read(x+'-375.csv')) for x in ('sonia','sonia-breaks','sonia-posts')]==[46,6,47],'375索尼娅')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
