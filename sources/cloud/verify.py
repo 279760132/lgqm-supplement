@@ -7617,6 +7617,10 @@ def main():
     require(len(read('chapters-503.csv'))==7 and len(read('annex-503.csv'))==2 and by_id(read('editions-503.csv'))['S0508']==by_id(read('editions-142.csv'))['S0508'] and catalog['S0508']['存本SHA256']==read('editions-503.csv')[0]['整理SHA256'],'503沿用142全稿')
     require(set(by_id(read('queue-504.csv')))==set(by_id(read('queue-503.csv')))-{'2599'},'504待核')
     require([len(read(x+'-504.csv'))for x in ('chapters','zoo-posts','zoo-links','zoo-lines')]==[11,20,8,264],'504原帖及分章')
+    require(set(by_id(read('queue-505.csv')))==set(by_id(read('queue-504.csv'))),'505待核')
+    require(len(by_id(read('trace-index-505.csv')))==505 and set(by_id(read('trace-index-505.csv')))==set(by_id(read('annex-count-505.csv'))),'505题名')
+    require([len(read(x+'-505.csv'))for x in ('trace-lines','annex-find','receipts','search','review')]==[236,32,7,6,21],'505核查')
+    require(sum(bool(x['同署名命中编号'])for x in read('annex-count-505.csv'))==10,'505署名')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
@@ -7717,6 +7721,8 @@ def main():
     for k in ('S0094','S0383'):refs[k].append('receipts-496.csv')
     require(by_id(read('review-503.csv'))['S0508']['分类']=='A','503原线索')
     refs['S0508'].append('review-503.csv')
+    for r505 in read('review-505.csv'):
+        if r505['编号'] in original:refs[r505['编号']].append('review-505.csv')
     for k,x in progress.items():
         require(x['类别']==catalog[k]['分类'] and x['作品']==catalog[k]['作品'],k)
         require(x['证据表']==('、'.join(refs[k]) or 'leads.md'),k)
