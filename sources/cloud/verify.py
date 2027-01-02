@@ -7562,6 +7562,8 @@ def main():
     e491,=read('editions-491.csv')
     require(e491['编号']=='2297-07' and e491['整理SHA256']==catalog['2297-07']['存本SHA256'],'491选本')
     require([len(read(x+'-491.csv')) for x in ['chapters','overlap']]==[3,1],'491章及同文')
+    require(set(by_id(read('queue-492.csv')))==set(by_id(read('queue-491.csv'))),'492待核')
+    require([len(read(x+'-492.csv'))for x in ('join','false-title','receipts','platforms','tracks-search')]==[4,6,12,6,4],'492交接')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
