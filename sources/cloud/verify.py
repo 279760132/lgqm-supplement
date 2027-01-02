@@ -7187,6 +7187,8 @@ def main():
     require(by_id(read('editions-355.csv'))['S0957']['整理SHA256']==catalog['S0957']['存本SHA256'],'355版本')
     require(len(read('radio-lines-355.csv'))==6 and len(read('radio-posts-355.csv'))==8 and len(read('radio-project-355.csv'))==21,'355原位')
     require(set(by_id(read('queue-355.csv')))==set(by_id(read('queue-354.csv'))),'355待核')
+    require(set(by_id(read('queue-356.csv')))==set(by_id(read('queue-355.csv'))),'356待核')
+    require(len(read('tieba-hits-356.csv'))==11 and len(read('tieba-locations-356.csv'))==16 and len(read('receipts-356.csv'))==14,'356题录')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
