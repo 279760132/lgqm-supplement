@@ -7089,6 +7089,9 @@ def main():
     require([i for i,(a,b) in enumerate(zip([x for x in read('chapters-018.csv')if x['编号']=='2642'],read('chapters-319.csv'),strict=True),1) if a!=b]==[2],'319章序')
     require(set(by_id(read('queue-320.csv')))==set(by_id(read('queue-319.csv')))-{'S0633'},'320待核')
     require(len(read('annex-320.csv'))==3 and [x['分件名']for x in read('chapters-320.csv')]==[x['题名']for x in read('titles-085.csv')],'320四节及附录')
+    require(by_id(read('editions-321.csv'))['S0092-01']['整理SHA256']==catalog['S0092-01']['存本SHA256']==catalog['S0092']['存本SHA256'],'321前两节原指纹')
+    require(len(read('garrison-lines-321.csv'))==96 and len(read('chapters-321.csv'))==2 and len(read('garrison-project-321.csv'))==50,'321逐段')
+    require(set(by_id(read('queue-321.csv')))==set(by_id(read('queue-320.csv'))),'321待核')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
