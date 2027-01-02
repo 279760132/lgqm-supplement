@@ -147,6 +147,7 @@ def section(k, entry, book, tag, parts, extras):
     if k == '2118':
         lines.extend(['[篇外存稿 · 程程独白](../monologue-323.md) · [作者删稿说明与新笔名](../review-323.md)。保留主篇四件原顺序。', ''])
     if k == '2680':
+        lines.extend(['[序曲和十一章存档、遮字校补](../review-326.md) · 仍仅选第三至五章。', ''])
         lines.extend(['[第三章与《大图书馆之谶》的关联](../review-323.md)', ''])
     if k == '2309':
         lines.extend(['[两版署名与改写说明](../branches-157.md)', ''])
