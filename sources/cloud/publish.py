@@ -144,6 +144,10 @@ def section(k, entry, book, tag, parts, extras):
         lines.extend(['[来源行号补充表](../anchors-042.csv)（按编号查找）', ''])
     if k in group('release-034.csv'):
         lines.extend(['[核对作者旧名与转载范围](../release-034.md)', ''])
+    if k == '2118':
+        lines.extend(['[篇外存稿 · 程程独白](../monologue-323.md) · [作者删稿说明与新笔名](../review-323.md)。保留主篇四件原顺序。', ''])
+    if k == '2680':
+        lines.extend(['[第三章与《大图书馆之谶》的关联](../review-323.md)', ''])
     if k == '2309':
         lines.extend(['[两版署名与改写说明](../branches-157.md)', ''])
     if k == '2041':
