@@ -7253,6 +7253,8 @@ def main():
     require(by_id(read('editions-383.csv'))['S0963']['整理SHA256']==catalog['S0963']['存本SHA256'],'383版本')
     require([len(read('prices-'+f+'-383.csv'))for f in ('lines','posts','author','project')]==[4,10,5,20],'383原位')
     require(set(by_id(read('queue-383.csv')))==set(by_id(read('queue-382.csv'))),'383待核')
+    require(set(by_id(read('queue-384.csv')))==set(by_id(read('queue-383.csv'))),'384待核')
+    require([len(read(x+'-384.csv')) for x in ('gaps','hussars','hussars-trials','receipts','search')]==[11,13,2,12,6],'384缺稿与称谓')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
