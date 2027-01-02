@@ -7649,6 +7649,9 @@ def main():
     require(set(by_id(read('queue-511.csv')))==set(by_id(read('queue-510.csv'))),'511待核')
     require(len(read('chapters-511.csv'))==1 and len(read('overlap-511.csv'))==9,'511对照')
     require(by_id(read('editions-511.csv'))['2791']['整理SHA256']==catalog['2791']['存本SHA256']==by_id(read('review-209.csv'))['2791']['存本SHA256'],'511版本')
+    require(set(by_id(read('queue-512.csv')))==set(by_id(read('queue-511.csv'))),'512待核')
+    require([len(read(f+'-512.csv')) for f in ['tax-posts','tax-lines','overlap']]==[4,15,6],'512四帖')
+    require({r['编号']:r['整理字符']for r in read('editions-512.csv')}=={'S0977':'177','S0978':'64'},'512两则')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
