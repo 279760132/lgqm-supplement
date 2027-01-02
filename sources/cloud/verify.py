@@ -7401,6 +7401,8 @@ def main():
     require([len(read(x+'-437.csv'))for x in ['topic', 'topic-lines', 'receipts']]==[33, 11, 12],'437核稿')
     require(set(by_id(read('queue-438.csv')))==set(by_id(read('queue-437.csv'))),'438待核')
     require(len(read('feng-edits-438.csv'))==6 and by_id(read('editions-438.csv'))['2434-06']['整理SHA256']==catalog['2434-06']['存本SHA256'],'438分选')
+    require(set(by_id(read('queue-439.csv')))==set(by_id(read('queue-438.csv'))),'439待核')
+    require([len(read(x+'-439.csv'))for x in ['agui-parts', 'agui-evidence', 'agui-trials']]==[5, 48, 3],'439核稿')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
