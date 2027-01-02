@@ -7596,6 +7596,10 @@ def main():
     require([len(read(x+'-498.csv')) for x in ['chapters','overlap']]==[18,2],'498章及同文')
     require(set(by_id(read('queue-499.csv')))==set(by_id(read('queue-498.csv'))),'499待核')
     require(len(read('chapters-499.csv'))==8 and len(read('annex-499.csv'))==1 and by_id(read('editions-499.csv'))['2661']==dict(by_id(read('editions-092.csv'))['2661'],归一SHA256='c83b77de2046ffdaef02b2fb162330f8cec75645249c76b6eda8093563330f92') and catalog['2661']['存本SHA256']==read('editions-499.csv')[0]['整理SHA256'],'499沿用092全稿')
+    require(set(by_id(read('queue-500.csv')))==set(by_id(read('queue-499.csv'))),'500待核')
+    require({k for k,r in catalog.items() if r['分类']=='F'}<={r['编号'] for r in read('excluded.csv') if r['分类']=='F' and r['证据'] and r['已核范围']},'F类缺排重依据')
+    require([x['发文号'] for x in read('liang-500.csv')]==['11635555','11646349','11664894'],'500三帖')
+    require(len(read('village-coverage-494.csv'))==30 and len({x['选本']for x in read('village-coverage-494.csv')})==16,'精文组篇分组')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
