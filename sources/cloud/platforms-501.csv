@@ -1,0 +1,8 @@
+﻿地址,HTTP,记录,规则或响应SHA256
+https://lgqmonline.top/robots.txt,200,站点规则禁止ChatGPT-User取帖,0563ce67fbc4e4d58b49682897c6d74c272618c27503668fb7cbb32ee9f2ea36
+https://lgqm.huijiwiki.com/robots.txt,403,验证拦截，未访问正文,f36db3ac69c03863dd56efcc12840b0dc602412c9c1035f6b3935514cd4af32e
+https://tieba.baidu.com/robots.txt,200,访问2669第479节原帖返回403，停止同站请求,6dd407cf291ac2c4ef4e75efe72ec07ca9e408a62984a72679ba690805b28853
+https://mp.weixin.qq.com/robots.txt,403,通道拒绝，未取得规则,
+https://www.lofter.com/robots.txt,200,规则限制帖子页，未取帖,33afb2775fd04e371f96d235c06c9e4d5c1b36df32945bf8ba27fecbd380e72f
+https://zhuanlan.zhihu.com/robots.txt,200,通用规则限制文章页,5dba3aab634beacf020be441bcc7f71cfb854464d5b7cdfa24b4d90ba3ff3369
+https://tieba.baidu.com/p/4105734368,403,2027-01-02T19:10:29.164766+08:00 未得正文,

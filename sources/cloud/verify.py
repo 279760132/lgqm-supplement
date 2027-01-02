@@ -765,6 +765,9 @@ def main():
     e497,=read('editions-497.csv')
     require(e497['编号']=='S0777-04' and e497['基线SHA256']==checks['S0777-04']['原存本SHA256'] and e497['整理SHA256']==catalog['S0777-04']['存本SHA256'] and e497['整理字符']=='54954','497支线版本')
     editions['S0777-04']=e497
+    e501=by_id(read('editions-501.csv'))['S0976']
+    require(e501['基线SHA256']==checks['S0976']['原存本SHA256'] and e501['整理SHA256']==catalog['S0976']['存本SHA256'] and e501['基线字符']=='247' and e501['整理字符']=='246','501重字')
+    editions['S0976']=e501
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -7600,6 +7603,9 @@ def main():
     require({k for k,r in catalog.items() if r['分类']=='F'}<={r['编号'] for r in read('excluded.csv') if r['分类']=='F' and r['证据'] and r['已核范围']},'F类缺排重依据')
     require([x['发文号'] for x in read('liang-500.csv')]==['11635555','11646349','11664894'],'500三帖')
     require(len(read('village-coverage-494.csv'))==30 and len({x['选本']for x in read('village-coverage-494.csv')})==16,'精文组篇分组')
+    require([len(read(z+'-501.csv'))for z in ('reply-posts','reply-lines','platforms')]==[9,14,7],'501来源')
+    require(set(by_id(read('queue-501.csv')))==set(by_id(read('queue-500.csv'))),'501待核')
+    require(sum(int(x['整理字符'])for x in read('editions-501.csv'))==483,'501两篇')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
