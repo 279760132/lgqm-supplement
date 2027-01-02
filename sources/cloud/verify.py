@@ -7204,6 +7204,8 @@ def main():
     require([len(read(part+'-361.csv')) for part in ('terms','usage','trial')]==[14,11,3],'361用词及试校')
     require(set(by_id(read('queue-362.csv')))==set(by_id(read('queue-361.csv'))),'362待核')
     require(len(read('tieba-hits-362.csv'))==30 and len(read('tieba-locations-362.csv'))==20 and len(read('receipts-362.csv'))==15,'362题录')
+    require(set(by_id(read('queue-363.csv')))==set(by_id(read('queue-362.csv'))),'363待核')
+    require([len(read('qin-'+part+'-363.csv')) for part in ('sources','markers','duplicates','names')]==[4,26,18,7],'363四章')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
