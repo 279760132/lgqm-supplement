@@ -732,6 +732,9 @@ def main():
     e327,=read('editions-327.csv')
     require(e327['编号']=='S0102' and e109['S0102']['整理SHA256']==e327['基线SHA256'] and e327['整理字符']=='212010' and e327['整理SHA256']==catalog['S0102']['存本SHA256'],'327版本承接')
     editions['S0102']=e327
+    e338,=read('editions-338.csv')
+    require(e338['编号']=='2440' and e338['基线SHA256']==by_id(read('release-additions-040.csv'))['2440']['选本SHA256'] and e338['整理SHA256']==catalog['2440']['存本SHA256'] and e338['整理字符']=='2509','338版本承接')
+    editions['2440']=e338
     for k,row in catalog.items():
         require(row['来源'].startswith('https://') and row['分类'] in set('ABCDEFGH'), k)
         if row['云端存档']=='仅线索':
@@ -1334,7 +1337,7 @@ def main():
         more=[q for q in aux16 if q['编号']==k]
         require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
         require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
-        require(x['存本SHA256']==(e45[k]['基线SHA256'] if k in ['2246'] else (e55[k]['基线SHA256'] if k=='S0654' else e79[k]['基线SHA256'] if k in ('S0416','S0443') else catalog[k]['存本SHA256'])) and x['署名']==('挣扎的一生 / 举个栗子' if k=='2440' else ('伊格德拉修' if k=='2246' else catalog[k]['署名'])),k)
+        require(x['存本SHA256']==(e45[k]['基线SHA256'] if k in ['2246'] else (e55[k]['基线SHA256'] if k=='S0654' else e79[k]['基线SHA256'] if k in ('S0416','S0443') else e338['基线SHA256'] if k=='2440' else catalog[k]['存本SHA256'])) and x['署名']==('挣扎的一生 / 举个栗子' if k=='2440' else ('伊格德拉修' if k=='2246' else catalog[k]['署名'])),k)
         start=1
         for group in (sub,more):
             for i,q in enumerate(group,1):
@@ -2534,7 +2537,7 @@ def main():
         more=[q for q in aux40 if q['编号']==k]
         require(len(sub)==int(x['分件数']) and len(more)==int(x['附录数']),k)
         require(sum(int(q['非空白字符'])for q in sub)==int(x['非空白字符']),k)
-        require(x['存本SHA256']==catalog[k]['存本SHA256'] and x['署名']==catalog[k]['署名'],k)
+        require(x['存本SHA256']==(e338['基线SHA256'] if k=='2440' else catalog[k]['存本SHA256']) and x['署名']==catalog[k]['署名'],k)
         start=1
         for group in (sub,more):
             for i,q in enumerate(group,1):
@@ -7138,6 +7141,8 @@ def main():
     require(by_id(read('editions-337.csv'))['S0947']['整理SHA256']==catalog['S0947']['存本SHA256'],'337版本')
     require(len(read('field-lines-337.csv'))==6 and len(read('field-posts-337.csv'))==7 and len(read('field-project-337.csv'))==164,'337原位')
     require(set(by_id(read('queue-337.csv')))==set(by_id(read('queue-336.csv'))),'337待核')
+    require(set(by_id(read('queue-338.csv')))==set(by_id(read('queue-337.csv'))),'338待核')
+    require(len(read('chapters-338.csv'))==2 and len(read('annex-338.csv'))==1,'338分件')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))

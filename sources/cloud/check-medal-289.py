@@ -100,7 +100,7 @@ def refs(s,p,v):
     for k in PUBLIC:
         b=(c/'text'/k/'manuscript.txt').read_bytes();r=cat[k]
         assert sha(b)==r['存本SHA256']and any(x in b.decode()for x in ['钱朵朵','授勋'])
-        yield compare(k,r['作品'],r['署名'],b)
+        yield compare(k,r['作品'],r['署名'],comparison_version(c,k,b))
     if not v:return
     k='2171';r=cat[k];b=(v/'cloud/177/2171/02 整理正文.txt').read_bytes()
     yield compare(k,r['作品'],r['署名'],b)
@@ -225,6 +225,22 @@ def verify(v,p,o=None,d=None,all_files=False,north=None,raw=None,threads=None):
             assert sum(z[0]for z in stats.values())==3555 and sum(z[1]for z in stats.values())==3523
     elif all_files:raise ValueError('全库复验需提供私库')
     print('S0925 312字，1件，逐步逆校两对内引号通过。','私存原发'if v or raw else'公开选本','北朝10帖'if north else'','固定发文'if threads else'','总集3523件'if all_files else'')
+
+def comparison_version(c,k,b):
+    # 289 批的对照稿先于 316 与 338。逐行恢复当时的字节，再比原证据表。
+    if k=='2079':
+        lines=b.decode().splitlines(keepends=True)
+        for row in read(c/'signs-316.csv'):
+            if row['编号']!=k:continue
+            i=int(row['选本行'])-1
+            assert sha(lines[i].encode())==row['校后行SHA256']
+            lines[i]=lines[i].replace(row['原发'],row['旧文'],1)
+            assert sha(lines[i].encode())==row['校前行SHA256']
+        return ''.join(lines).encode()
+    if k!='2440':return b
+    import runpy
+    return runpy.run_path(str(c/'check-life-338.py'))['restore040'](b)
+
 if __name__=='__main__':
     import argparse
     args=argparse.ArgumentParser(description='私库 补遗库 [原书库占位 [分书目录]]。纯公库用 - .，私库可加 --all 重扫总集。')

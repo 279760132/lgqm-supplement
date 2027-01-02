@@ -181,7 +181,7 @@ def verify(v,p,o=None,d=None,all_files=False,north=None,archive=None,canon=False
     assert len(select(c/'annex-040.csv',K))==14
     assert all(k in production for k in ('S0110','S0374','S0529','S0580','2027','1001','2003','2006','2015',K))
     assert '38P'in production['2027']['制作范围']and production['2027']['已生成音频']=='是'
-    same([refrow(s,k,'','',title,(c/'text'/k/'manuscript.txt').read_bytes())for k,title in PUB.items()],comparison[:3])
+    same([refrow(s,k,'','',title,original040(c,k,(c/'text'/k/'manuscript.txt').read_bytes()))for k,title in PUB.items()],comparison[:3])
     assert max(int(x['最长连续同文'])for x in comparison)==10
     if str(v)!='-':
         assert rebuild(v)==pieces
@@ -232,6 +232,12 @@ def verify(v,p,o=None,d=None,all_files=False,north=None,archive=None,canon=False
         assert '柳暗花明'in n[5594]and '未完待续'in n[5682]
         assert not any('父与子的家书'in z or '1638年2月10日'in z for z in n)
     print('2213-21 两节四信7805字，分章逐件一致。', '母档'if str(v)!='-'else'公开选本','原库'if wl else'','快照'if sl else'','北朝止点'if north else'','总集3523件'if all_files else'')
+
+def original040(c,k,b):
+    if k!='2440':return b
+    import runpy
+    return runpy.run_path(str(c/'check-life-338.py'))['restore040'](b)
+
 if __name__=='__main__':
     import argparse
     args=argparse.ArgumentParser(description='私库 补遗库 [原书库 [分书目录]]。纯公库用 - .，私库可加 --all 重扫总集。')
