@@ -7246,6 +7246,8 @@ def main():
     require(by_id(read('editions-380.csv'))['S0962']['整理SHA256']==catalog['S0962']['存本SHA256'],'380版本')
     require([len(read('jingshan-'+f+'-380.csv'))for f in ('lines','posts','author','project')]==[5,7,3,23],'380原位')
     require(set(by_id(read('queue-380.csv')))==set(by_id(read('queue-379.csv'))),'380待核')
+    require(set(by_id(read('queue-381.csv')))==set(by_id(read('queue-380.csv'))),'381待核')
+    require([len(read('classes-'+x+'-381.csv')) for x in ('sections','compare','trials','evidence','readings')]==[30,17,5,14,2],'381精文组')
     import publish
     publish.main()
     progress=by_id(read('coverage.csv'))
